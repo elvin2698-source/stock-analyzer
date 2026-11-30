@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from config import RESULTS_DIR, DOCS_DIR, BUY_SCORE, SELL_SCORE
+from config import RESULTS_DIR, DOCS_DIR, BUY_SCORE, SELL_SCORE, SITE_URL
 from categorize import GROUPS, STYLES
 
 COLS = {"ticker": "종목코드", "name": "기업명", "country": "국가", "market": "시장",
@@ -135,6 +135,15 @@ def write_dashboard(res: pd.DataFrame, as_of: str, paper_data=None, rate=None, s
             '<meta name="mobile-web-app-capable" content="yes">\n'
             '<meta name="apple-mobile-web-app-title" content="주식추천">\n'
             '<meta name="apple-mobile-web-app-status-bar-style" content="default">\n'
+            # 카카오톡·문자·SNS에 링크를 보낼 때 미리보기 카드
+            '<meta name="description" content="한국·미국 전 종목을 매일 점수로 매기고 모의투자로 성과를 검증하는 대시보드 (투자 권유 아님)">\n'
+            '<meta property="og:type" content="website">\n'
+            f'<meta property="og:url" content="{SITE_URL}">\n'
+            '<meta property="og:title" content="주식 추천 대시보드">\n'
+            f'<meta property="og:description" content="한국·미국 전 종목 점수와 모의투자 성과 · {as_of} 기준 · 매일 자동 갱신">\n'
+            f'<meta property="og:image" content="{SITE_URL}og.png">\n'
+            '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">\n'
+            '<meta name="twitter:card" content="summary_large_image">\n'
             '</head>\n<body>\n' + body +
             '\n<script>if("serviceWorker" in navigator&&location.protocol==="https:")'
             'navigator.serviceWorker.register("sw.js").catch(()=>{});</script>'

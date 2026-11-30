@@ -5,6 +5,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 RESULTS_DIR = ROOT / "results"
 DOCS_DIR = ROOT / "docs"          # 웹 대시보드 (GitHub Pages로 공개 가능)
+SITE_URL = "https://elvin2698-source.github.io/stock-analyzer/"   # 공유 링크·미리보기 카드용
 
 # 주가 기록을 몇 거래일치 보관할지 (약 2년: 200일 이동평균 + 백테스트용)
 HISTORY_DAYS = 520

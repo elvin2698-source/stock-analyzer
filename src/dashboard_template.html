@@ -51,6 +51,9 @@ button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visi
 .logo{width:28px;height:28px;border-radius:8px;background:#2448c7;display:grid;place-items:center;flex:none}
 .brand h1{font-size:17px;font-weight:700;margin:0;letter-spacing:-.01em;white-space:nowrap}
 .asof{font-size:12px;color:var(--bar-muted);white-space:nowrap}
+.share{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--bar-line);background:transparent;color:var(--bar-ink);border-radius:999px;padding:6px 13px;font-size:13px;font-weight:600;cursor:pointer}
+.share:hover{background:var(--bar-line)}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--surface);padding:10px 16px;border-radius:999px;font-size:13.5px;z-index:20;box-shadow:0 8px 24px rgba(0,0,0,.25)}
 .tabs{display:inline-flex;background:var(--bar-line);border-radius:999px;padding:3px}
 .tabs a{color:var(--bar-muted);text-decoration:none;font-weight:600;font-size:13.5px;padding:6px 16px;border-radius:999px}
 .tabs a[aria-current="page"]{background:var(--bar-ink);color:var(--bar)}
@@ -220,6 +223,9 @@ details.fold{border-top:1px solid var(--line)}
   .nm{max-width:130px}
   .appbar .inner{padding-block:10px}
   .tabs{order:3;width:100%;justify-content:stretch}
+  .share{padding:7px;gap:0}
+  .share span{display:none}
+  .asof{font-size:11px}
   .tabs a{flex:1;text-align:center}
   .kpi{padding:10px 14px}
   .kpi>b{font-size:18px}
@@ -237,6 +243,9 @@ details.fold{border-top:1px solid var(--line)}
       <h1>주식 추천 대시보드</h1>
       <span class="asof" id="asof"></span>
     </div>
+    <button class="share" id="share" type="button" aria-label="이 대시보드 공유하기">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v13"/></svg>
+      <span>공유</span></button>
     <nav class="tabs" aria-label="화면">
       <a href="#stocks" id="tab-stocks">종목 분석</a>
       <a href="#paper" id="tab-paper">모의투자</a>
@@ -294,6 +303,7 @@ details.fold{border-top:1px solid var(--line)}
 </div>
 </main>
 
+<div class="toast" id="toast" role="status" hidden></div>
 <script id="payload" type="application/json">__PAYLOAD__</script>
 <script>
 const P=JSON.parse(document.getElementById("payload").textContent);
@@ -666,6 +676,16 @@ function drawValidation(){
       {name:"동일가중(전 종목)",values:B.ew_curve,color:"--cN",dash:"2 3"}],{height:210});
     barChart($("btq"),["1분위","2","3","4","5분위"],main.quintiles,{color:"--c1"});}
 }
+
+/* ───────────────── 공유 ───────────────── */
+function toast(msg){const t=$("toast");t.textContent=msg;t.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>t.hidden=true,2600);}
+$("share").onclick=async()=>{
+  const url=location.href.split("#")[0]+(location.hash==="#paper"?"#paper":"");
+  const data={title:"주식 추천 대시보드",text:`한국·미국 전 종목 점수와 모의투자 성과 (${P.asOf} 기준, 투자 권유 아닌 참고 자료)`,url};
+  try{if(navigator.share){await navigator.share(data);return;}}catch(e){if(e&&e.name==="AbortError")return;}
+  try{await navigator.clipboard.writeText(url);toast("링크를 복사했어요. 카카오톡이나 문자에 붙여 넣으세요.");}
+  catch(e){prompt("이 링크를 복사해서 보내세요",url)||toast(url);}
+};
 
 /* ───────────────── 화면 전환 ───────────────── */
 function route(){const paper=location.hash==="#paper";$("view-paper").hidden=!paper;$("view-stocks").hidden=paper;
