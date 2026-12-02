@@ -519,3 +519,40 @@ date,account,side,ticker,name,shares,price,amount,cost,pnl,pnl_pct,held_days,rea
 2026-12-01,KR-random,매수,296640,이노에이엑스,166,6786.78,1126605.48,168.99,,,,추천 · 종합 79.5점 · 기타 서비스 · 무작위 선택 · 거래대금 한도로 일부만,v3
 2026-12-01,KR-random,매수,120240,대정화금,130,14724.71,1914212.3,287.13,,,,추천 · 종합 71.6점 · 기타 서비스 · 무작위 선택 · 거래대금 한도로 일부만,v3
 2026-12-01,KR-random,매수,072870,메가스터디,176,12762.75,2246244.0,336.94,,,,추천 · 종합 75.2점 · 기타 서비스 · 무작위 선택 · 거래대금 한도로 일부만,v3
+2026-12-01,US-aggressive,매도,TWIN,Twin Disc Incorporated,162,23.007,3727.13,9.32,320.15,9.42,6.0,교체: 점수 상위 20위 밖,v3
+2026-12-01,US-aggressive,매수,ETO,Eaton Vance Tax-Advantage Global Dividend Opp,121,29.2692,3541.58,8.85,,,,추천 · 종합 73.6점 · 금융,v3
+2026-12-01,US-balanced,매도,EVER,EverQuote Inc.,64,28.6213,1831.77,4.58,-23.75,-1.28,25.0,교체: 점수 상위 40위 밖,v3
+2026-12-01,US-balanced,매도,CPA,Copa Holdings S.A.,12,151.3885,1816.66,4.54,92.52,5.38,25.0,교체: 점수 상위 40위 밖,v3
+2026-12-01,US-balanced,매도,PLX,Protalix BioTherapeutics Inc. (DE),588,3.1668,1862.1,4.66,81.36,4.58,14.0,교체: 점수 상위 40위 밖,v3
+2026-12-01,US-balanced,매도,OSPN,OneSpan Inc.,76,23.6363,1796.36,4.49,67.49,3.91,7.0,교체: 점수 상위 40위 밖,v3
+2026-12-01,US-balanced,매도,ALEC,Alector Inc.,698,2.8272,1973.36,4.93,238.33,13.78,7.0,교체: 점수 상위 40위 밖,v3
+2026-12-01,US-balanced,매도,TASK,TaskUs Inc.,192,9.4605,1816.42,4.54,83.61,4.84,7.0,교체: 점수 상위 40위 밖,v3
+2026-12-01,US-balanced,매도,GEHC,GE HealthCare Technologies Inc.,21,83.0269,1743.56,4.36,38.15,2.24,7.0,교체: 점수 상위 40위 밖,v3
+2026-12-01,US-balanced,매도,RJET,Republic Airways Holdings Inc.,82,19.6004,1607.23,4.02,-115.77,-6.73,7.0,교체: 점수 상위 40위 밖,v3
+2026-12-01,US-balanced,매수,LNC,Lincoln National Corporation,41,42.4424,1740.14,4.35,,,,추천 · 종합 80.9점 · 금융,v3
+2026-12-01,US-balanced,매수,KNTK,Kinetik Holdings Inc.,31,56.6766,1756.98,4.39,,,,추천 · 종합 79.6점 · 에너지·유틸리티,v3
+2026-12-01,US-balanced,매수,PANL,Pangaea Logistics Solutions Ltd.,204,8.6586,1766.36,4.42,,,,추천 · 종합 77.4점 · 운송·물류·여행,v3
+2026-12-01,US-balanced,매수,NUE,Nucor Corporation,6,261.8115,1570.87,3.93,,,,추천 · 종합 77.2점 · 철강·금속·광업,v3
+2026-12-01,US-balanced,매수,LYFT,Lyft Inc.,102,17.2672,1761.26,4.4,,,,추천 · 종합 77.1점 · 기타 서비스,v3
+2026-12-01,US-balanced,매수,FOXA,Fox Corporation,26,66.8268,1737.5,4.34,,,,추천 · 종합 77.1점 · 미디어·엔터·레저,v3
+2026-12-01,US-balanced,매수,TDC,Teradata Corporation,49,35.9859,1763.31,4.41,,,,추천 · 종합 77.0점 · 소프트웨어·인터넷,v3
+2026-12-01,US-balanced,매수,BBY,Best Buy Co. Inc.,17,103.5735,1760.75,4.4,,,,추천 · 종합 77.0점 · 유통·도소매,v3
+2026-12-01,US-balanced-v3,매도,TX,Ternium S.A. Ternium S.A.,36,51.7482,1862.94,4.66,20.18,1.1,21.0,교체: 점수 상위 40위 밖,v3
+2026-12-01,US-balanced-v3,매도,HCI,HCI Group Inc.,9,186.9229,1682.31,4.21,-49.18,-2.85,14.0,교체: 점수 상위 40위 밖,v3
+2026-12-01,US-balanced-v3,매수,PBF,PBF Energy Inc.,29,60.8408,1764.38,4.41,,,,추천 · 종합 76.3점 · 에너지·유틸리티,v3
+2026-12-01,US-balanced-v3,매수,NUE,Nucor Corporation,6,261.8115,1570.87,3.93,,,,추천 · 종합 74.1점 · 철강·금속·광업,v3
+2026-12-01,US-balanced-v3,매수,ETO,Eaton Vance Tax-Advantage Global Dividend Opp,61,29.2692,1785.42,4.46,,,,추천 · 종합 73.6점 · 금융,v3
+2026-12-01,US-balanced-v3,매수,CYPH,Cypherpunk Technologies Inc.,924,1.9519,1803.6,4.51,,,,추천 · 종합 73.2점 · 바이오·제약,v3
+2026-12-01,US-balanced-v3,매수,SAIC,Science Applications International Corporation,11,146.8267,1615.09,4.04,,,,추천 · 종합 72.0점 · 소프트웨어·인터넷,v3
+2026-12-01,US-defensive,매도,TX,Ternium S.A. Ternium S.A.,36,51.7482,1862.94,4.66,20.18,1.1,18.0,교체: 점수 상위 40위 밖,v3
+2026-12-01,US-defensive,매수,PBF,PBF Energy Inc.,28,60.8408,1703.54,4.26,,,,추천 · 종합 76.3점 · 에너지·유틸리티,v3
+2026-12-01,US-random,매도,HCI,HCI Group Inc.,9,186.9229,1682.31,4.21,-50.98,-2.95,18.0,교체: 점수 상위 40위 밖,v3
+2026-12-01,US-random,매도,HBB,Hamilton Beach Brands Holding Company,60,30.4695,1828.17,4.57,32.35,1.81,14.0,교체: 점수 상위 40위 밖,v3
+2026-12-01,US-random,매도,TX,Ternium S.A. Ternium S.A.,37,51.7482,1914.68,4.79,111.71,6.21,14.0,교체: 점수 상위 40위 밖,v3
+2026-12-01,US-random,매도,CXW,CoreCivic Inc.,57,30.979,1765.8,4.41,-11.23,-0.63,14.0,교체: 점수 상위 40위 밖,v3
+2026-12-01,US-random,매도,DK,Delek US Holdings Inc.,30,55.6643,1669.93,4.17,-67.09,-3.87,7.0,교체: 점수 상위 40위 밖,v3
+2026-12-01,US-random,매수,CYPH,Cypherpunk Technologies Inc.,913,1.9519,1782.13,4.46,,,,추천 · 종합 73.2점 · 바이오·제약 · 무작위 선택,v3
+2026-12-01,US-random,매수,NUE,Nucor Corporation,6,261.8115,1570.87,3.93,,,,추천 · 종합 74.1점 · 철강·금속·광업 · 무작위 선택,v3
+2026-12-01,US-random,매수,LCUT,Lifetime Brands Inc.,238,7.4875,1782.02,4.46,,,,추천 · 종합 70.4점 · 기계·조선·방산·항공 · 무작위 선택,v3
+2026-12-01,US-random,매수,SAIC,Science Applications International Corporation,12,146.8267,1761.92,4.4,,,,추천 · 종합 72.0점 · 소프트웨어·인터넷 · 무작위 선택,v3
+2026-12-01,US-random,매수,PBF,PBF Energy Inc.,29,60.8408,1764.38,4.41,,,,추천 · 종합 76.3점 · 에너지·유틸리티 · 무작위 선택,v3
