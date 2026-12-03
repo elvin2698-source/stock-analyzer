@@ -1,98 +1,4 @@
 account,signal_date,side,ticker,name,group,score,rank,target_n,reason
-US-aggressive,2026-12-01,매도,CYPH,Cypherpunk Technologies Inc.,바이오·제약,,0,0,교체: 점수 상위 20위 밖
-US-aggressive,2026-12-01,매도,ETO,Eaton Vance Tax-Advantage Global Dividend Opp,금융,,0,0,교체: 점수 상위 20위 밖
-US-aggressive,2026-12-01,매수,DHT,DHT Holdings Inc.,운송·물류·여행,76.4,1,10,추천 · 종합 76.4점 · 운송·물류·여행
-US-aggressive,2026-12-01,매수,STNG,Scorpio Tankers Inc.,운송·물류·여행,76.0,2,10,추천 · 종합 76.0점 · 운송·물류·여행
-US-aggressive,2026-12-01,매수,HAFN,Hafnia Limited,운송·물류·여행,75.8,3,10,추천 · 종합 75.8점 · 운송·물류·여행
-US-aggressive,2026-12-01,매수,CMBT,CMB.TECH NV,운송·물류·여행,75.8,4,10,추천 · 종합 75.8점 · 운송·물류·여행
-US-aggressive,2026-12-01,매수,ECO,Okeanis Eco Tankers Corp.,운송·물류·여행,75.7,5,10,추천 · 종합 75.7점 · 운송·물류·여행
-US-aggressive,2026-12-01,매수,TRMD,TORM plc,운송·물류·여행,75.5,6,10,추천 · 종합 75.5점 · 운송·물류·여행
-US-aggressive,2026-12-01,매수,DAC,Danaos Corporation,운송·물류·여행,74.9,7,10,추천 · 종합 74.9점 · 운송·물류·여행
-US-aggressive,2026-12-01,매수,BWLP,BW LPG Limited,운송·물류·여행,74.2,8,10,추천 · 종합 74.2점 · 운송·물류·여행
-US-aggressive,2026-12-01,매수,FRO,Frontline Plc,운송·물류·여행,74.1,9,10,추천 · 종합 74.1점 · 운송·물류·여행
-US-aggressive,2026-12-01,매수,LTC,LTC Properties Inc.,건설·부동산,73.7,10,10,추천 · 종합 73.7점 · 건설·부동산
-US-aggressive,2026-12-01,매수,ZIM,ZIM Integrated Shipping Services Ltd.,운송·물류·여행,73.3,11,10,추천 · 종합 73.3점 · 운송·물류·여행
-US-aggressive,2026-12-01,매수,ASC,Ardmore Shipping Corporation,운송·물류·여행,73.2,12,10,추천 · 종합 73.2점 · 운송·물류·여행
-US-aggressive,2026-12-01,매수,OGN,Organon & Co.,바이오·제약,73.1,13,10,추천 · 종합 73.1점 · 바이오·제약
-US-aggressive,2026-12-01,매수,CF,CF Industries Holdings Inc.,화학·소재,73.1,14,10,추천 · 종합 73.1점 · 화학·소재
-US-aggressive,2026-12-01,매수,SAIC,Science Applications International Corporation,소프트웨어·인터넷,73.0,15,10,추천 · 종합 73.0점 · 소프트웨어·인터넷
-US-aggressive,2026-12-01,매수,GSL,Global Ship Lease Inc New,운송·물류·여행,72.9,16,10,추천 · 종합 72.9점 · 운송·물류·여행
-US-aggressive,2026-12-01,매수,TNK,Teekay Tankers Ltd.,운송·물류·여행,72.6,17,10,추천 · 종합 72.6점 · 운송·물류·여행
-US-aggressive,2026-12-01,매수,LNC,Lincoln National Corporation,금융,72.4,18,10,추천 · 종합 72.4점 · 금융
-US-aggressive,2026-12-01,매수,APA,APA Corporation,에너지·유틸리티,72.3,19,10,추천 · 종합 72.3점 · 에너지·유틸리티
-US-aggressive,2026-12-01,매수,DK,Delek US Holdings Inc.,에너지·유틸리티,72.3,20,10,추천 · 종합 72.3점 · 에너지·유틸리티
-US-aggressive,2026-12-01,매수,RCBC,River City Bank Common stock,금융,72.3,21,10,추천 · 종합 72.3점 · 금융
-US-aggressive,2026-12-01,매수,NAT,Nordic American Tankers Limited,운송·물류·여행,72.1,22,10,추천 · 종합 72.1점 · 운송·물류·여행
-US-aggressive,2026-12-01,매수,EPD,Enterprise Products Partners L.P.,에너지·유틸리티,72.1,23,10,추천 · 종합 72.1점 · 에너지·유틸리티
-US-aggressive,2026-12-01,매수,SHIP,Seanergy Maritime Holdings Corp.,운송·물류·여행,71.9,24,10,추천 · 종합 71.9점 · 운송·물류·여행
-US-aggressive,2026-12-01,매수,MEOH,Methanex Corporation,화학·소재,71.8,25,10,추천 · 종합 71.8점 · 화학·소재
-US-aggressive,2026-12-01,매수,SLDE,Slide Insurance Holdings Inc.,금융,71.8,26,10,추천 · 종합 71.8점 · 금융
-US-aggressive,2026-12-01,매수,CARE,Carter Bankshares Inc.,금융,71.6,27,10,추천 · 종합 71.6점 · 금융
-US-aggressive,2026-12-01,매수,UVE,UNIVERSAL INSURANCE HOLDINGS INC,금융,71.3,28,10,추천 · 종합 71.3점 · 금융
-US-aggressive,2026-12-01,매수,KSPI,Joint Stock Company Kaspi.kz American Depository Shares,기타 서비스,71.3,29,10,추천 · 종합 71.3점 · 기타 서비스
-US-aggressive,2026-12-01,매수,SBLK,Star Bulk Carriers Corp.,운송·물류·여행,70.9,30,10,추천 · 종합 70.9점 · 운송·물류·여행
-US-stable,2026-12-01,매도,LPG,Dorian LPG Ltd.,운송·물류·여행,,0,0,교체: 점수 상위 40위 밖
-US-stable,2026-12-01,매도,BFH,Bread Financial Holdings Inc.,금융,,0,0,교체: 점수 상위 40위 밖
-US-stable,2026-12-01,매수,PBF,PBF Energy Inc.,에너지·유틸리티,77.0,1,20,추천 · 종합 77.0점 · 에너지·유틸리티
-US-stable,2026-12-01,매수,DHT,DHT Holdings Inc.,운송·물류·여행,76.4,2,20,추천 · 종합 76.4점 · 운송·물류·여행
-US-stable,2026-12-01,매수,STNG,Scorpio Tankers Inc.,운송·물류·여행,76.0,3,20,추천 · 종합 76.0점 · 운송·물류·여행
-US-stable,2026-12-01,매수,ECO,Okeanis Eco Tankers Corp.,운송·물류·여행,75.7,4,20,추천 · 종합 75.7점 · 운송·물류·여행
-US-stable,2026-12-01,매수,TRMD,TORM plc,운송·물류·여행,75.5,5,20,추천 · 종합 75.5점 · 운송·물류·여행
-US-stable,2026-12-01,매수,DINO,HF Sinclair Corporation,에너지·유틸리티,75.4,6,20,추천 · 종합 75.4점 · 에너지·유틸리티
-US-stable,2026-12-01,매수,DAC,Danaos Corporation,운송·물류·여행,74.9,7,20,추천 · 종합 74.9점 · 운송·물류·여행
-US-stable,2026-12-01,매수,BWLP,BW LPG Limited,운송·물류·여행,74.2,8,20,추천 · 종합 74.2점 · 운송·물류·여행
-US-stable,2026-12-01,매수,FRO,Frontline Plc,운송·물류·여행,74.1,9,20,추천 · 종합 74.1점 · 운송·물류·여행
-US-stable,2026-12-01,매수,ZIM,ZIM Integrated Shipping Services Ltd.,운송·물류·여행,73.3,10,20,추천 · 종합 73.3점 · 운송·물류·여행
-US-stable,2026-12-01,매수,CF,CF Industries Holdings Inc.,화학·소재,73.1,11,20,추천 · 종합 73.1점 · 화학·소재
-US-stable,2026-12-01,매수,SAIC,Science Applications International Corporation,소프트웨어·인터넷,73.0,12,20,추천 · 종합 73.0점 · 소프트웨어·인터넷
-US-stable,2026-12-01,매수,TNK,Teekay Tankers Ltd.,운송·물류·여행,72.6,13,20,추천 · 종합 72.6점 · 운송·물류·여행
-US-stable,2026-12-01,매수,APA,APA Corporation,에너지·유틸리티,72.3,14,20,추천 · 종합 72.3점 · 에너지·유틸리티
-US-stable,2026-12-01,매수,DK,Delek US Holdings Inc.,에너지·유틸리티,72.3,15,20,추천 · 종합 72.3점 · 에너지·유틸리티
-US-stable,2026-12-01,매수,EPD,Enterprise Products Partners L.P.,에너지·유틸리티,72.1,16,20,추천 · 종합 72.1점 · 에너지·유틸리티
-US-stable,2026-12-01,매수,MEOH,Methanex Corporation,화학·소재,71.8,17,20,추천 · 종합 71.8점 · 화학·소재
-US-stable,2026-12-01,매수,SLDE,Slide Insurance Holdings Inc.,금융,71.8,18,20,추천 · 종합 71.8점 · 금융
-US-stable,2026-12-01,매수,SBLK,Star Bulk Carriers Corp.,운송·물류·여행,70.9,19,20,추천 · 종합 70.9점 · 운송·물류·여행
-US-stable,2026-12-01,매수,PBR,Petroleo Brasileiro S.A. Petrobras,에너지·유틸리티,70.8,20,20,추천 · 종합 70.8점 · 에너지·유틸리티
-US-stable,2026-12-01,매수,EC,Ecopetrol S.A.,에너지·유틸리티,70.3,21,20,추천 · 종합 70.3점 · 에너지·유틸리티
-US-stable,2026-12-01,매수,SHEL,Shell PLC,에너지·유틸리티,70.1,22,20,추천 · 종합 70.1점 · 에너지·유틸리티
-US-stable,2026-12-01,매수,OKE,ONEOK Inc.,에너지·유틸리티,70.0,23,20,추천 · 종합 70.0점 · 에너지·유틸리티
-US-stable,2026-12-01,매수,PSX,Phillips 66,에너지·유틸리티,69.5,24,20,중립 · 종합 69.5점 · 에너지·유틸리티
-US-stable,2026-12-01,매수,RNG,RingCentral Inc.,소프트웨어·인터넷,69.5,25,20,중립 · 종합 69.5점 · 소프트웨어·인터넷
-US-stable,2026-12-01,매수,HCI,HCI Group Inc.,금융,69.5,26,20,중립 · 종합 69.5점 · 금융
-US-stable,2026-12-01,매수,CVE,Cenovus Energy Inc,에너지·유틸리티,69.4,27,20,중립 · 종합 69.4점 · 에너지·유틸리티
-US-stable,2026-12-01,매수,TTE,TotalEnergies SE,에너지·유틸리티,69.3,28,20,중립 · 종합 69.3점 · 에너지·유틸리티
-US-stable,2026-12-01,매수,CNQ,Canadian Natural Resources Limited,에너지·유틸리티,69.2,29,20,중립 · 종합 69.2점 · 에너지·유틸리티
-US-stable,2026-12-01,매수,CET,Central Securities Corporation,금융,69.2,30,20,중립 · 종합 69.2점 · 금융
-US-stable,2026-12-01,매수,EOG,EOG Resources Inc.,에너지·유틸리티,69.1,31,20,중립 · 종합 69.1점 · 에너지·유틸리티
-US-stable,2026-12-01,매수,FMX,Fomento Economico Mexicano S.A.B. de C.V.,식음료·농수산,69.0,32,20,중립 · 종합 69.0점 · 식음료·농수산
-US-stable,2026-12-01,매수,PLGO,Pelagos Insurance Capital Limited,금융,68.9,33,20,중립 · 종합 68.9점 · 금융
-US-stable,2026-12-01,매수,AER,AerCap Holdings N.V.,기타 서비스,68.9,34,20,중립 · 종합 68.9점 · 기타 서비스
-US-stable,2026-12-01,매수,HG,Hamilton Insurance Group Ltd.,금융,68.9,35,20,중립 · 종합 68.9점 · 금융
-US-stable,2026-12-01,매수,BMY,Bristol-Myers Squibb Company,바이오·제약,68.8,36,20,중립 · 종합 68.8점 · 바이오·제약
-US-stable,2026-12-01,매수,SPNT,SiriusPoint Ltd.,금융,68.8,37,20,중립 · 종합 68.8점 · 금융
-US-stable,2026-12-01,매수,MPC,Marathon Petroleum Corporation,에너지·유틸리티,68.8,38,20,중립 · 종합 68.8점 · 에너지·유틸리티
-US-stable,2026-12-01,매수,EQNR,Equinor ASA,에너지·유틸리티,68.8,39,20,중립 · 종합 68.8점 · 에너지·유틸리티
-US-stable,2026-12-01,매수,VTMX,Corporacion Inmobiliaria Vesta S.A.B de C.V.,건설·부동산,68.7,40,20,중립 · 종합 68.7점 · 건설·부동산
-US-stable,2026-12-01,매수,GHC,Graham Holdings Company,건설·부동산,68.7,41,20,중립 · 종합 68.7점 · 건설·부동산
-US-stable,2026-12-01,매수,CHRD,Chord Energy Corporation,에너지·유틸리티,68.6,42,20,중립 · 종합 68.6점 · 에너지·유틸리티
-US-stable,2026-12-01,매수,VLO,Valero Energy Corporation,에너지·유틸리티,68.2,43,20,중립 · 종합 68.2점 · 에너지·유틸리티
-US-stable,2026-12-01,매수,TX,Ternium S.A. Ternium S.A.,철강·금속·광업,68.0,44,20,중립 · 종합 68.0점 · 철강·금속·광업
-US-stable,2026-12-01,매수,WLY,John Wiley & Sons Inc.,미디어·엔터·레저,68.0,45,20,중립 · 종합 68.0점 · 미디어·엔터·레저
-US-stable,2026-12-01,매수,TS,Tenaris S.A.,철강·금속·광업,68.0,46,20,중립 · 종합 68.0점 · 철강·금속·광업
-US-stable,2026-12-01,매수,SU,Suncor Energy  Inc.,에너지·유틸리티,67.9,47,20,중립 · 종합 67.9점 · 에너지·유틸리티
-US-stable,2026-12-01,매수,HRB,H&R Block Inc.,기타 서비스,67.8,48,20,중립 · 종합 67.8점 · 기타 서비스
-US-stable,2026-12-01,매수,SNX,TD SYNNEX Corporation,소프트웨어·인터넷,67.8,49,20,중립 · 종합 67.8점 · 소프트웨어·인터넷
-US-stable,2026-12-01,매수,AES,The AES Corporation,에너지·유틸리티,67.6,50,20,중립 · 종합 67.6점 · 에너지·유틸리티
-US-stable,2026-12-01,매수,GM,General Motors Company,자동차·부품,67.6,51,20,중립 · 종합 67.6점 · 자동차·부품
-US-stable,2026-12-01,매수,PURR,Hyperliquid Strategies Inc,금융,67.4,52,20,중립 · 종합 67.4점 · 금융
-US-stable,2026-12-01,매수,ALL,Allstate Corporation (The),금융,67.4,53,20,중립 · 종합 67.4점 · 금융
-US-stable,2026-12-01,매수,CNK,Cinemark Holdings Inc Cinemark Holdings Inc.,미디어·엔터·레저,67.3,54,20,중립 · 종합 67.3점 · 미디어·엔터·레저
-US-stable,2026-12-01,매수,HAS,Hasbro Inc.,미디어·엔터·레저,66.9,55,20,중립 · 종합 66.9점 · 미디어·엔터·레저
-US-stable,2026-12-01,매수,RS,Reliance Inc.,철강·금속·광업,66.9,56,20,중립 · 종합 66.9점 · 철강·금속·광업
-US-stable,2026-12-01,매수,LNG,Cheniere Energy Inc.,에너지·유틸리티,66.8,57,20,중립 · 종합 66.8점 · 에너지·유틸리티
-US-stable,2026-12-01,매수,RNR,RenaissanceRe Holdings Ltd.,금융,66.8,58,20,중립 · 종합 66.8점 · 금융
-US-stable,2026-12-01,매수,STLD,Steel Dynamics Inc.,철강·금속·광업,66.8,59,20,중립 · 종합 66.8점 · 철강·금속·광업
-US-stable,2026-12-01,매수,COKE,Coca-Cola Consolidated Inc.,식음료·농수산,66.6,60,20,중립 · 종합 66.6점 · 식음료·농수산
 KR-aggressive,2026-12-02,매수,120240,대정화금,화학·소재,72.3,1,10,추천 · 종합 72.3점 · 화학·소재
 KR-aggressive,2026-12-02,매수,044450,KSS해운,운송·물류·여행,71.9,2,10,추천 · 종합 71.9점 · 운송·물류·여행
 KR-aggressive,2026-12-02,매수,100030,인지소프트,소프트웨어·인터넷,71.8,3,10,추천 · 종합 71.8점 · 소프트웨어·인터넷
@@ -101,3 +7,34 @@ KR-aggressive,2026-12-02,매수,016380,KG스틸,철강·금속·광업,70.4,5,10
 KR-aggressive,2026-12-02,매수,104480,티케이케미칼,화학·소재,70.3,6,10,추천 · 종합 70.3점 · 화학·소재
 KR-aggressive,2026-12-02,매수,071200,인피니트헬스케어,소프트웨어·인터넷,70.3,7,10,추천 · 종합 70.3점 · 소프트웨어·인터넷
 KR-aggressive,2026-12-02,매수,013990,아가방컴퍼니,유통·도소매,70.0,8,10,추천 · 종합 70.0점 · 유통·도소매
+US-aggressive,2026-12-02,매도,INSW,International Seaways Inc.,운송·물류·여행,,0,0,교체: 점수 상위 20위 밖
+US-aggressive,2026-12-02,매수,HAFN,Hafnia Limited,운송·물류·여행,75.3,1,10,추천 · 종합 75.3점 · 운송·물류·여행
+US-aggressive,2026-12-02,매수,STNG,Scorpio Tankers Inc.,운송·물류·여행,74.9,2,10,추천 · 종합 74.9점 · 운송·물류·여행
+US-aggressive,2026-12-02,매수,TRMD,TORM plc,운송·물류·여행,74.4,3,10,추천 · 종합 74.4점 · 운송·물류·여행
+US-aggressive,2026-12-02,매수,DHT,DHT Holdings Inc.,운송·물류·여행,74.2,4,10,추천 · 종합 74.2점 · 운송·물류·여행
+US-aggressive,2026-12-02,매수,DAC,Danaos Corporation,운송·물류·여행,74.1,5,10,추천 · 종합 74.1점 · 운송·물류·여행
+US-aggressive,2026-12-02,매수,CMBT,CMB.TECH NV,운송·물류·여행,74.1,6,10,추천 · 종합 74.1점 · 운송·물류·여행
+US-aggressive,2026-12-02,매수,LNC,Lincoln National Corporation,금융,74.0,7,10,추천 · 종합 74.0점 · 금융
+US-aggressive,2026-12-02,매수,ZIM,ZIM Integrated Shipping Services Ltd.,운송·물류·여행,74.0,8,10,추천 · 종합 74.0점 · 운송·물류·여행
+US-aggressive,2026-12-02,매수,MATX,Matson Inc.,운송·물류·여행,73.2,9,10,추천 · 종합 73.2점 · 운송·물류·여행
+US-aggressive,2026-12-02,매수,ECO,Okeanis Eco Tankers Corp.,운송·물류·여행,73.1,10,10,추천 · 종합 73.1점 · 운송·물류·여행
+US-aggressive,2026-12-02,매수,SAIC,Science Applications International Corporation,소프트웨어·인터넷,72.9,11,10,추천 · 종합 72.9점 · 소프트웨어·인터넷
+US-aggressive,2026-12-02,매수,ETO,Eaton Vance Tax-Advantage Global Dividend Opp,금융,72.8,12,10,추천 · 종합 72.8점 · 금융
+US-aggressive,2026-12-02,매수,FRO,Frontline Plc,운송·물류·여행,72.8,13,10,추천 · 종합 72.8점 · 운송·물류·여행
+US-aggressive,2026-12-02,매수,ATNI,ATN International Inc.,IT하드웨어·통신장비,72.7,14,10,추천 · 종합 72.7점 · IT하드웨어·통신장비
+US-aggressive,2026-12-02,매수,CYPH,Cypherpunk Technologies Inc.,바이오·제약,72.7,15,10,추천 · 종합 72.7점 · 바이오·제약
+US-aggressive,2026-12-02,매수,RCBC,River City Bank Common stock,금융,72.6,16,10,추천 · 종합 72.6점 · 금융
+US-aggressive,2026-12-02,매수,TWIN,Twin Disc Incorporated,기계·조선·방산·항공,72.3,17,10,추천 · 종합 72.3점 · 기계·조선·방산·항공
+US-aggressive,2026-12-02,매수,KSPI,Joint Stock Company Kaspi.kz American Depository Shares,기타 서비스,72.2,18,10,추천 · 종합 72.2점 · 기타 서비스
+US-aggressive,2026-12-02,매수,SHEL,Shell PLC,에너지·유틸리티,72.2,19,10,추천 · 종합 72.2점 · 에너지·유틸리티
+US-aggressive,2026-12-02,매수,UVE,UNIVERSAL INSURANCE HOLDINGS INC,금융,72.1,20,10,추천 · 종합 72.1점 · 금융
+US-aggressive,2026-12-02,매수,BWLP,BW LPG Limited,운송·물류·여행,72.0,21,10,추천 · 종합 72.0점 · 운송·물류·여행
+US-aggressive,2026-12-02,매수,CARE,Carter Bankshares Inc.,금융,71.9,22,10,추천 · 종합 71.9점 · 금융
+US-aggressive,2026-12-02,매수,ASC,Ardmore Shipping Corporation,운송·물류·여행,71.9,23,10,추천 · 종합 71.9점 · 운송·물류·여행
+US-aggressive,2026-12-02,매수,CF,CF Industries Holdings Inc.,화학·소재,71.8,24,10,추천 · 종합 71.8점 · 화학·소재
+US-aggressive,2026-12-02,매수,TNK,Teekay Tankers Ltd.,운송·물류·여행,71.6,25,10,추천 · 종합 71.6점 · 운송·물류·여행
+US-aggressive,2026-12-02,매수,TTE,TotalEnergies SE,에너지·유틸리티,71.4,26,10,추천 · 종합 71.4점 · 에너지·유틸리티
+US-aggressive,2026-12-02,매수,GRVY,GRAVITY Co. Ltd. American Depository Shares,소프트웨어·인터넷,71.2,27,10,추천 · 종합 71.2점 · 소프트웨어·인터넷
+US-aggressive,2026-12-02,매수,VTMX,Corporacion Inmobiliaria Vesta S.A.B de C.V.,건설·부동산,71.0,28,10,추천 · 종합 71.0점 · 건설·부동산
+US-aggressive,2026-12-02,매수,PBR,Petroleo Brasileiro S.A. Petrobras,에너지·유틸리티,70.8,29,10,추천 · 종합 70.8점 · 에너지·유틸리티
+US-aggressive,2026-12-02,매수,GSL,Global Ship Lease Inc New,운송·물류·여행,70.8,30,10,추천 · 종합 70.8점 · 운송·물류·여행

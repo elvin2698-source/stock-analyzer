@@ -572,3 +572,18 @@ date,account,side,ticker,name,shares,price,amount,cost,pnl,pnl_pct,held_days,rea
 2026-12-02,KR-stable,매수,028050,삼성E&A,39,61161.1,2385282.9,357.79,,,,중립 · 종합 63.2점 · 건설·부동산,v3
 2026-12-02,KR-stable,매수,011200,HMM,106,22822.8,2419216.8,362.88,,,,중립 · 종합 61.8점 · 운송·물류·여행,v3
 2026-12-02,KR-stable,매수,018670,SK가스,10,222222.0,2222220.0,333.33,,,,중립 · 종합 60.3점 · 유통·도소매,v3
+2026-12-02,US-aggressive,매도,CYPH,Cypherpunk Technologies Inc.,2062,1.7483,3604.89,9.01,98.89,2.83,5.0,교체: 점수 상위 20위 밖,v3
+2026-12-02,US-aggressive,매도,ETO,Eaton Vance Tax-Advantage Global Dividend Opp,121,29.5205,3571.97,8.93,12.61,0.36,1.0,교체: 점수 상위 20위 밖,v3
+2026-12-02,US-aggressive,매수,LTC,LTC Properties Inc.,84,41.7517,3507.14,8.77,,,,추천 · 종합 73.7점 · 건설·부동산,v3
+2026-12-02,US-aggressive,매수,OGN,Organon & Co.,253,13.9439,3527.81,8.82,,,,추천 · 종합 73.1점 · 바이오·제약,v3
+2026-12-02,US-stable,매도,LPG,Dorian LPG Ltd.,38,47.3926,1800.92,4.5,-49.99,-2.71,19.0,교체: 점수 상위 40위 밖,v3
+2026-12-02,US-stable,매도,BFH,Bread Financial Holdings Inc.,18,89.3206,1607.77,4.02,-176.36,-9.91,19.0,교체: 점수 상위 40위 밖,v3
+2026-12-02,US-stable,매수,PBF,PBF Energy Inc.,29,60.4604,1753.35,4.38,,,,추천 · 종합 77.0점 · 에너지·유틸리티,v3
+2026-12-02,US-stable,매수,DHT,DHT Holdings Inc.,80,22.1021,1768.17,4.42,,,,추천 · 종합 76.4점 · 운송·물류·여행,v3
+2026-12-02,US-stable,매수,DINO,HF Sinclair Corporation,19,92.4123,1755.83,4.39,,,,추천 · 종합 75.4점 · 에너지·유틸리티,v3
+2026-12-02,US-stable,매수,CF,CF Industries Holdings Inc.,14,121.5965,1702.35,4.26,,,,추천 · 종합 73.1점 · 화학·소재,v3
+2026-12-02,US-stable,매수,SAIC,Science Applications International Corporation,11,148.148,1629.63,4.07,,,,추천 · 종합 73.0점 · 소프트웨어·인터넷,v3
+2026-12-02,US-stable,매수,APA,APA Corporation,36,48.2632,1737.48,4.34,,,,추천 · 종합 72.3점 · 에너지·유틸리티,v3
+2026-12-02,US-stable,매수,MEOH,Methanex Corporation,27,65.1651,1759.46,4.4,,,,추천 · 종합 71.8점 · 화학·소재,v3
+2026-12-02,US-stable,매수,SLDE,Slide Insurance Holdings Inc.,72,24.3743,1754.95,4.39,,,,추천 · 종합 71.8점 · 금융,v3
+2026-12-02,US-stable,매수,RNG,RingCentral Inc.,22,69.2692,1523.92,3.81,,,,중립 · 종합 69.5점 · 소프트웨어·인터넷,v3
