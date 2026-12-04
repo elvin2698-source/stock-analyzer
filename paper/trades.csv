@@ -589,3 +589,6 @@ date,account,side,ticker,name,shares,price,amount,cost,pnl,pnl_pct,held_days,rea
 2026-12-02,US-stable,매수,RNG,RingCentral Inc.,22,69.2692,1523.92,3.81,,,,중립 · 종합 69.5점 · 소프트웨어·인터넷,v3
 2026-12-03,US-aggressive,매도,INSW,International Seaways Inc.,34,105.0349,3571.19,8.93,-63.58,-1.75,20.0,교체: 점수 상위 20위 밖,v3
 2026-12-03,US-aggressive,매수,HAFN,Hafnia Limited,389,8.999,3500.61,8.75,,,,추천 · 종합 75.3점 · 운송·물류·여행,v3
+2026-12-04,US-aggressive,매도,CIB,Grupo Cibest S.A.,41,78.2217,3207.09,8.02,-445.84,-12.23,21.0,교체: 점수 상위 20위 밖,v3
+2026-12-04,US-aggressive,매수,ETO,Eaton Vance Tax-Advantage Global Dividend Opp,120,29.1992,3503.9,8.76,,,,추천 · 종합 73.3점 · 금융,v3
+2026-12-04,US-stable,매도,CIB,Grupo Cibest S.A.,20,78.2217,1564.43,3.91,-217.48,-12.23,21.0,"손절 (-11.4%, 기준 -10%)",v3

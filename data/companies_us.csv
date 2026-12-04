@@ -127,7 +127,7 @@ AIIR,Air Global PLC,NASDAQ,Consumer Discretionary,Tobacco,United Arab Emirates,1
 AIMD,Ainos Inc.,NASDAQ,Technology,Computer peripheral equipment,United States,6506407.0,,3.9692981,-227.927,0.0,2026-12-03
 AIMDW,Ainos Inc. Warrants,NASDAQ,Technology,Computer peripheral equipment,United States,310189.0,,0.16008772,-227.927,,2026-12-03
 AIOK,AI OKTO CORP.,NASDAQ,Consumer Discretionary,Marine Transportation,Cyprus,36975244.0,,,,0.0,2026-12-03
-AIOS,AIOS Tech Inc.,NASDAQ,Industrials,Metal Fabrications,China,51640850.0,,0.7794069,-251.79299999999998,0.0,2026-12-03
+AIOS,AIOS Tech Inc.,NASDAQ,Industrials,Metal Fabrications,China,260307520.0,,0.7794069,-251.79299999999998,0.0,2026-12-03
 AIOT,PowerFleet Inc.,NASDAQ,Telecommunications,Telecommunications Equipment,United States,312424784.0,,0.6335093,-4.3,0.0,2026-12-02
 AIP,Arteris Inc.,NASDAQ,Technology,Semiconductors,United States,1004648293.0,,14.509804,-153.2,0.0,2026-12-02
 AIRE,reAlpha Tech Corp.,NASDAQ,Finance,Real Estate,United States,3475406.0,,0.17967889,-195.29899,0.0,2026-12-03
@@ -222,7 +222,7 @@ ANT,Anthropic PBC,NASDAQ,Technology,Computer Software: Prepackaged Software,Unit
 ANTA,Antalpha Platform Holding Company,NASDAQ,Finance,Investment Bankers/Brokers/Service,Singapore,45496000.0,5.8863635,0.27742073,0.538,0.0,2026-12-03
 ANTX,AN2 Therapeutics Inc.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,United States,239424432.0,,2.574009,-51.337004,0.0,2026-12-02
 AOSL,Alpha and Omega Semiconductor Limited,NASDAQ,Technology,Semiconductors,Bermuda,850925208.0,,1.1014767,-5.664000000000001,0.0,2026-12-02
-AOUT,American Outdoor Brands Inc.,NASDAQ,Consumer Discretionary,Recreational Games/Products/Toys,United States,260249660.0,,1.3693217,-2.352,0.0,2026-12-02
+AOUT,American Outdoor Brands Inc.,NASDAQ,Consumer Discretionary,Recreational Games/Products/Toys,United States,261354087.0,,1.3693217,-2.352,0.0,2026-12-02
 APA,APA Corporation,NASDAQ,Energy,Oil & Gas Production,United States,15177850206.0,7.604878,2.2140694,33.321998,2.17,2026-11-30
 APC,ARKO Petroleum Corp.,NASDAQ,Energy,Oil Refining/Marketing,United States,791431949.0,15.924731,2.8426104,28.659000000000002,8.65,2026-12-02
 APEI,American Public Education Inc.,NASDAQ,Real Estate,Other Consumer Services,United States,782558878.0,17.288,2.5232065,15.555,0.0,2026-12-02
@@ -237,7 +237,7 @@ APPF,AppFolio Inc.,NASDAQ,Technology,Computer Software: Prepackaged Software,Uni
 APPN,Appian Corporation,NASDAQ,Technology,Computer Software: Prepackaged Software,United States,4016743580.0,,,,0.0,2026-12-01
 APPS,Digital Turbine Inc.,NASDAQ,Miscellaneous,Multi-Sector Companies,United States,883740664.0,,4.2733455,-3.023,0.0,2026-12-02
 APRE,Aprea Therapeutics Inc. Common stock,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,United States,4336811.0,,0.13535774,-60.868,0.0,2026-12-03
-APVO,Aptevo Therapeutics Inc.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,United States,1205793.0,0.003908207,0.26989618,-239.1,0.0,2026-12-03
+APVO,Aptevo Therapeutics Inc.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,United States,1249293.0,0.003908207,0.26989618,-239.1,0.0,2026-12-03
 APWC,Asia Pacific Wire & Cable Corporation Ltd.,NASDAQ,Industrials,Telecommunications Equipment,Taiwan,43706401.0,4.0384617,0.20937188,4.755,0.0,2026-12-03
 APXC,Apex Critical Metals Corp.,NASDAQ,,,Canada,395066704.0,,2.3472867,-66.952,0.0,2026-12-02
 APYX,Apyx Medical Corporation,NASDAQ,Health Care,Medical/Dental Instruments,United States,102993236.0,,11.091702,-102.513,0.0,2026-12-03
@@ -392,7 +392,7 @@ BCIC,BCP Investment Corporation,NASDAQ,Finance,Finance: Consumer Services,United
 BCML,BayCom Corp,NASDAQ,Finance,Major Banks,United States,327494309.0,35.57647,0.9838306,2.7560001,3.97,2026-12-02
 BCPC,Balchem Corporation,NASDAQ,Industrials,Major Chemicals,United States,5250249471.0,31.46692,3.9927082,13.019,57.99999999999999,2026-12-01
 BCRX,BioCryst Pharmaceuticals Inc.,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),United States,2004361306.0,,,,0.0,2026-12-01
-BCTX,BriaCell Therapeutics Corp.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,Canada,27987281.0,,1.8693573,-214.78798,0.0,2026-12-03
+BCTX,BriaCell Therapeutics Corp.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,Canada,28076717.0,,1.8693573,-214.78798,0.0,2026-12-03
 BCTXL,BriaCell Therapeutics Corp. Warrant expiring 2031,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,Canada,8077452.0,,0.5204461,-214.78798,,2026-12-03
 BCTXZ,BriaCell Therapeutics Corp. Warrant expiring 2030,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,Canada,945717.0,,0.07408391,-214.78798,,2026-12-03
 BCYC,Bicycle Therapeutics plc,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,United Kingdom,234814099.0,,0.4723646,-25.235000000000003,0.0,2026-12-02
@@ -483,7 +483,7 @@ BNAIW,Brand Engagement Network Inc. Warrant,NASDAQ,Technology,EDP Services,Unite
 BNC,BNB Standard Corporation,NASDAQ,Consumer Staples,Farming/Seeds/Milling,United States,132906736.0,0.011490342,0.43249395,70.88799999999999,0.0,2026-12-02
 BNCWW,BNB Standard Corporation Warrant,NASDAQ,Consumer Staples,Farming/Seeds/Milling,United States,126810.0,,0.00035566938,70.88799999999999,,2026-12-03
 BNCWZ,BNB Standard Corporation Warrant,NASDAQ,Consumer Staples,Farming/Seeds/Milling,United States,5126054.0,,0.01495234,70.88799999999999,,2026-12-03
-BNGO,Bionano Genomics Inc.,NASDAQ,Industrials,Biotechnology: Laboratory Analytical Instruments,United States,14128890.0,,0.52681994,-77.200997,0.0,2026-12-03
+BNGO,Bionano Genomics Inc.,NASDAQ,Industrials,Biotechnology: Laboratory Analytical Instruments,United States,17418863.0,,0.52681994,-77.200997,0.0,2026-12-03
 BNKK,Bonk Inc.,NASDAQ,Consumer Discretionary,Package Goods/Cosmetics,United States,6195269.0,,0.23858388,-110.053,0.0,2026-12-03
 BNR,Burning Rock Biotech Limited,NASDAQ,Health Care,Medical Specialities,China,155664023.0,,2.152285,-12.818999999999999,0.0,2026-12-02
 BNTC,Benitec Biopharma Inc.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,United States,343130909.0,,1.8860551,-37.612,0.0,2026-12-02
@@ -556,7 +556,7 @@ BWEN,Broadwind Inc.,NASDAQ,Telecommunications,Metal Fabrications,United States,5
 BWFG,Bankwell Financial Group Inc.,NASDAQ,Finance,Major Banks,United States,539861944.0,11.968475,1.5901897,14.524001,1.17,2026-12-02
 BWIN,The Baldwin Insurance Group Inc.,NASDAQ,Finance,Specialty Insurers,United States,4531258718.0,,3.685113,-14.766000000000002,0.0,2026-12-01
 BXBL,BOXABL Inc. Common stock,NASDAQ,Consumer Discretionary,Homebuilding,United States,215394539.0,,11.15641,-105.62800000000001,0.0,2026-12-02
-BYAH,Park Ha Biological Technology Co. Ltd.,NASDAQ,Consumer Discretionary,Package Goods/Cosmetics,China,7227862.0,,0.26968345,-113.036,0.0,2026-12-03
+BYAH,Park Ha Biological Technology Co. Ltd.,NASDAQ,Consumer Discretionary,Package Goods/Cosmetics,China,11588745.0,,0.26968345,-113.036,0.0,2026-12-03
 BYFC,Broadway Financial Corporation,NASDAQ,Finance,Savings Institutions,United States,97123967.0,69.799995,0.88101655,1.717,0.0,2026-12-03
 BYND,Beyond Meat Inc.,NASDAQ,Consumer Staples,Packaged Foods,United States,121767852.0,0.35599077,2.1357164,,0.0,2026-12-03
 BYRN,Byrna Technologies Inc.,NASDAQ,Miscellaneous,Industrial Machinery/Components,United States,74895213.0,,1.3757962,-14.940999999999999,0.0,2026-12-03
@@ -579,9 +579,9 @@ CALC,CalciMedica Inc.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparati
 CALM,Cal-Maine Foods Inc.,NASDAQ,Consumer Staples,Farming/Seeds/Milling,United States,3107189977.0,54.88618,1.2325417,2.378,3.63,2026-12-01
 CAMP,CAMP4 Therapeutics Corporation,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,United States,297454908.0,,2.4194493,-146.115,0.0,2026-12-02
 CAMT,Camtek Ltd.,NASDAQ,Technology,Electronic Components,Israel,4863863945.0,38.454887,6.3349233,20.064999999999998,0.0,2026-12-01
-CAN,Canaan Inc.,NASDAQ,Finance,Finance: Consumer Services,China,81522905.0,,0.31466994,-77.327,0.0,2026-12-03
+CAN,Canaan Inc.,NASDAQ,Finance,Finance: Consumer Services,China,3260916.0,,0.31466994,-77.327,0.0,2026-12-03
 CAPR,Capricor Therapeutics Inc.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,United States,128784783.0,,0.51829267,-100.467,0.0,2026-12-03
-CAPS,Capstone Holding Corp.,NASDAQ,Consumer Discretionary,RETAIL: Building Materials,United States,1309539.0,,0.09389988,-101.856,0.0,2026-12-03
+CAPS,Capstone Holding Corp.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,United States,1309539.0,,0.09389988,-101.856,0.0,2026-12-03
 CAR,Avis Budget Group Inc.,NASDAQ,Consumer Discretionary,Rental/Leasing Companies,United States,5068503953.0,,,,0.0,2026-12-01
 CARE,Carter Bankshares Inc.,NASDAQ,Finance,Major Banks,United States,614942819.0,4.817259,1.1936105,27.860000000000003,1.4,2026-12-02
 CARG,CarGurus Inc.,NASDAQ,Technology,EDP Services,United States,2902687600.0,16.024752,9.512195,55.386,0.0,2026-12-01
@@ -600,7 +600,7 @@ CBIO,Crescent Biopharma Inc.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Pr
 CBK,Commercial Bancgroup Inc.,NASDAQ,Finance,Major Banks,United States,441056973.0,11.050847,1.4357438,14.649001,1.47,2026-12-02
 CBLL,CeriBell Inc.,NASDAQ,Health Care,Biotechnology: Electromedical & Electrotherapeutic Apparatus,United States,1143691045.0,,9.801849,-52.471000000000004,0.0,2026-12-02
 CBNK,Capital Bancorp Inc.,NASDAQ,Finance,Major Banks,United States,643425516.0,12.145016,1.5214018,13.175,1.28,2026-12-02
-CBRL,Cracker Barrel Old Country Store Inc,NASDAQ,Consumer Discretionary,Restaurants,United States,1614739543.0,53.33099,3.539612,6.74,1.32,2026-12-01
+CBRL,Cracker Barrel Old Country Store Inc,NASDAQ,Consumer Discretionary,Restaurants,United States,1620390445.0,53.33099,3.539612,6.74,1.32,2026-12-01
 CBRS,Cerebras Systems Inc.,NASDAQ,Technology,Semiconductors,United States,31150601231.0,,2.187963,,0.0,2026-11-30
 CBSH,Commerce Bancshares Inc.,NASDAQ,Finance,Major Banks,United States,7204313779.0,12.946987,1.82513,15.116,2.03,2026-11-30
 CBUS,Cibus Inc.,NASDAQ,Industrials,Agricultural Chemicals,United States,90052013.0,,5.927835,-419.57800000000003,0.0,2026-12-03
@@ -613,7 +613,6 @@ CCEC,Capital Clean Energy Carriers Corp. Common Share,NASDAQ,Consumer Discretion
 CCEP,Coca-Cola Europacific Partners plc,NASDAQ,Consumer Staples,Beverages (Production/Distribution),United Kingdom,53043669386.0,22.30309,5.5055285,23.544,2.17,2026-11-30
 CCG,Cheche Group Inc.,NASDAQ,Finance,Specialty Insurers,China,36328677.0,,0.75904566,-11.229,0.0,2026-12-03
 CCGWW,Cheche Group Inc. Warrant,NASDAQ,Finance,Specialty Insurers,China,34825.0,,0.00086822343,-11.229,,2026-12-03
-CCHH,CCH Holdings Ltd,NASDAQ,Consumer Discretionary,Restaurants,Malaysia,15542062.0,,0.1466827,-34.955000000000005,0.0,2026-12-03
 CCLD,CareCloud Inc.,NASDAQ,Technology,Computer Software: Prepackaged Software,United States,97649631.0,22.09091,4.5676694,24.018998,0.0,2026-12-03
 CCNE,CNB Financial Corporation,NASDAQ,Finance,Major Banks,United States,953384557.0,8.418781,1.1378683,11.852,2.25,2026-12-02
 CCNEP,CNB Financial Corporation Depositary Shares each representing a 1/40th ownership interest in a share of 7.125% Series A Fixed-Rate Non-Cumulative Perpetual Preferred Stock,NASDAQ,Finance,Major Banks,United States,698674796.0,7.391304,0.81643856,11.852,7.58,2026-12-02
@@ -685,7 +684,7 @@ CHSCM,CHS Inc Class B Reset Rate Cumulative Redeemable Preferred Stock Series 3,
 CHSCN,CHS Inc Preferred Class B Series 2 Reset Rate,NASDAQ,Industrials,Farming/Seeds/Milling,United States,269984066.0,,,9.646,8.13,2026-12-02
 CHSCO,CHS Inc. Class B Cumulative Redeemable Preferred Stock,NASDAQ,Industrials,Farming/Seeds/Milling,United States,299375513.0,,,9.646,8.24,2026-12-02
 CHSCP,CHS Inc. 8%  Cumulative Redeemable Preferred Stock,NASDAQ,Industrials,Farming/Seeds/Milling,United States,311475708.0,,,9.646,7.88,2026-12-02
-CHSN,Chanson International Holding,NASDAQ,Consumer Staples,Packaged Foods,China,39969017.0,0.00012345289,0.0012856437,4.3899998,0.0,2026-12-03
+CHSN,Chanson International Holding,NASDAQ,Consumer Staples,Packaged Foods,China,399690.0,0.00012345289,0.0012856437,4.3899998,0.0,2026-12-03
 CHTR,Charter Communications Inc.,NASDAQ,Telecommunications,Cable & Other Pay Television Services,United States,17286021149.0,14.11936,1.5655481,7.019,0.0,2026-11-30
 CHTRP,Charter Communications Inc. Series A Cumulative Redeemable Preferred Stock,NASDAQ,Telecommunications,Cable & Other Pay Television Services,United States,2332577044.0,,,,,2026-12-01
 CHWM,Chilwa Minerals Limited American Depository Shares,NASDAQ,,,Australia,27561583.0,,15.243189,-31.499,0.0,2026-12-03
@@ -700,7 +699,7 @@ CIRC,Circle8 Group Inc.,NASDAQ,Industrials,Biotechnology: Laboratory Analytical 
 CISO,CISO Global Inc.,NASDAQ,Consumer Discretionary,Professional Services,United States,7019125.0,,0.63666666,-66.059,0.0,2026-12-03
 CISS,C3is Inc.,NASDAQ,Consumer Discretionary,Marine Transportation,Greece,1767066.0,0.00010328272,0.00395513,17.058999999999997,0.0,2026-12-03
 CIVB,Civista Bancshares Inc.,NASDAQ,Finance,Major Banks,United States,546175783.0,9.805756,1.0214711,10.9510005,2.63,2026-12-02
-CJMB,Callan JMB Inc.,NASDAQ,Consumer Discretionary,Business Services,United States,3629453.0,,5.5151515,-423.631,0.0,2026-12-03
+CJMB,Callan JMB Inc.,NASDAQ,Consumer Discretionary,Business Services,United States,4093636.0,,5.5151515,-423.631,0.0,2026-12-03
 CLAR,Clarus Corporation,NASDAQ,Consumer Discretionary,Recreational Games/Products/Toys,United States,166936356.0,,0.83000195,-12.452,2.29,2026-12-02
 CLBK,Columbia Financial Inc.,NASDAQ,Finance,Savings Institutions,United States,2882815454.0,36.3,0.9269663,2.252,1.84,2026-12-01
 CLBT,Cellebrite DI Ltd.,NASDAQ,Technology,Computer Software: Prepackaged Software,Israel,2955770866.0,47.72,5.137812,12.702,0.0,2026-12-01
@@ -794,7 +793,7 @@ CRBU,Caribou Biosciences Inc.,NASDAQ,Health Care,Biotechnology: Biological Produ
 CRCT,Cricut Inc.,NASDAQ,Technology,Industrial Machinery/Components,United States,1914242657.0,19.777777,4.64025,25.074999999999996,2.25,2026-12-01
 CRDF,Cardiff Oncology Inc.,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),United States,65705867.0,,2.4240997,-97.935,0.0,2026-12-03
 CRDL,Cardiol Therapeutics Inc.,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),Canada,115264318.0,,5.9000697,-201.472,0.0,2026-12-03
-CRDO,Credo Technology Group Holding Ltd,NASDAQ,Technology,Semiconductors,United States,21353217404.0,39.485245,8.287799,30.674,0.0,2026-11-30
+CRDO,Credo Technology Group Holding Ltd,NASDAQ,Technology,Semiconductors,United States,21482738484.0,39.485245,8.287799,30.674,0.0,2026-11-30
 CRE,Cre8 Enterprise Limited,NASDAQ,Consumer Discretionary,Publishing,Hong Kong,4873844.0,6.7777777,0.74962276,17.207000999999998,0.0,2026-12-03
 CRESY,Cresud S.A.C.I.F. y A.,NASDAQ,Finance,Real Estate,Argentina,581278160.0,6.087591,0.5904818,8.635,8.76,2026-12-02
 CREX,Creative Realities Inc.,NASDAQ,Technology,EDP Services,United States,28540928.0,,1.6269841,-49.787,0.0,2026-12-03
@@ -869,7 +868,7 @@ CWST,Casella Waste Systems Inc.,NASDAQ,Utilities,Environmental Services,United S
 CXAI,CXApp Inc.,NASDAQ,Technology,EDP Services,United States,4262455.0,,0.20945455,-134.024,0.0,2026-12-03
 CXAIW,CXApp Inc. Warrant,NASDAQ,Technology,EDP Services,United States,73694.0,,0.003869091,,,2026-12-03
 CXDO,Crexendo Inc.,NASDAQ,Telecommunications,Telecommunications Equipment,United States,157199010.0,38.583336,1.929971,5.608,0.0,2026-12-02
-CYAB,Cyabra Inc.,NASDAQ,Technology,Computer Software: Prepackaged Software,Israel,2700756.0,,,,0.0,2026-12-03
+CYAB,Cyabra Inc.,NASDAQ,Technology,Computer Software: Prepackaged Software,Israel,2936346.0,,,,0.0,2026-12-03
 CYCU,Cycurion Inc.,NASDAQ,Technology,EDP Services,United States,6414601.0,1.704762,0.22208436,-75.382006,0.0,2026-12-03
 CYCUW,Cycurion Inc. Warrant,NASDAQ,Technology,EDP Services,United States,70219.0,,0.0028163772,-75.382006,,2026-12-03
 CYN,Cyngn Inc.,NASDAQ,Technology,EDP Services,United States,4299054.0,,0.11377953,-63.022999999999996,0.0,2026-12-03
@@ -944,7 +943,7 @@ DNUT,Krispy Kreme Inc.,NASDAQ,Consumer Staples,Food Chains,United States,5630075
 DOCU,DocuSign Inc.,NASDAQ,Technology,Computer Software: Prepackaged Software,United States,14331680019.0,47.164635,8.469287,17.803,0.0,2026-11-30
 DOGZ,Dogness (International) Corporation,NASDAQ,Consumer Discretionary,Miscellaneous manufacturing industries,China,11333607.0,,0.11510973,-31.982001999999998,0.0,2026-12-03
 DOMH,Dominari Holdings Inc.,NASDAQ,Finance,Investment Bankers/Brokers/Service,United States,20188027.0,,0.94052863,-167.957,0.0,2026-12-03
-DOO,BRP Inc. Common,NASDAQ,Consumer Discretionary,Industrial Specialties,Canada,4045606172.0,54.66372,18.878317,27.22,1.13,2026-12-01
+DOO,BRP Inc. Common,NASDAQ,Consumer Discretionary,Industrial Specialties,Canada,4057059993.0,54.66372,18.878317,27.22,1.13,2026-12-01
 DORM,Dorman Products Inc.,NASDAQ,Consumer Discretionary,Auto Parts:O.E.M.,United States,3977860096.0,20.232489,2.565624,13.260000999999999,0.0,2026-12-01
 DOX,Amdocs Limited,NASDAQ,Technology,EDP Services,Guernsey,4760574670.0,9.267094,1.3957903,14.732000000000001,5.25,2026-12-01
 DOYU,DouYu International Holdings Limited,NASDAQ,Technology,Computer Software: Programming Data Processing,China,100797389.0,,0.33551824,-1.6549999,0.0,2026-12-03
@@ -1013,7 +1012,7 @@ EGAN,eGain Corporation,NASDAQ,Technology,Computer Software: Prepackaged Software
 EGBN,Eagle Bancorp Inc.,NASDAQ,Finance,Major Banks,United States,988574501.0,23.570425,0.8806736,3.8080000000000003,12.0,2026-12-02
 EGHT,8x8 Inc,NASDAQ,Technology,EDP Services,United States,297631757.0,40.2,1.8802619,5.1069997,0.0,2026-12-02
 EH,EHang Holdings Limited,NASDAQ,Industrials,Aerospace,China,179374281.0,,1.4044639,-36.527001999999996,0.0,2026-12-02
-EHGO,Eshallgo Inc.,NASDAQ,Consumer Discretionary,Diversified Commercial Services,China,2217348.0,,0.07326679,-77.68,0.0,2026-12-03
+EHGO,Eshallgo International Inc,NASDAQ,Consumer Discretionary,Diversified Commercial Services,China,2217348.0,,0.07326679,-77.68,0.0,2026-12-03
 EHLD,Euroholdings Ltd.,NASDAQ,Consumer Discretionary,Marine Transportation,Greece,31449196.0,2.849767,1.0683858,47.332,4.59,2026-12-03
 EHTH,eHealth Inc.,NASDAQ,Finance,Specialty Insurers,United States,11629640.0,,0.022657724,2.555,0.0,2026-12-03
 EIKN,Eikon Therapeutics Inc.,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),United States,337037511.0,,0.79374033,-90.944,0.0,2026-12-02
@@ -1026,6 +1025,8 @@ ELMT,The Elmet Group Co.,NASDAQ,Industrials,Metal Fabrications,United States,602
 ELOG,Eastern International Ltd.,NASDAQ,Industrials,Integrated Freight & Logistics,China,61430083.0,,2.0481417,-8.643,0.0,2026-12-03
 ELOX,Eloxx Pharmaceuticals Inc.,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),United States,53331500.0,7.2214527,1.286209,,0.0,2026-12-03
 ELPW,Elong Power Holding Limited,NASDAQ,Miscellaneous,Industrial Machinery/Components,China,2078129.0,,0.0076046493,,0.0,2026-12-03
+ELRY,Elroy Air Inc.,NASDAQ,Industrials,Aerospace,United States,569790920.0,,,,0.0,2026-12-04
+ELRYW,Elroy Air Inc. Warrants,NASDAQ,Industrials,Aerospace,United States,44360885.0,,,,,2026-12-04
 ELTK,Eltek Ltd.,NASDAQ,Technology,Electrical Products,Israel,38840600.0,,0.80517614,-16.131999999999998,0.0,2026-12-03
 ELTX,Elicio Therapeutics Inc.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,United States,41045476.0,,2.1921923,-315.322,0.0,2026-12-03
 ELUT,Elutia Inc.,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),United States,45063615.0,,2.8982608,,0.0,2026-12-03
@@ -1111,7 +1112,7 @@ EXYN,Exyn Technologies Inc.,NASDAQ,Technology,Computer Software: Prepackaged Sof
 EXYNW,Exyn Technologies Inc. Warrant,NASDAQ,Technology,Computer Software: Prepackaged Software,United States,902774.0,,1.1475492,,,2026-12-03
 EYE,National Vision Holdings Inc.,NASDAQ,Health Care,Ophthalmic Goods,United States,1437996332.0,19.865854,1.4111228,7.5120000000000005,0.0,2026-12-01
 EYPT,EyePoint Inc.,NASDAQ,Industrials,Biotechnology: Laboratory Analytical Instruments,United States,32996953.0,,0.2516318,-221.922,0.0,2026-12-03
-EZGO,EZGO Technologies Ltd.,NASDAQ,Consumer Discretionary,Motor Vehicles,China,9303010.0,,0.0049880454,-22.253,0.0,2026-12-03
+EZGO,EZGO Technologies Ltd.,NASDAQ,Consumer Discretionary,Motor Vehicles,China,22453010.0,,0.0049880454,-22.253,0.0,2026-12-03
 EZPW,EZCORP Inc. Class A Non Voting,NASDAQ,Consumer Discretionary,Other Specialty Stores,United States,1469292432.0,11.599034,1.2359087,15.017,0.0,2026-12-01
 FA,First Advantage Corporation,NASDAQ,Technology,EDP Services,United States,3791084470.0,87.76,2.8486109,3.2780003000000004,0.0,2026-12-01
 FABC,Fabric.AI Inc.,NASDAQ,Consumer Discretionary,Telecommunications Equipment,United States,13304770.0,,1.7440661,-131.86799,0.0,2026-12-03
@@ -1139,7 +1140,7 @@ FCCO,First Community Corporation,NASDAQ,Finance,Major Banks,United States,290563
 FCDH,Forcendra Holding Limited,NASDAQ,Consumer Discretionary,Advertising,Singapore,2132845.0,1.3870969,0.31123337,-76.399004,0.0,2026-12-03
 FCEL,FuelCell Energy Inc.,NASDAQ,Energy,Industrial Machinery/Components,United States,888291118.0,,0.8498688,-21.382,0.0,2026-12-02
 FCFS,FirstCash Holdings Inc.,NASDAQ,Consumer Discretionary,Other Specialty Stores,United States,7725356177.0,18.668797,3.4032228,18.176001,1.03,2026-11-30
-FCHL,Fitness Champs Holdings Limited,NASDAQ,Consumer Discretionary,Services-Misc. Amusement & Recreation,Singapore,22002284.0,,0.0039589885,-355.46799,0.0,2026-12-03
+FCHL,Fitness Champs Holdings Limited,NASDAQ,Consumer Discretionary,Services-Misc. Amusement & Recreation,Singapore,1620725.0,,0.0039589885,-355.46799,0.0,2026-12-03
 FCNCA,First Citizens BancShares Inc.,NASDAQ,Finance,Major Banks,United States,23145187982.0,11.49137,1.2737322,10.982,39.0,2026-11-30
 FCNCN,First Citizens BancShares Inc. Depositary Shares each representing a 1/40th interest in a share of 6.625% Non-Cumulative Perpetual Preferred Stock Series E,NASDAQ,Finance,Major Banks,United States,244136001.0,,,,,2026-12-02
 FCNCO,First Citizens BancShares Inc. 5.625% Non-Cumulative Perpetual Preferred Stock Series C,NASDAQ,Finance,Major Banks,United States,194468097.0,0.3076495,0.010066239,10.982,7.95,2026-12-02
@@ -1168,7 +1169,7 @@ FGC,FG Communities Holdings Inc.,NASDAQ,Finance,Property-Casualty Insurers,Unite
 FGCPP,FG Communities Holdings Inc. 8.00% Cumulative Preferred Stock,NASDAQ,Finance,Property-Casualty Insurers,United States,125820750.0,,3.5351808,-41.608003,7.62,2026-12-03
 FGI,FGI Industries Ltd.,NASDAQ,Industrials,Industrial Specialties,United States,9791544.0,,0.6250743,-24.779,0.0,2026-12-03
 FGIWW,FGI Industries Ltd. Warrant,NASDAQ,Industrials,Industrial Specialties,United States,17381.0,,0.0014497921,-24.779,,2026-12-03
-FGL,Founder Group Limited,NASDAQ,Consumer Discretionary,Engineering & Construction,Malaysia,969587.0,,0.086597964,-16.744,0.0,2026-12-03
+FGL,Founder Group Limited,NASDAQ,Consumer Discretionary,Engineering & Construction,Malaysia,9724861.0,,0.086597964,-16.744,0.0,2026-12-03
 FHB,First Hawaiian Inc.,NASDAQ,Finance,Major Banks,United States,2716536183.0,10.372197,0.99892026,9.901,4.5,2026-12-01
 FHTX,Foghorn Therapeutics Inc.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,United States,135815402.0,25.222221,,,0.0,2026-12-03
 FIBK,First Interstate BancSystem Inc.,NASDAQ,Finance,Major Banks,United States,3182935983.0,11.271874,1.0691209,9.543,5.21,2026-12-01
@@ -1179,7 +1180,7 @@ FIP,FTAI Infrastructure Inc.,NASDAQ,Industrials,Railroads,United States,44140878
 FISI,Financial Institutions Inc.,NASDAQ,Finance,Major Banks,United States,746599614.0,9.5282545,1.2581105,13.241,3.29,2026-12-02
 FISN,Deep Fission Inc.,NASDAQ,Utilities,Electric Utilities: Central,United States,235049256.0,,2.6676178,-144.104,0.0,2026-12-02
 FISV,Fiserv Inc.,NASDAQ,Consumer Discretionary,Business Services,United States,29326470326.0,9.600768,1.4089408,,,2026-11-30
-FIVE,Five Below Inc.,NASDAQ,Consumer Discretionary,Department/Specialty Retail Stores,United States,11781563490.0,19.623524,4.803891,28.250998,0.0,2026-11-30
+FIVE,Five Below Inc.,NASDAQ,Consumer Discretionary,Department/Specialty Retail Stores,United States,11419186804.0,19.623524,4.803891,28.250998,0.0,2026-11-30
 FIVN,Five9 Inc.,NASDAQ,Technology,EDP Services,United States,1923924607.0,32.714287,2.0573175,6.94,0.0,2026-12-01
 FIZZ,National Beverage Corp.,NASDAQ,Consumer Staples,Beverages (Production/Distribution),United States,3567679159.0,19.85484,9.276564,40.12,0.0,2026-12-01
 FKWL,Franklin Wireless Corp.,NASDAQ,Utilities,Telecommunications Equipment,United States,17381813.0,,0.60732114,-23.636,0.0,2026-12-03
@@ -1252,7 +1253,7 @@ FTAIM,FTAI Aviation Ltd. 9.500% Fixed-Rate Reset Series D Cumulative Perpetual R
 FTCI,FTC Solar Inc.,NASDAQ,Technology,Semiconductors,United States,17148592.0,,,,0.0,2026-12-03
 FTDR,Frontdoor Inc.,NASDAQ,Consumer Discretionary,Diversified Commercial Services,United States,6442196829.0,23.366581,20.250702,90.333,0.0,2026-11-30
 FTEK,Fuel Tech Inc.,NASDAQ,Industrials,Pollution Control Equipment,United States,40893994.0,,1.0858586,-10.366,0.0,2026-12-03
-FTFT,Future FinTech Group Inc.,NASDAQ,Consumer Discretionary,Business Services,China,28886851.0,0.014740868,0.39820978,-7.19,0.0,2026-12-03
+FTFT,Future FinTech Group Inc.,NASDAQ,Consumer Discretionary,Business Services,China,30528747.0,0.014740868,0.39820978,-7.19,0.0,2026-12-03
 FTH,Faeth Therapeutics Inc.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,United States,239056491.0,,1.4725698,-229.60699,0.0,2026-12-02
 FTHM,Fathom Holdings Inc.,NASDAQ,Finance,Real Estate,United States,2283043.0,,1.0884615,-190.05700000000002,0.0,2026-12-03
 FTLF,FitLife Brands Inc.,NASDAQ,Health Care, Medicinal Chemicals and Botanical Products ,United States,56628164.0,9.085714,1.2125834,15.099000000000002,0.0,2026-12-03
@@ -1337,7 +1338,7 @@ GIXI,Gix Internet Ltd.,NASDAQ,Technology,Computer Software: Prepackaged Software
 GLAD,Gladstone Capital Corporation,NASDAQ,Consumer Discretionary,Textiles,United States,413453163.0,12.739437,0.87088394,6.263000000000001,9.95,2026-12-02
 GLBE,Global-E Online Ltd.,NASDAQ,Technology,Computer Software: Prepackaged Software,Israel,6196675290.0,29.617188,5.742199,21.843,0.0,2026-11-30
 GLBS,Globus Maritime Limited,NASDAQ,Consumer Discretionary,Marine Transportation,Greece,60754177.0,7.828572,0.3273205,5.5649999999999995,0.0,2026-12-03
-GLE,Global Engine Group Holding Limited,NASDAQ,Technology,EDP Services,Hong Kong,4450500.0,,0.6822628,-27.18,0.0,2026-12-03
+GLE,Global Engine Group Holding Limited,NASDAQ,Technology,EDP Services,Hong Kong,5595173.0,,0.6822628,-27.18,0.0,2026-12-03
 GLIBA,Liberty Capital Corporation Series A GCI Group,NASDAQ,Telecommunications,Cable & Other Pay Television Services,United States,1059477591.0,13.924242,0.62069434,4.8410002,5.53,2026-12-02
 GLIBK,Liberty Capital Corporation Series C GCI Group,NASDAQ,Telecommunications,Cable & Other Pay Television Services,United States,1059477591.0,14.035354,0.6256473,4.8410002,5.48,2026-12-02
 GLND,Greenland Energy Company,NASDAQ,Energy,Oil & Gas Production,United States,77553258.0,,1.3538681,,0.0,2026-12-03
@@ -1405,7 +1406,7 @@ GT,The Goodyear Tire & Rubber Company,NASDAQ,Consumer Discretionary,Automotive A
 GTBP,GT Biopharma Inc.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,United States,5174258.0,,0.77654517,-307.137,0.0,2026-12-03
 GTEC,Greenland Technologies Holding Corporation,NASDAQ,Industrials,Industrial Machinery/Components,China,9983282.0,0.7132,0.09949776,21.561000999999997,0.0,2026-12-03
 GTIM,Good Times Restaurants Inc.,NASDAQ,Consumer Discretionary,Restaurants,United States,14358739.0,6.4761906,0.40621266,6.628,0.0,2026-12-03
-GTLB,GitLab Inc.,NASDAQ,Technology,Computer Software: Prepackaged Software,United States,9034718000.0,,8.353516,-5.738,0.0,2026-11-30
+GTLB,GitLab Inc.,NASDAQ,Technology,Computer Software: Prepackaged Software,United States,9019356376.0,,8.353516,-5.738,0.0,2026-11-30
 GTM,ZoomInfo Technologies Inc,NASDAQ,Technology,Computer Software: Prepackaged Software,United States,956621314.0,,1.0821918,-48.464,0.0,2026-12-02
 GTX,Garrett Motion Inc.,NASDAQ,Consumer Discretionary,Auto Parts:O.E.M.,Switzerland,4041940794.0,10.764102,,,1.52,2026-12-01
 GUER,Guerrilla RF Inc.,NASDAQ,Technology,Semiconductors,United States,135154803.0,,,-925.3209999999999,0.0,2026-12-03
@@ -1447,7 +1448,7 @@ HDRN,Hadron Energy Inc.,NASDAQ,Utilities,Electric Utilities: Central,United Stat
 HDRNW,Hadron Energy Inc. Warrant,NASDAQ,Utilities,Electric Utilities: Central,United States,745227.0,,0.052838426,,,2026-12-03
 HDSN,Hudson Technologies Inc.,NASDAQ,Consumer Discretionary,Industrial Specialties,United States,176140569.0,,0.73705864,-0.51499996,0.0,2026-12-02
 HELE,Helen of Troy Limited,NASDAQ,Consumer Discretionary,Home Furnishings,Bermuda,839022077.0,,1.0106689,-11.148,0.0,2026-12-02
-HELP,Helus Pharma Inc.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,Canada,667990173.0,,2.9427083,-125.49999999999999,0.0,2026-12-02
+HELP,Helus Pharma Inc.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,Canada,818388610.0,,2.9427083,-125.49999999999999,0.0,2026-12-02
 HEPS,D-Market Electronic Services & Trading,NASDAQ,Consumer Discretionary,Catalog/Specialty Distribution,Turkey,1165938064.0,,1.0007497,-636.49297,0.0,2026-12-01
 HERE,Here Group Limited,NASDAQ,Consumer Discretionary,Recreational Games/Products/Toys,China,83516955.0,,0.86570257,-28.595,0.0,2026-12-03
 HFBL,Home Federal Bancorp Inc. of Louisiana,NASDAQ,Finance,Savings Institutions,United States,66934577.0,10.582939,1.1340781,11.246,2.68,2026-12-03
@@ -1802,7 +1803,7 @@ LARK,Landmark Bancorp Inc.,NASDAQ,Finance,Major Banks,United States,198807490.0,
 LASE,LASE Corp.,NASDAQ,Miscellaneous,Industrial Machinery/Components,United States,34107828.0,,6.147917,-360.88,0.0,2026-12-03
 LASR,nLIGHT Inc.,NASDAQ,Technology,Semiconductors,United States,2502901747.0,,5.0899777,-3.862,0.0,2026-12-01
 LAUR,Laureate Education Inc.,NASDAQ,Real Estate,Other Consumer Services,United States,4612645478.0,12.585185,3.977991,34.083000000000006,0.0,2026-12-01
-LBGJ,Li Bang International Corporation,NASDAQ,Industrials,Industrial Machinery/Components,China,1591354.0,,0.0006424455,-15.121001,0.0,2026-12-03
+LBGJ,Li Bang International Corporation,NASDAQ,Industrials,Industrial Machinery/Components,China,21751354.0,,0.0006424455,-15.121001,0.0,2026-12-03
 LBRX,LB Pharmaceuticals Inc,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,United States,1402614154.0,390.4,3.158708,-38.797,0.0,2026-12-01
 LBTYA,Liberty Global Ltd.,NASDAQ,Telecommunications,Cable & Other Pay Television Services,United Kingdom,3443577981.0,,0.36407685,-20.263,0.0,2026-12-01
 LBTYB,Liberty Global Ltd.,NASDAQ,Telecommunications,Cable & Other Pay Television Services,United Kingdom,4271233306.0,,0.44471362,-20.263,0.0,2026-12-01
@@ -1813,7 +1814,7 @@ LCID,Lucid Group Inc.,NASDAQ,Industrials,Auto Manufacturing,United States,111941
 LCNB,LCNB Corporation,NASDAQ,Finance,Major Banks,United States,273624495.0,11.2228565,0.9925207,9.020999999999999,4.68,2026-12-02
 LCU,Lion Copper Corp.,NASDAQ,Basic Materials,Metal Mining,United States,78673885.0,6.585715,3.4557722,31.192999999999998,0.0,2026-12-03
 LCUT,Lifetime Brands Inc.,NASDAQ,Consumer Discretionary,Industrial Machinery/Components,United States,166637335.0,5.70229,0.80521715,14.474,2.28,2026-12-02
-LE,Lands' End Inc.,NASDAQ,Consumer Discretionary,Clothing/Shoe/Accessory Stores,United States,211429784.0,0.7916666,0.5555555,97.93399600000001,0.0,2026-12-02
+LE,Lands' End Inc.,NASDAQ,Consumer Discretionary,Clothing/Shoe/Accessory Stores,United States,209907574.0,0.7916666,0.5555555,97.93399600000001,0.0,2026-12-02
 LECO,Lincoln Electric Holdings Inc.,NASDAQ,Industrials,Industrial Machinery/Components,United States,14577430807.0,24.894386,9.113836,38.747,1.35,2026-11-30
 LEDS,SemiLEDS Corporation,NASDAQ,Technology,Semiconductors,Taiwan,16453969.0,18.9,4.162996,24.969,0.0,2026-12-03
 LEE,Lee Enterprises Incorporated,NASDAQ,Consumer Discretionary,Newspapers/Magazines,United States,157381831.0,,,,0.0,2026-12-03
@@ -1840,7 +1841,7 @@ LGVN,Longeveron Inc.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparatio
 LHAI,Linkhome Holdings Inc. Common stock,NASDAQ,Finance,Real Estate,United States,11856605.0,,1.528747,-50.609,0.0,2026-12-03
 LHSW,Lianhe Sowell International Group Ltd,NASDAQ,Technology,Computer Software: Prepackaged Software,China,5506993.0,,0.05066776,-44.098,0.0,2026-12-03
 LI,Li Auto Inc.,NASDAQ,Industrials,Auto Manufacturing,China,11458543196.0,,1.2501725,-6.2179998,0.0,2026-11-30
-LICN,Lichen International Limited,NASDAQ,Consumer Discretionary,Professional Services,China,1054359.0,0.0004884226,0.00362073,-38.606998,0.0,2026-12-03
+LICN,Lichen International Limited,NASDAQ,Consumer Discretionary,Professional Services,China,1497159.0,0.0004884226,0.00362073,-38.606998,0.0,2026-12-03
 LIDR,AEye Inc.,NASDAQ,Consumer Discretionary,Auto Parts:O.E.M.,United States,37919326.0,,0.63986015,-53.455,0.0,2026-12-03
 LIEN,Chicago Atlantic BDC Inc.,NASDAQ,Finance,Finance: Consumer Services,United States,194431427.0,6.325926,0.64375097,10.191,15.93,2026-12-02
 LIF,Life360 Inc.,NASDAQ,Technology,EDP Services,United States,3400203759.0,20.770054,5.020854,31.308000000000003,0.0,2026-12-01
@@ -1919,7 +1920,7 @@ LX,LexinFintech Holdings Ltd.,NASDAQ,Finance,Finance: Consumer Services,China,11
 LXEH,Lixiang Education Holding Co. Ltd.,NASDAQ,Real Estate,Other Consumer Services,China,40644167.0,,0.13541645,-57.676,0.0,2026-12-03
 LXEO,Lexeo Therapeutics Inc.,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),United States,350195774.0,,1.5628582,-62.385000000000005,0.0,2026-12-02
 LXRX,Lexicon Pharmaceuticals Inc.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,United States,930540253.0,,5.326087,-43.91,0.0,2026-12-02
-LYCA,Lycia Therapeutics Inc.,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),United States,2233293744.0,,,,0.0,2026-12-01
+LYCA,Lycia Therapeutics Inc.,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),United States,2473758948.0,,,,0.0,2026-12-01
 LYEL,Lyell Immunopharma Inc.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,United States,502966883.0,,2.2946427,-97.792,0.0,2026-12-02
 LYFT,Lyft Inc.,NASDAQ,Consumer Discretionary,Business Services,United States,6435573495.0,2.58457,2.216003,158.12801000000002,0.0,2026-11-30
 LYTS,LSI Industries Inc.,NASDAQ,Consumer Discretionary,Building Products,United States,572517072.0,22.796875,1.436165,7.3660000000000005,1.35,2026-12-02
@@ -1976,7 +1977,7 @@ MDLZ,Mondelez International Inc.,NASDAQ,Consumer Staples,Packaged Foods,United S
 MDRR,Medalist Diversified Inc.,NASDAQ,Real Estate,Real Estate Investment Trusts,United States,16594252.0,1.2589928,0.5988707,57.452000000000005,2.52,2026-12-03
 MDWD,MediWound Ltd.,NASDAQ,Health Care, Medicinal Chemicals and Botanical Products ,Israel,220026418.0,,5.569155,-57.389,0.0,2026-12-02
 MDXG,MiMedx Group Inc,NASDAQ,Health Care,Medical/Dental Instruments,United States,425373098.0,,2.1630962,-8.529,0.0,2026-12-02
-MDXH,MDxHealth SA,NASDAQ,Health Care,Medical Specialities,Belgium,11450086.0,,,,0.0,2026-12-03
+MDXH,MDxHealth SA,NASDAQ,Health Care,Medical Specialities,Belgium,576000.0,,,,0.0,2026-12-03
 MEDP,Medpace Holdings Inc.,NASDAQ,Health Care,Biotechnology: Commercial Physical & Biological Resarch,United States,17580204651.0,33.900055,29.190092,117.878,0.0,2026-11-30
 MEDS,DataMeds AI Inc.,NASDAQ,Health Care,Other Pharmaceuticals,United States,7900303.0,,,-1249.6409999999998,0.0,2026-12-03
 MEGL,Magic Empire Global Limited,NASDAQ,Finance,Finance: Consumer Services,Hong Kong,11130113.0,,0.05834516,-6.627,0.0,2026-12-03
@@ -2180,7 +2181,7 @@ NICE,NICE Ltd,NASDAQ,Technology,Computer Software: Prepackaged Software,Israel,5
 NICM,Nicola Mining Inc.,NASDAQ,Basic Materials,Metal Mining,Canada,81056384.0,,22.387976,-1185.864,0.0,2026-12-03
 NIKI,Niki BioSolutions Inc.,NASDAQ,Industrials,Industrial Machinery/Components,Hong Kong,5325525.0,,0.061677627,-13.031,0.0,2026-12-03
 NIOBW,NioCorp Developments Ltd. Warrant,NASDAQ,Basic Materials,Metal Mining,United States,54927296.0,,0.17684351,,,2026-12-03
-NIPG,NIP Group Inc.,NASDAQ,Consumer Discretionary,Services-Misc. Amusement & Recreation,Sweden,27616951.0,,0.15931827,-141.04899,0.0,2026-12-03
+NIPG,NIP Group Inc.,NASDAQ,Consumer Discretionary,Services-Misc. Amusement & Recreation,Sweden,31883719.0,,0.15931827,-141.04899,0.0,2026-12-03
 NIU,Niu Technologies,NASDAQ,Industrials,Auto Manufacturing,China,111379245.0,,1.1223202,-37.909,0.0,2026-12-03
 NIVF,NewGenIvf Group Limited,NASDAQ,Health Care,Misc Health and Biotechnology Services,Singapore,401660.0,,0.0012801363,5.514,0.0,2026-12-03
 NIVFW,NewGenIvf Group Limited Warrants,NASDAQ,Health Care,Misc Health and Biotechnology Services,Singapore,5522.0,,1.4310051e-05,5.514,,2026-12-03
@@ -2214,8 +2215,8 @@ NRC,NRC Health,NASDAQ,Health Care,Biotechnology: Commercial Physical & Biologica
 NRDS,NerdWallet Inc.,NASDAQ,Technology,EDP Services,United States,476109750.0,10.320514,1.492399,14.411999999999999,0.0,2026-12-02
 NRIM,Northrim BanCorp Inc,NASDAQ,Finance,Savings Institutions,United States,499394997.0,9.297189,1.4460615,16.631999999999998,2.81,2026-12-02
 NRIX,Nurix Therapeutics Inc. Common stock,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,United States,1679388141.0,6.07438,1.6578325,43.993,0.0,2026-12-01
-NRSN,NeuroSense Therapeutics Ltd.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,Israel,2105561.0,,,-2174.9762,0.0,2026-12-03
-NRSNW,NeuroSense Therapeutics Ltd. Warrant,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,Israel,19538.0,,,-2174.9762,,2026-12-03
+NRSN,NeuroSense Therapeutics Ltd.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,Israel,4145622.0,,,-2174.9762,0.0,2026-12-03
+NRSNW,NeuroSense Therapeutics Ltd. Warrant,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,Israel,38468.0,,,-2174.9762,,2026-12-03
 NRXP,NRX Pharmaceuticals Inc.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,United States,93532042.0,,,,0.0,2026-12-03
 NSIT,Insight Enterprises Inc.,NASDAQ,Consumer Discretionary,Catalog/Specialty Distribution,United States,4756607111.0,25.383446,2.7791753,11.541,0.0,2026-12-01
 NSLR,Neostellar Capital Corp.,NASDAQ,Finance,Finance: Consumer Services,United States,148250043.0,1.6625767,0.42869574,33.766996999999996,0.0,2026-12-03
@@ -2234,10 +2235,10 @@ NTLA,Intellia Therapeutics Inc.,NASDAQ,Health Care,Biotechnology: In Vitro & In 
 NTNX,Nutanix Inc.,NASDAQ,Technology,Computer Software: Prepackaged Software,United States,12964411504.0,9.056092,18.049343,2044.7071,0.0,2026-11-30
 NTRA,Natera Inc.,NASDAQ,Health Care,Medical Specialities,United States,44198828046.0,,21.10871,-10.552999999999999,0.0,2026-11-30
 NTRB,Nutriband Inc.,NASDAQ,Health Care,Industrial Specialties,United States,63817336.0,,10.616439,-100.74799999999999,0.0,2026-12-03
-NTRP,NextTrip Inc.,NASDAQ,Consumer Discretionary,Transportation Services,United States,15306050.0,,3.4218752,-296.72900000000004,0.0,2026-12-03
+NTRP,NextTrip Inc.,NASDAQ,Consumer Discretionary,Transportation Services,United States,16419113.0,,3.4218752,-296.72900000000004,0.0,2026-12-03
 NTRS,Northern Trust Corporation,NASDAQ,Finance,Major Banks,United States,30857040608.0,12.721568,2.3543415,18.44,2.17,2026-11-30
 NTRSO,Northern Trust Corporation Depositary Shares Each Representing a 1/1000th Interest in a Share of Series E Non-Cumulative Perpetual Preferred Stock,NASDAQ,Finance,Major Banks,United States,3133356156.0,2.4202497,0.25328767,18.44,6.73,2026-12-01
-NTSK,Netskope Inc.,NASDAQ,Technology,Computer Software: Prepackaged Software,United States,15130004308.0,,74.58333,,0.0,2026-11-30
+NTSK,Netskope Inc.,NASDAQ,Technology,Computer Software: Prepackaged Software,United States,15425908669.0,,74.58333,,0.0,2026-11-30
 NTWK,NetSol Technologies Inc. Common  Stock,NASDAQ,Technology,Computer Software: Prepackaged Software,United States,52631381.0,9.375,1.2820513,18.351,0.0,2026-12-03
 NUAI,New Era Energy & Digital Inc.,NASDAQ,Energy,Oil & Gas Production,United States,757669416.0,,3.0400486,-62.775999999999996,0.0,2026-12-02
 NUAIW,New Era Energy & Digital Inc. Warrants,NASDAQ,Energy,Oil & Gas Production,United States,318389838.0,,1.2742717,-62.775999999999996,,2026-12-02
@@ -2314,7 +2315,7 @@ OGI,Organigram Global Inc.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Prep
 OIG,Orion180 Insurance Group Inc. Class A common stock,NASDAQ,Finance,Specialty Insurers,United States,1022280552.0,23.068182,19.223484,,0.0,2026-12-02
 OIO,OIO Group,NASDAQ,Utilities,Environmental Services,Singapore,643840900.0,,5.2351093,,0.0,2026-12-02
 OIOWW,OIO Group Warrants,NASDAQ,Utilities,Environmental Services,Singapore,12563598.0,,0.113166146,,,2026-12-01
-OKTA,Okta Inc.,NASDAQ,Technology,Computer Software: Prepackaged Software,United States,40574189180.0,115.33736,4.8000603,4.3130003,0.0,2026-11-30
+OKTA,Okta Inc.,NASDAQ,Technology,Computer Software: Prepackaged Software,United States,40607565114.0,115.33736,4.8000603,4.3130003,0.0,2026-11-30
 OKUR,OnKure Therapeutics Inc.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,United States,137305489.0,,0.8371854,-55.184,0.0,2026-12-03
 OKYO,OKYO Pharma Limited,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),Guernsey,96037534.0,,6.6808515,-263.784,0.0,2026-12-03
 OLB,The OLB Group Inc.,NASDAQ,Consumer Discretionary,Business Services,United States,3910805.0,,0.40163934,-71.343005,0.0,2026-12-03
@@ -2393,7 +2394,6 @@ OXLCL,Oxford Lane Capital Corp. 6.75% Notes due 2031,NASDAQ,Finance,Finance Comp
 OXLCM,Oxford Lane Capital Corp. Preferred Stock Shares 8.25% Series 2031,NASDAQ,Finance,Investment Managers,United States,4313960000.0,,,,,2026-12-01
 OXLCN,Oxford Lane Capital Corp. 7.125% Series 2029 Term Preferred Stock,NASDAQ,Finance,Investment Managers,United States,4168136000.0,27.898966,2.3013542,-38.621,7.33,2026-12-01
 OXLCO,Oxford Lane Capital Corp. Preferred Stock Shares 6.00% Series 2029,NASDAQ,Finance,Investment Managers,United States,4112584000.0,27.210104,2.244531,-38.621,6.33,2026-12-01
-OXLCZ,Oxford Lane Capital Corp. 5.00% Notes due 2027,NASDAQ,Finance,Finance Companies,United States,4376456000.0,,,,,2026-12-01
 OXSQ,Oxford Square Capital Corp.,NASDAQ,Finance,Blank Checks,United States,94188620.0,,0.6419488,-21.601,23.57,2026-12-03
 OXSQG,Oxford Square Capital Corp. 5.50% Notes due 2028,NASDAQ,Consumer Discretionary,Other Consumer Services,United States,1539752319.0,,,,,2026-12-01
 OZK,Bank OZK,NASDAQ,Finance,Major Banks,United States,5289114171.0,8.100503,0.9023398,11.028,4.05,2026-12-01
@@ -2499,7 +2499,7 @@ PLUS,ePlus inc.,NASDAQ,Technology,Retail: Computer Software & Peripheral Equipme
 PLUT,Plutus Financial Group Limited,NASDAQ,Finance,Investment Bankers/Brokers/Service,Hong Kong,10749605.0,,1.0379324,-55.325,0.0,2026-12-03
 PLXS,Plexus Corp.,NASDAQ,Technology,Electrical Products,United States,5572037791.0,27.113361,3.3967338,13.376,0.0,2026-12-01
 PLYX,Polaryx Therapeutics Inc.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,United States,66793631.0,,8.039216,-135.486,0.0,2026-12-03
-PMA,PMA Graphene Technology Group Inc.,NASDAQ,Consumer Discretionary,Engineering & Construction,Hong Kong,234684000.0,,,,0.0,2026-12-02
+PMA,PMA Graphene Technology Group Inc.,NASDAQ,Consumer Discretionary,Engineering & Construction,Hong Kong,324684000.0,,,,0.0,2026-12-02
 PMAX,Powell Max Limited,NASDAQ,Consumer Discretionary,Other Consumer Services,Hong Kong,2765651.0,,0.056902133,-101.762,0.0,2026-12-03
 PMCB,PharmaCyte  Biotech Inc.,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),United States,2833265.0,,0.09327641,-43.99,0.0,2026-12-03
 PMEC,Primech Holdings Ltd.,NASDAQ,Consumer Discretionary,Diversified Commercial Services,Singapore,11821215.0,,0.94202894,-21.804000000000002,0.0,2026-12-03
@@ -2523,7 +2523,7 @@ POWI,Power Integrations Inc.,NASDAQ,Technology,Semiconductors,United States,2504
 POWL,Powell Industries Inc.,NASDAQ,Energy,Electrical Products,United States,6671900742.0,27.245033,7.163503,29.909999999999997,22.0,2026-12-01
 POWW,Outdoor Holding Company,NASDAQ,Industrials,Ordnance And Accessories,United States,320239496.0,279.0,1.3663075,2.303,0.0,2026-12-02
 POWWP,Outdoor Holding Company 8.75% Series A Cumulative Redeemable Perpetual Preferred Stock,NASDAQ,Industrials,Ordnance And Accessories,United States,2701493112.0,84.704865,11.946621,2.303,8.97,2026-12-01
-PPBT,Purple Biotech Ltd.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,Israel,1626867.0,,0.16666667,-110.20501,0.0,2026-12-03
+PPBT,Purple Biotech Ltd.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,Israel,1629590.0,,0.16666667,-110.20501,0.0,2026-12-03
 PPC,Pilgrim's Pride Corporation,NASDAQ,Consumer Staples,Meat/Poultry/Fish,United States,7107643499.0,21.597015,1.7780783,8.569,0.0,2026-11-30
 PPCB,Propanc Biopharma Inc.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,Australia,1918292.0,,0.25175244,-211.033,0.0,2026-12-03
 PPHC,Public Policy Holding Company Inc.,NASDAQ,,,United States,290582209.0,,2.57724,-30.274,3.57,2026-12-02
@@ -2558,7 +2558,7 @@ PRTS,CarParts.com Inc.,NASDAQ,Consumer Discretionary,Auto & Home Supply Stores,U
 PRVA,Privia Health Group Inc.,NASDAQ,Health Care,Medical/Nursing Services,United States,3429300796.0,99.61539,4.057018,4.723,0.0,2026-12-01
 PRZO,ParaZero Technologies Ltd.,NASDAQ,Industrials,Military/Government/Technical,Israel,9360214.0,,1.4558141,-134.82801,0.0,2026-12-03
 PSEC,Prospect Capital Corporation,NASDAQ,Finance,Finance: Consumer Services,United States,733777756.0,27.0,0.23503077,1.195,32.31,2026-12-02
-PSHG,Performance Shipping Inc.,NASDAQ,Consumer Discretionary,Marine Transportation,Greece,23930557.0,2.0434783,0.068069085,10.2419995,0.0,2026-12-03
+PSHG,Performance Shipping Inc.,NASDAQ,Consumer Discretionary,Marine Transportation,Greece,23637943.0,2.0434783,0.068069085,10.2419995,0.0,2026-12-03
 PSIG,PS International Group Ltd.,NASDAQ,Industrials,Integrated Freight & Logistics,Hong Kong,5171032.0,,0.21133697,-161.39301,0.0,2026-12-03
 PSIX,Power Solutions International Inc.,NASDAQ,Industrials,Industrial Machinery/Components,United States,894016842.0,13.313532,3.9924781,35.483003000000004,0.0,2026-12-02
 PSMT,PriceSmart Inc.,NASDAQ,Consumer Discretionary,Department/Specialty Retail Stores,United States,5426357427.0,32.27037,3.6025717,12.327,80.0,2026-12-01
@@ -2588,7 +2588,7 @@ PYPL,PayPal Holdings Inc.,NASDAQ,Industrials,Diversified Commercial Services,Uni
 PYXS,Pyxis Oncology Inc.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,United States,254166692.0,,4.4646463,-157.50900000000001,0.0,2026-12-02
 PZZA,Papa John's International Inc.,NASDAQ,Consumer Discretionary,Restaurants,United States,624935198.0,25.092106,,,0.0,2026-12-02
 QBTS,D-Wave Quantum Inc.,NASDAQ,Technology,EDP Services,United States,4013845453.0,,2.9721813,-18.375,0.0,2026-12-01
-QCLS,Q/C Technologies Inc.,NASDAQ,Health Care,Biotechnology: In Vitro & In Vivo Diagnostic Substances,United States,3877779.0,0.0596875,0.15239362,-85.137004,0.0,2026-12-03
+QCLS,Q/C Technologies Inc.,NASDAQ,Health Care,Biotechnology: In Vitro & In Vivo Diagnostic Substances,United States,6011327.0,0.0596875,0.15239362,-85.137004,0.0,2026-12-03
 QCOM,QUALCOMM Incorporated,NASDAQ,Technology,Radio And Television Broadcasting And Communications Equipment,United States,180840700000.0,11.806299,5.2872105,52.814996,2.45,2026-11-30
 QCRH,QCR Holdings Inc.,NASDAQ,Finance,Major Banks,United States,1516639961.0,11.329412,1.3621128,12.662,62.0,2026-12-01
 QDEL,QuidelOrtho Corporation,NASDAQ,Health Care,Biotechnology: In Vitro & In Vivo Diagnostic Substances,United States,581834746.0,,0.32398897,-19.291,0.0,2026-12-02
@@ -2674,7 +2674,7 @@ REVBW,Revelation Biosciences Inc. Warrant,NASDAQ,Health Care,Biotechnology: Phar
 REYN,Reynolds Consumer Products Inc.,NASDAQ,Consumer Discretionary,Containers/Packaging,United States,5463875356.0,16.366014,2.264629,14.316999999999998,3.67,2026-12-01
 RFIL,RF Industries Ltd.,NASDAQ,Technology,Electrical Products,United States,84287103.0,35.090908,2.1728117,6.666999999999999,0.0,2026-12-03
 RGC,Regencell Bioscience Holdings Limited,NASDAQ,Health Care, Medicinal Chemicals and Botanical Products ,Hong Kong,2643063724.0,,179.62962,-128.525,0.0,2026-12-01
-RGCO,RGC Resources Inc.,NASDAQ,Utilities,Oil & Gas Production,United States,228865548.0,16.272058,1.8763778,11.694,3.93,2026-12-02
+RGCO,RGC Resources Inc.,NASDAQ,Utilities,Oil & Gas Production,United States,229417857.0,16.272058,1.8763778,11.694,3.93,2026-12-02
 RGEN,Repligen Corporation,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),United States,11086933119.0,,4.695089,-0.565,0.0,2026-11-30
 RGLD,Royal Gold Inc.,NASDAQ,Industrials,Precious Metals,United States,21896156228.0,24.584225,2.7601285,15.031,83.0,2026-11-30
 RGNX,REGENXBIO Inc.,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),United States,527658348.0,,3.6534166,-113.236,0.0,2026-12-02
@@ -2749,8 +2749,8 @@ RUSHB,Rush Enterprises Inc. Class B,NASDAQ,Consumer Discretionary,Retail-Auto De
 RVMD,Revolution Medicines Inc.,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),United States,40328785085.0,,14.515985,-93.564004,0.0,2026-11-30
 RVMDW,Revolution Medicines Inc. Warrant,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),United States,1971504524.0,,0.75821704,-93.564004,,2026-12-01
 RVSB,Riverview Bancorp Inc,NASDAQ,Finance,Savings Institutions,United States,121375483.0,,0.93285716,-1.9869999999999999,1.23,2026-12-03
-RVSN,Rail Vision Ltd. Ordinary Share,NASDAQ,Industrials,Railroads,Israel,4152774.0,,0.25317827,-66.161,0.0,2026-12-03
-RVSNW,Rail Vision Ltd. Warrant,NASDAQ,Industrials,Railroads,Israel,34995.0,,0.0021670037,-66.161,,2026-12-03
+RVSN,Rail Vision Ltd. Ordinary Share,NASDAQ,Industrials,Railroads,Israel,4930607.0,,0.25317827,-66.161,0.0,2026-12-03
+RVSNW,Rail Vision Ltd. Warrant,NASDAQ,Industrials,Railroads,Israel,41550.0,,0.0021670037,-66.161,,2026-12-03
 RWAY,Runway Growth Finance Corp.,NASDAQ,Finance,Finance: Consumer Services,United States,259672604.0,21.655174,0.52613944,2.1229999999999998,21.02,2026-12-02
 RWAYL,Runway Growth Finance Corp. 7.50% Notes due 2027,NASDAQ,Finance,Finance: Consumer Services,United States,907625015.0,,,,,2026-12-02
 RXRX,Recursion Pharmaceuticals Inc.,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),United States,2175983127.0,,1.8835192,-48.716998000000004,0.0,2026-12-01
@@ -3016,7 +3016,7 @@ SUIG,Sui Group Holdings Limited,NASDAQ,Finance,Finance: Consumer Services,United
 SUJA,Suja Life Inc.,NASDAQ,Consumer Staples,Beverages (Production/Distribution),United States,213982566.0,,1.1048572,,0.0,2026-12-02
 SUNE,SUNation Energy Inc.,NASDAQ,Consumer Discretionary,Engineering & Construction,United States,11723594.0,,0.5744208,-109.463,0.0,2026-12-03
 SUNS,Sunrise Realty Trust Inc.,NASDAQ,Real Estate,Real Estate Investment Trusts,United States,142215957.0,7.94186,0.51015836,6.479,14.49,2026-12-02
-SUPA,Superplanet Inc.,NASDAQ,,,United States,13922191.0,,,,,2026-12-04
+SUPA,Superplanet Inc.,NASDAQ,Technology,EDP Services,United States,177659001.0,,,,,2026-12-04
 SUPN,Supernus Inc.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,United Kingdom,6348048435.0,,1.5466856,,0.0,2026-12-02
 SUPX,SuperX AI Technology Limited,NASDAQ,,,Hong Kong,176166822.0,,0.76869965,-103.81501,0.0,2026-12-02
 SURG,SurgePays Inc.,NASDAQ,Consumer Discretionary,Advertising,United States,6422505.0,,0.81240314,-912.664,0.0,2026-12-03
@@ -3029,7 +3029,7 @@ SVRE,SaverOne 2014 Ltd.,NASDAQ,Technology,EDP Services,Israel,758366.0,,230.2999
 SVREW,SaverOne 2014 Ltd. Warrant,NASDAQ,Technology,EDP Services,Israel,1079928857.0,,2.95,-151.12699999999998,,2026-12-04
 SVRN,SVRN Inc.,NASDAQ,Consumer Discretionary,Marine Transportation,Greece,35255962.0,,0.0810064,-54.115002999999994,0.0,2026-12-03
 SWAG,Stran & Company Inc.,NASDAQ,Consumer Discretionary,Advertising,United States,30615380.0,23.428572,0.9727165,4.33,0.0,2026-12-03
-SWBI,Smith & Wesson Brands Inc.,NASDAQ,Industrials,Ordnance And Accessories,United States,885563510.0,29.018518,1.8802496,6.633,3.35,2026-12-02
+SWBI,Smith & Wesson Brands Inc.,NASDAQ,Industrials,Ordnance And Accessories,United States,888116254.0,29.018518,1.8802496,6.633,3.35,2026-12-02
 SWIM,Latham Group Inc.,NASDAQ,Industrials,Plastic Products,United States,1029493234.0,108.50001,2.4091036,2.2249999,0.0,2026-12-02
 SWKS,Skyworks Solutions Inc.,NASDAQ,Technology,Semiconductors,United States,19243987563.0,74.66667,2.2204254,3.0,0.0,2026-11-30
 SWMR,Swarmer Inc,NASDAQ,Technology,Computer Software: Prepackaged Software,United States,161232897.0,,4.271407,,0.0,2026-12-03
@@ -3095,7 +3095,7 @@ TIGR,UP Fintech Holding Ltd American Depositary Share representing fifteen,NASDA
 TIL,Instil Bio Inc.,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),United States,40759676.0,,0.3927792,-18.746,0.0,2026-12-03
 TILE,Interface Inc.,NASDAQ,Consumer Discretionary,Home Furnishings,United States,1764070039.0,13.419492,2.565411,20.775999,38.0,2026-12-01
 TIPT,Tiptree Inc.,NASDAQ,Finance,Property-Casualty Insurers,United States,626515091.0,,0.7060554,-2.217,1.4,2026-12-02
-TITN,Titan Machinery Inc.,NASDAQ,Consumer Discretionary,Other Specialty Stores,United States,527842880.0,,0.9051795,-9.661,0.0,2026-12-02
+TITN,Titan Machinery Inc.,NASDAQ,Consumer Discretionary,Other Specialty Stores,United States,527863919.0,,0.9051795,-9.661,0.0,2026-12-02
 TKLF,Tokyo Lifestyle Co. Ltd.,NASDAQ,Consumer Discretionary,Other Specialty Stores,Japan,7146426.0,6.4999995,0.13399298,1.5470001,18.9,2026-12-03
 TKNO,Alpha Teknova Inc.,NASDAQ,Health Care,Biotechnology: In Vitro & In Vivo Diagnostic Substances,United States,526499198.0,,7.079964,-24.122,0.0,2026-12-02
 TLF,Tandy Leather Factory Inc.,NASDAQ,Consumer Discretionary,Apparel,United States,18186407.0,44.2,0.38103446,0.345,0.0,2026-12-03
@@ -3210,7 +3210,7 @@ UK,Ucommune International Ltd,NASDAQ,Consumer Discretionary,Business Services,Un
 ULBI,Ultralife Corporation,NASDAQ,Miscellaneous,Industrial Machinery/Components,United States,261688369.0,,1.9348445,-2.2219999,0.0,2026-12-02
 ULCC,Frontier Group Holdings Inc.,NASDAQ,Consumer Discretionary,Air Freight/Delivery Services,United States,1979286763.0,,49.37888,-175.37199,0.0,2026-12-01
 ULH,Universal Logistics Holdings Inc.,NASDAQ,Industrials,Trucking Freight/Courier Services,United States,750344542.0,499.00003,1.3734576,7.729,1.48,2026-12-02
-ULTA,Ulta Beauty Inc.,NASDAQ,Consumer Discretionary,Other Specialty Stores,United States,27207006372.0,22.439503,9.969561,46.117002,0.0,2026-11-30
+ULTA,Ulta Beauty Inc.,NASDAQ,Consumer Discretionary,Other Specialty Stores,United States,26716214742.0,22.439503,9.969561,46.117002,0.0,2026-11-30
 UMBF,UMB Financial Corporation,NASDAQ,Finance,Major Banks,United States,9453826346.0,9.645911,1.2919886,13.498999000000001,1.54,2026-11-30
 UMBFO,UMB Financial Corporation Depositary Shares Each Representing a 1/400th Interest in a Share of 7.750% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock Series B,NASDAQ,Finance,Major Banks,United States,1942109261.0,,0.25502154,13.498999000000001,7.63,2026-12-01
 UNB,Union Bankshares Inc.,NASDAQ,Finance,Major Banks,United States,105859765.0,8.401575,1.3391064,15.902,6.68,2026-12-03
@@ -3287,7 +3287,7 @@ VIVK,Vivakor Inc.,NASDAQ,Utilities,Environmental Services,United States,919914.0
 VIVO,VivoPower PLC,NASDAQ,Utilities,Power Generation,United Kingdom,65135058.0,,5.404041,-185.9,0.0,2026-12-03
 VIVS,VivoSim Labs Inc.,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),United States,3983286.0,,0.6882793,-143.538,0.0,2026-12-03
 VKTX,Viking Therapeutics Inc.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,United States,4395689855.0,,7.060225,-96.371,0.0,2026-12-01
-VLGEA,Village Super Market Inc.,NASDAQ,Consumer Staples,Food Chains,United States,491125900.0,9.233334,0.9335506,10.293,2.6,2026-12-02
+VLGEA,Village Super Market Inc.,NASDAQ,Consumer Staples,Food Chains,United States,491107258.0,9.233334,0.9335506,10.293,2.6,2026-12-02
 VLY,Valley National Bancorp,NASDAQ,Finance,Major Banks,United States,7314633370.0,11.142858,1.0249672,9.4469994,3.08,2026-11-30
 VLYPN,Valley National Bancorp 8.250% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock Series C,NASDAQ,Finance,Major Banks,United States,13815613423.0,,1.8163235,9.4469994,8.31,2026-11-30
 VLYPO,Valley National Bancorp 5.50% Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock Series B,NASDAQ,Finance,Major Banks,United States,12812290920.0,21.009008,1.7024384,9.4469994,8.22,2026-11-30
@@ -3330,8 +3330,8 @@ VTRS,Viatris Inc.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,
 VTSI,VirTra Inc.,NASDAQ,Consumer Discretionary,Miscellaneous manufacturing industries,United States,47504801.0,,1.0735295,-0.471,0.0,2026-12-03
 VTVT,vTv Therapeutics Inc.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,United States,99245920.0,,4.107143,-10.9510005,0.0,2026-12-03
 VUZI,Vuzix Corporation,NASDAQ,Technology,Radio And Television Broadcasting And Communications Equipment,United States,122625901.0,,7.6646705,-102.17199,0.0,2026-12-03
-VWAV,VisionWave Holdings Inc.,NASDAQ,Technology,Computer Software: Prepackaged Software,United States,289506.0,1.312226e-08,0.00013745835,,0.0,2026-12-03
-VWAVW,VisionWave Holdings Inc. Warrant,NASDAQ,Technology,Computer Software: Prepackaged Software,United States,707974.0,,0.00023819836,,,2026-12-03
+VWAV,VisionWave Holdings Inc.,NASDAQ,Technology,Computer Software: Prepackaged Software,United States,2435400.0,1.312226e-08,0.00013745835,,0.0,2026-12-03
+VWAVW,VisionWave Holdings Inc. Warrant,NASDAQ,Technology,Computer Software: Prepackaged Software,United States,5955660.0,,0.00023819836,,,2026-12-03
 VYGR,Voyager Therapeutics Inc.,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),United States,115435133.0,,0.888173,-58.901,0.0,2026-12-03
 WABC,Westamerica Bancorporation,NASDAQ,Finance,Major Banks,United States,1316086262.0,12.4547415,1.6893215,12.862000000000002,3.32,2026-12-01
 WAFD,WaFd Inc.,NASDAQ,Finance,Major Banks,United States,1887173094.0,8.367601,0.73619294,8.472,4.02,2026-12-01
@@ -3496,11 +3496,11 @@ ZNB,Zeta Network Group,NASDAQ,Real Estate,Other Consumer Services,United States,
 ZNTL,Zentalis Pharmaceuticals Inc.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,United States,169017284.0,,0.81534773,-61.895999999999994,0.0,2026-12-02
 ZOOZ,ZOOZ Strategy Ltd.,NASDAQ,Technology,Industrial Machinery/Components,Israel,35562660.0,,0.44987783,-224.226,0.0,2026-12-03
 ZOOZW,ZOOZ Strategy Ltd. Warrant,NASDAQ,Technology,Industrial Machinery/Components,Israel,154585.0,,0.0018088705,-224.226,,2026-12-03
-ZS,Zscaler Inc.,NASDAQ,Technology,EDP Services,United States,49732237717.0,,12.225918,-2.8729999999999998,0.0,2026-11-30
+ZS,Zscaler Inc.,NASDAQ,Technology,EDP Services,United States,49732640417.0,,12.225918,-2.8729999999999998,0.0,2026-11-30
 ZSQR,Z Squared Inc.,NASDAQ,Finance,Finance: Consumer Services,United States,107527329.0,,5.3428574,,0.0,2026-12-03
 ZSTK,ZeroStack Corp.,NASDAQ,Finance,Finance: Consumer Services,Canada,41628694.0,,0.3095322,111.168,0.0,2026-12-03
 ZTG,Zenta Group Company Limited,NASDAQ,Consumer Discretionary,Professional Services,Macau,7375494.0,,0.54373926,-12.133,0.0,2026-12-03
-ZUMZ,Zumiez Inc.,NASDAQ,Consumer Discretionary,Clothing/Shoe/Accessory Stores,United States,203590541.0,20.927536,0.8205011,4.445,0.0,2026-12-02
+ZUMZ,Zumiez Inc.,NASDAQ,Consumer Discretionary,Clothing/Shoe/Accessory Stores,United States,202737872.0,20.927536,0.8205011,4.445,0.0,2026-12-02
 ZURA,Zura Bio Limited,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),Cayman Islands,97288665.0,,0.5799458,-63.172,0.0,2026-12-03
 ZVRA,Zevra Therapeutics Inc.,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,United States,592070979.0,7.6639347,2.3258708,41.933998,0.0,2026-12-02
 ZYBT,Zhengye Biotechnology Holding Limited,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,China,79143598.0,,2.3412943,-24.543,0.0,2026-12-03
@@ -3526,7 +3526,7 @@ ABX,Abacus Global Management Inc.,NYSE,Finance,Investment Managers,United States
 ABXL,Abacus Global Management Inc. 9.875% Fixed Rate Senior Notes due 2028,NYSE,Finance,Investment Managers,United States,1766997383.0,,,,,2026-12-01
 ACCO,Acco Brands Corporation,NYSE,Consumer Discretionary,Publishing,United States,501414416.0,7.7714286,0.7281488,9.9379994,5.46,2026-12-02
 ACEL,Accel Entertainment Inc.,NYSE,Consumer Discretionary,Services-Misc. Amusement & Recreation,United States,1084144373.0,17.631578,3.5515504,22.006999999999998,0.0,2026-12-02
-ACHR,Archer Aviation Inc.,NYSE,Industrials,Aerospace,United States,2781990544.0,,1.5170842,-55.635999999999996,0.0,2026-12-01
+ACHR,Archer Aviation Inc.,NYSE,Industrials,Aerospace,United States,3334106342.0,,1.5170842,-55.635999999999996,0.0,2026-12-01
 ACI,Albertsons Companies Inc.,NYSE,Consumer Staples,Food Chains,United States,5650493900.0,,4.08109,-2.2739999,5.27,2026-11-30
 ACM,AECOM,NYSE,Consumer Discretionary,Military/Government/Technical,United States,10782045821.0,28.944252,4.6558685,15.922,1.62,2026-11-30
 ACN,Accenture plc,NYSE,Consumer Discretionary,Business Services,Ireland,166906527146.0,16.31047,4.1724677,26.025,3.09,2026-11-30
@@ -3561,7 +3561,7 @@ AGL,agilon health inc.,NYSE,Health Care,Misc Health and Biotechnology Services,U
 AGM,Federal Agricultural Mortgage Corporation,NYSE,Finance,Finance Companies,United States,1860942077.0,9.089029,1.5042361,13.497,3.73,2026-12-01
 AGO,Assured Guaranty Ltd.,NYSE,Finance,Property-Casualty Insurers,Bermuda,3123908137.0,10.187853,0.58651334,6.1440002,2.11,2026-12-01
 AGRO,Adecoagro S.A.,NYSE,Consumer Staples,Farming/Seeds/Milling,Luxembourg,1176113998.0,14.431035,0.6632855,6.239,2.9,2026-12-01
-AGX,Argan Inc.,NYSE,Consumer Discretionary,Engineering & Construction,United States,4434412161.0,23.342293,8.175425,39.847,95.0,2026-12-01
+AGX,Argan Inc.,NYSE,Consumer Discretionary,Engineering & Construction,United States,4371476303.0,23.342293,8.175425,39.847,95.0,2026-12-01
 AHR,American Healthcare REIT Inc.,NYSE,Real Estate,Real Estate Investment Trusts,United States,14070309032.0,120.71429,2.4734466,2.329,1.66,2026-11-30
 AHRT,AH Realty Trust Inc.,NYSE,Finance,Real Estate,United States,464046602.0,,1.3528138,-0.067000004,8.9,2026-12-02
 AHT,Ashford Hospitality Trust Inc,NYSE,Real Estate,Real Estate Investment Trusts,United States,13392515.0,,,,0.0,2026-12-03
@@ -3661,7 +3661,7 @@ ASIX,AdvanSix Inc.,NYSE,Industrials,Major Chemicals,United States,373258963.0,,0
 ASPN,Aspen Aerogels Inc.,NYSE,Consumer Discretionary,RETAIL: Building Materials,United States,459284620.0,,2.465074,-53.16,0.0,2026-12-02
 ASR,Grupo Aeroportuario del Sureste S.A. de C.V.,NYSE,Consumer Discretionary,Aerospace,Mexico,7992900000.0,14.745653,3.3885748,21.736999,2.09,2026-11-30
 ASX,ASE Technology Holding Co. Ltd.,NYSE,Technology,Semiconductors,Taiwan,79444614369.0,25.259617,4.44344,19.899,1.59,2026-11-30
-ATEN,A10 Networks Inc.,NYSE,Telecommunications,Computer Communications Equipment,United States,2476771516.0,52.109375,10.3154955,21.837999,72.0,2026-12-01
+ATEN,A10 Networks Inc.,NYSE,Telecommunications,Computer Communications Equipment,United States,2650504450.0,52.109375,10.3154955,21.837999,72.0,2026-12-01
 ATHM,Autohome Inc.,NYSE,Technology,EDP Services,China,2571766443.0,22.880434,0.7079064,2.776,8.84,2026-12-01
 ATHS,Athene Holding Ltd. 7.250% Fixed-Rate Reset Junior Subordinated Debentures due 2064,NYSE,Finance,Life Insurance,Bermuda,4622297400.0,,,,,2026-12-01
 ATI,ATI Inc.,NYSE,Industrials,Steel/Iron Ore,United States,27394079758.0,44.966187,12.609903,28.733999999999998,0.0,2026-11-30
@@ -3758,7 +3758,7 @@ BHR,Braemar Hotels & Resorts Inc.,NYSE,Real Estate,Real Estate Investment Trusts
 BHVN,Biohaven Ltd.,NYSE,Health Care,Biotechnology: Pharmaceutical Preparations,United States,2179778210.0,,,,0.0,2026-12-01
 BILL,BILL Holdings Inc.,NYSE,Technology,Computer Software: Prepackaged Software,United States,5331619247.0,119.32693,1.6147921,1.447,0.0,2026-12-01
 BIO,Bio-Rad Laboratories Inc.,NYSE,Industrials,Biotechnology: Laboratory Analytical Instruments,United States,9867290450.0,9.781827,1.2908201,14.267,0.0,2026-11-30
-BIP,Brookfield Infrastructure Partners Inc.,NYSE,Utilities,Oil & Gas Production,,5665735010.0,346.42856,5.026949,5.824,3.97,2026-11-30
+BIP,Brookfield Infrastructure Partners Inc.,NYSE,Utilities,Oil & Gas Production,Canada,36472178135.0,346.42856,5.026949,5.824,3.97,2026-11-30
 BIPH,Brookfield Infrastructure Corporation 5.000% Subordinated Notes due 2081,NYSE,Consumer Discretionary,Marine Transportation,Canada,6647874368.0,,,,,2026-11-30
 BIPI,BIP Bermuda Holdings I Limited 5.125% Perpetual Subordinated Notes,NYSE,Consumer Discretionary,Marine Transportation,Bermuda,141490117.0,,,,,2026-12-02
 BIPJ,Brookfield Infrastructure Corporation 7.250% Subordinated Notes due 2084,NYSE,Consumer Discretionary,Marine Transportation,Canada,9764944915.0,,,,,2026-11-30
@@ -3786,7 +3786,6 @@ BMNP,BitMine Immersion Technologies Inc. 9.5% Series A Perpetual Preferred Stock
 BMNR,BitMine Immersion Technologies Inc.,NYSE,Finance,Finance: Consumer Services,United States,8244095436.0,,0.5458453,-52.419996000000005,7.000000000000001,2026-11-30
 BMO,Bank Of Montreal,NYSE,Finance,Commercial Banks,Canada,111471201929.0,17.659885,1.800715,10.574,3.05,2026-11-30
 BMY,Bristol-Myers Squibb Company,NYSE,Health Care,Biotechnology: Pharmaceutical Preparations,United States,129022697653.0,13.037693,5.135371,44.005,4.29,2026-11-30
-BN,Brookfield Corporation Ltd. Class A Limited Voting Shares,NYSE,Real Estate,Building operators,,98007885600.0,37.75,1.9560599,3.154,74.0,2026-11-30
 BNED,Barnes & Noble Education Inc,NYSE,Consumer Discretionary,Other Specialty Stores,United States,444578369.0,19.828125,1.5803238,8.3129995,2.57,2026-12-02
 BNH,Brookfield Finance Inc. 4.625% Subordinated Notes due October 16 2080,NYSE,Real Estate,Building operators,Canada,20775632808.0,,,,,2026-11-30
 BNJ,Brookfield Finance Inc. 4.50% Perpetual Subordinated Notes,NYSE,Real Estate,Building operators,Canada,19857686016.0,,,,,2026-11-30
@@ -3887,7 +3886,7 @@ CHE,Chemed Corp,NYSE,Health Care,Medical/Nursing Services,United States,70409388
 CHGG,Chegg Inc.,NYSE,Real Estate,Other Consumer Services,United States,60242783.0,,0.5365034,-30.741000000000003,0.0,2026-12-03
 CHH,Choice Hotels International Inc.,NYSE,Consumer Discretionary,Hotels/Resorts,United States,5562232994.0,27.275555,41.3266,146.50999,94.0,2026-12-01
 CHMI,Cherry Hill Mortgage Investment Corporation,NYSE,Real Estate,Real Estate Investment Trusts,,75557421.0,52.75,0.7453196,4.733,18.26,2026-12-03
-CHPT,ChargePoint Holdings Inc.,NYSE,Miscellaneous,Industrial Machinery/Components,United States,226482483.0,,,-1015.077,0.0,2026-12-02
+CHPT,ChargePoint Holdings Inc.,NYSE,Miscellaneous,Industrial Machinery/Components,United States,250823270.0,,,-1015.077,0.0,2026-12-02
 CHT,Chunghwa Telecom Co. Ltd.,NYSE,Telecommunications,Telecommunications Equipment,Taiwan,37739977417.0,28.534883,13.045855,11.372,3.28,2026-11-30
 CHWY,Chewy Inc.,NYSE,Consumer Discretionary,Catalog/Specialty Distribution,United States,8215392970.0,30.676926,21.603468,71.988,0.0,2026-11-30
 CI,The Cigna Group,NYSE,Health Care,Medical Specialities,United States,70934889421.0,11.944444,1.6472691,15.648000000000001,2.3,2026-11-30
@@ -3910,7 +3909,7 @@ CLS,Celestica Inc.,NYSE,Technology,Electrical Products,Canada,29038504910.0,19.6
 CLVT,Clarivate Plc,NYSE,Technology,EDP Services,United Kingdom,1331000946.0,,0.30474842,-2.338,0.0,2026-12-01
 CLW,Clearwater Paper Corporation,NYSE,Basic Materials,Paper,United States,288775317.0,,0.3629934,-4.147,0.0,2026-12-02
 CLX,Clorox Company (The),NYSE,Consumer Discretionary,Specialty Chemicals,United States,13567296878.0,20.080936,,534.363,4.49,2026-11-30
-CM,Canadian Imperial Bank of Commerce,NYSE,Finance,Commercial Banks,Canada,98844644963.0,13.675531,2.0021067,15.578,2.96,2026-11-30
+CM,Canadian Imperial Bank of Commerce,NYSE,Finance,Commercial Banks,Canada,98049340415.0,13.675531,2.0021067,15.578,2.96,2026-11-30
 CMBT,CMB.TECH NV,NYSE,Consumer Discretionary,Marine Transportation,,5382649215.0,4.235431,1.5085098,39.589999999999996,8.2,2026-12-01
 CMC,Commercial Metals Company,NYSE,Industrials,Steel/Iron Ore,United States,6489105293.0,9.780528,1.3920661,14.754000000000001,1.35,2026-11-30
 CMCM,Cheetah Mobile Inc.,NYSE,Technology,Computer Software: Prepackaged Software,China,60948763.0,,0.30092397,-14.568,0.0,2026-12-03
@@ -3971,7 +3970,7 @@ CRH,CRH PLC,NYSE,Industrials,Building Materials,Ireland,64161505934.0,16.581923,
 CRI,Carter's Inc.,NYSE,Consumer Discretionary,Apparel,United States,1332121213.0,5.925373,1.2435611,22.942999999999998,2.8,2026-12-01
 CRK,Comstock Resources Inc.,NYSE,Energy,Oil & Gas Production,United States,3787616098.0,8.183007,1.4091165,15.123000000000001,0.0,2026-12-01
 CRL,Charles River Laboratories International Inc.,NYSE,Health Care,Biotechnology: Commercial Physical & Biological Resarch,United States,17238308753.0,372.7312,5.1427217,1.2660000500000002,0.0,2026-11-30
-CRM,Salesforce Inc.,NYSE,Technology,Computer Software: Prepackaged Software,United States,150452630000.0,16.52516,3.8733058,19.381,97.0,2026-11-30
+CRM,Salesforce Inc.,NYSE,Technology,Computer Software: Prepackaged Software,United States,145516760000.0,16.52516,3.8733058,19.381,97.0,2026-11-30
 CRS,Carpenter Technology Corporation,NYSE,Industrials,Steel/Iron Ore,United States,15959051729.0,23.705273,6.223649,27.836,30.0,2026-11-30
 CRT,Cross Timbers Royalty Trust,NYSE,Energy,Oil & Gas Production,United States,79770000.0,21.169231,40.0,180.976,6.96,2026-12-03
 CSL,Carlisle Companies Incorporated,NYSE,Industrials,Specialty Chemicals,United States,16230083977.0,21.91648,10.52208,42.342999999999996,1.32,2026-11-30
@@ -4007,7 +4006,7 @@ CWH,Camping World Holdings Inc.,NYSE,Consumer Discretionary,Retail-Auto Dealers 
 CWK,Cushman & Wakefield Ltd.,NYSE,Finance,Real Estate,United States,3245494843.0,48.72414,1.580537,3.4410000000000003,0.0,2026-12-01
 CWT,Watermark Utilities,NYSE,Utilities,Water Supply,United States,3171513610.0,22.20354,1.6571995,7.611999999999999,2.67,2026-12-01
 CX,Cemex S.A.B. de C.V. Sponsored ADR,NYSE,Industrials,Building Materials,Mexico,15697311371.0,63.8125,1.147191,5.171,1.23,2026-11-30
-CXM,Sprinklr Inc.,NYSE,Technology,Computer Software: Prepackaged Software,United States,1444105735.0,74.666664,3.0670927,4.3569997,0.0,2026-12-01
+CXM,Sprinklr Inc.,NYSE,Technology,Computer Software: Prepackaged Software,United States,1448137943.0,74.666664,3.0670927,4.3569997,0.0,2026-12-01
 CXT,Crane NXT Co.,NYSE,Industrials,Metal Fabrications,United States,3330875917.0,24.471617,2.4962137,10.262,1.28,2026-12-01
 CXW,CoreCivic Inc.,NYSE,Real Estate,Real Estate Investment Trusts,United States,2809457508.0,2.0052598,1.1580666,77.13499999999999,0.0,2026-12-01
 CYD,China Yuchai International Limited,NYSE,Industrials,Industrial Machinery/Components,Singapore,766874502.0,7.602888,0.5507457,,4.3,2026-12-02
@@ -4024,7 +4023,7 @@ DBD,Diebold Nixdorf Incorporated Common stock,NYSE,Miscellaneous,Office Equipmen
 DBI,Designer Brands Inc.,NYSE,Consumer Discretionary,Clothing/Shoe/Accessory Stores,United States,225198595.0,17.172415,0.8440678,8.4910005,4.02,2026-12-02
 DCBG,Dime Commercial Bancshares Inc. 9.000% Junior Subordinated Notes,NYSE,Finance,Major Banks,United States,1004554025.0,,,,,2026-12-02
 DCH,Dauch Corporation,NYSE,Consumer Discretionary,Auto Parts:O.E.M.,United States,1025385415.0,,0.76145345,-19.598,0.0,2026-12-02
-DCI,Donaldson Company Inc.,NYSE,Industrials,Pollution Control Equipment,United States,10684595691.0,21.888311,5.540069,28.205000000000002,1.51,2026-11-30
+DCI,Donaldson Company Inc.,NYSE,Industrials,Pollution Control Equipment,United States,10670866125.0,21.888311,5.540069,28.205000000000002,1.51,2026-11-30
 DCO,Ducommun Incorporated,NYSE,Industrials,Military/Government/Technical,United States,2278141225.0,42.587017,3.0621896,7.859000600000001,0.0,2026-12-01
 DCOM,Dime Commercial Bancshares Inc.,NYSE,Finance,Major Banks,United States,1677465500.0,12.974111,1.2490653,9.6,2.49,2026-12-01
 DD,DuPont de Nemours Inc.,NYSE,Industrials,Major Chemicals,United States,21248909752.0,52.57823,1.5102783,2.182,1.53,2026-11-30
@@ -4039,7 +4038,7 @@ DELL,Dell Technologies Inc.,NYSE,Technology,Computer Manufacturing,United States
 DEO,Diageo plc,NYSE,Consumer Staples,Beverages (Production/Distribution),United Kingdom,63357864087.0,31.11218,89.472534,14.985000000000001,2.06,2026-11-30
 DFH,Dream Finders Homes Inc.,NYSE,Consumer Discretionary,Homebuilding,United States,966915060.0,11.905264,0.71505344,6.637,0.0,2026-12-02
 DFIN,Donnelley Financial Solutions Inc.,NYSE,Consumer Discretionary,Other Consumer Services,United States,1576018309.0,17.062992,3.8932807,23.408002,0.0,2026-12-01
-DG,Dollar General Corporation,NYSE,Consumer Discretionary,Department/Specialty Retail Stores,United States,29568716822.0,16.951948,3.100254,19.692,1.81,2026-11-30
+DG,Dollar General Corporation,NYSE,Consumer Discretionary,Department/Specialty Retail Stores,United States,29270104758.0,16.951948,3.100254,19.692,1.81,2026-11-30
 DGX,Quest Diagnostics Incorporated,NYSE,Health Care,Medical Specialities,United States,29094543855.0,25.7251,3.7225792,15.318000000000001,1.33,2026-11-30
 DHI,D.R. Horton Inc.,NYSE,Consumer Discretionary,Homebuilding,United States,39331505778.0,14.385757,1.7082853,12.124,1.38,2026-11-30
 DHR,Danaher Corporation,NYSE,Industrials,Industrial Machinery/Components,United States,160651261605.0,36.483444,2.8906875,8.1920005,73.0,2026-11-30
@@ -4050,7 +4049,7 @@ DINO,HF Sinclair Corporation,NYSE,Energy,Natural Gas Distribution,United States,
 DIS,Walt Disney Company (The),NYSE,Consumer Discretionary,Services-Misc. Amusement & Recreation,United States,221915754615.0,20.955595,1.8341807,9.127,1.7,2026-11-30
 DK,Delek US Holdings Inc.,NYSE,Energy,Integrated oil Companies,United States,3396817134.0,2.8301098,2.516384,117.48201,2.22,2026-12-01
 DKL,Delek Logistics Partners L.P. Common Units representing Limited Partner Interests,NYSE,Energy,Natural Gas Distribution,United States,2911970091.0,17.113014,20.691513,198.546,9.13,2026-12-01
-DKS,Dick's Sporting Goods Inc,NYSE,Consumer Discretionary,Other Specialty Stores,United States,13149569836.0,14.136151,2.6324534,17.753,3.04,2026-11-30
+DKS,Dick's Sporting Goods Inc,NYSE,Consumer Discretionary,Other Specialty Stores,United States,12313530452.0,14.136151,2.6324534,17.753,3.04,2026-11-30
 DLB,Dolby Laboratories,NYSE,Miscellaneous,Multi-Sector Companies,United States,5154472459.0,20.85145,2.0489907,9.897,2.71,2026-12-01
 DLNG,Dynagas LNG Partners LP Common Units,NYSE,Consumer Discretionary,Marine Transportation,Greece,109509853.0,1.7633135,0.2458543,13.859001000000001,6.56,2026-12-03
 DLR,Digital Realty Trust Inc.,NYSE,Real Estate,Real Estate Investment Trusts,United States,64792078906.0,68.54853,2.2243521,3.3390000000000004,3.0,2026-11-30
@@ -4328,7 +4327,6 @@ GPGI,GPGI Inc.,NYSE,Finance,Finance: Consumer Services,United States,4544212157.
 GPI,Group 1 Automotive Inc.,NYSE,Consumer Discretionary,Retail-Auto Dealers and Gas Stations,United States,2940471445.0,8.345079,1.0134982,12.3789996,84.0,2026-12-01
 GPJA,Georgia Power Company Series 2017A 5.00% Junior Subordinated Notes due October 1 2077,NYSE,Utilities,Electric Utilities: Central,United States,164948241.0,0.11100247,0.012456789,,,2026-12-02
 GPK,Graphic Packaging Holding Company,NYSE,Consumer Discretionary,Containers/Packaging,United States,3366543800.0,48.08,1.110085,2.279,3.66,2026-12-01
-GPMT,Granite Point Mortgage Trust Inc.,NYSE,Real Estate,Real Estate Investment Trusts,United States,8508767.0,,0.021786243,-28.184998,20.2,2026-12-03
 GPN,Global Payments Inc.,NYSE,Consumer Discretionary,Business Services,United States,25304476152.0,163.98215,1.0500617,0.8410000000000001,1.09,2026-11-30
 GPOR,Gulfport Energy Corporation,NYSE,Energy,Oil & Gas Production,United States,2791584030.0,6.0083966,1.4560691,25.881999999999998,0.0,2026-12-01
 GPRK,Geopark Ltd,NYSE,Energy,Oil & Gas Production,Bermuda,577572202.0,7.232,1.9015565,28.566997999999998,1.03,2026-12-02
@@ -4404,7 +4402,7 @@ HQL,abrdn Life Sciences Investors Shares of Beneficial Interest,NYSE,Finance,Inv
 HR,Healthcare Realty Trust Incorporated,NYSE,Real Estate,Real Estate Investment Trusts,United States,6965458587.0,,1.6998583,-1.018,4.66,2026-11-30
 HRB,H&R Block Inc.,NYSE,Consumer Discretionary,Other Consumer Services,United States,5675313912.0,8.39781,55.697674,713.542,4.0,2026-12-01
 HRI,Herc Holdings Inc.,NYSE,Industrials,Misc Corporate Leasing Services,United States,5278181451.0,37.103275,2.4797564,6.287,1.9,2026-12-01
-HRL,Hormel Foods Corporation,NYSE,Consumer Staples,Meat/Poultry/Fish,United States,10737344108.0,35.919353,1.5625877,4.2930003,5.19,2026-11-30
+HRL,Hormel Foods Corporation,NYSE,Consumer Staples,Meat/Poultry/Fish,United States,10737915985.0,35.919353,1.5625877,4.2930003,5.19,2026-11-30
 HRTG,Heritage Insurance Holdings Inc.,NYSE,Finance,Property-Casualty Insurers,United States,948237312.0,4.541608,1.5461442,41.681000000000004,0.0,2026-12-02
 HSBC,HSBC Holdings plc.,NYSE,Finance,Savings Institutions,United Kingdom,287576420782.0,10.46013,6.3144603,14.219000000000001,2.5,2026-11-30
 HSHP,Himalaya Shipping Ltd.,NYSE,Consumer Discretionary,Marine Transportation,,759687500.0,9.766871,4.581295,47.117,12.14,2026-12-02
@@ -4427,7 +4425,7 @@ HZN,Bright Horizon Energy Corporation,NYSE,Utilities,Electric Utilities: Central
 IAG,Iamgold Corporation,NYSE,Basic Materials,Precious Metals,Canada,10209100500.0,6.857778,1.8932517,34.907,0.0,2026-11-30
 IBM,International Business Machines Corporation,NYSE,Technology,Computer Manufacturing,United States,259757002046.0,19.150171,5.969149,34.769002,3.01,2026-11-30
 IBN,ICICI Bank Limited,NYSE,Finance,Commercial Banks,India,131173262282.0,20.15341,3.073638,16.49,71.0,2026-11-30
-IBP,Installed Building Products Inc.,NYSE,Consumer Discretionary,Homebuilding,United States,6895057215.0,26.194662,8.933612,34.285998,64.0,2026-11-30
+IBP,Installed Building Products Inc.,NYSE,Consumer Discretionary,Homebuilding,United States,6898510278.0,26.194662,8.933612,34.285998,64.0,2026-11-30
 IBTA,Ibotta Inc.,NYSE,Consumer Discretionary,Advertising,United States,1368222390.0,,5.7095127,-5.6550004000000005,0.0,2026-12-01
 ICE,Intercontinental Exchange Inc.,NYSE,Finance,Investment Bankers/Brokers/Service,United States,98722338480.0,23.160763,3.1727073,14.399000000000001,1.22,2026-11-30
 ICL,ICL Group Ltd.,NYSE,Industrials,Agricultural Chemicals,Israel,5846747462.0,17.28,0.89701,5.547,4.52,2026-12-01
@@ -4448,7 +4446,7 @@ INFY,Infosys Limited,NYSE,Technology,EDP Services,India,52083663568.0,14.851851,
 ING,ING Group N.V.,NYSE,Finance,Commercial Banks,Netherlands,87508496293.0,10.8345585,1.4925123,17.757,4.48,2026-11-30
 INGM,Ingram Micro Holding Corporation,NYSE,Technology,Retail: Computer Software & Peripheral Equipment,United States,6234366978.0,13.573604,1.406628,10.9069996,1.26,2026-11-30
 INGR,Ingredion Incorporated,NYSE,Consumer Staples,Packaged Foods,United States,5480991906.0,10.036118,1.2167155,12.903999999999998,3.73,2026-12-01
-INN,Summit Hotel Properties Inc.,NYSE,Real Estate,Real Estate Investment Trusts,United States,722246787.0,,0.9363106,-0.312,4.46,2026-12-02
+INN,Summit Hotel Properties Inc.,NYSE,Real Estate,Real Estate Investment Trusts,United States,906890787.0,,0.9363106,-0.312,4.46,2026-12-02
 INR,Infinity Natural Resources Inc.,NYSE,Energy,Oil & Gas Production,United States,795315115.0,6.0443354,0.6373695,15.604000000000001,0.0,2026-12-02
 INSP,Inspire Medical Systems Inc.,NYSE,Health Care,Medical/Dental Instruments,United States,1639771997.0,16.158209,1.8706801,13.488,0.0,2026-12-01
 INSW,International Seaways Inc.,NYSE,Consumer Discretionary,Marine Transportation,United States,5312994339.0,4.94505,2.1857204,48.975,7.84,2026-12-01
@@ -4539,7 +4537,7 @@ KRG,Kite Realty Group Trust,NYSE,Real Estate,Real Estate Investment Trusts,Unite
 KRMN,Karman Holdings Inc.,NYSE,Industrials,Military/Government/Technical,United States,4438553881.0,85.368416,9.732973,12.443,0.0,2026-12-01
 KRO,Kronos Worldwide Inc,NYSE,Basic Materials,Major Chemicals,United States,904666476.0,,1.1523782,-4.733,2.55,2026-12-02
 KRP,Kimbell Royalty Partners Common Units Representing Limited Partner Interests,NYSE,Energy,Oil & Gas Production,United States,1768659122.0,18.166668,2.2545745,11.168,12.7,2026-12-01
-KSS,Kohl's Corporation,NYSE,Consumer Discretionary,Department/Specialty Retail Stores,United States,3075902953.0,11.901288,0.7517961,12.425,1.8,2026-12-01
+KSS,Kohl's Corporation,NYSE,Consumer Discretionary,Department/Specialty Retail Stores,United States,3010481752.0,11.901288,0.7517961,12.425,1.8,2026-12-01
 KT,KT Corporation,NYSE,Telecommunications,Telecommunications Equipment,South Korea,7994712289.0,9.229051,0.5687337,6.719,4.98,2026-11-30
 KTB,Kontoor Brands Inc.,NYSE,Industrials,Garments and Clothing,United States,4528699271.0,28.856644,8.032117,41.616002,2.62,2026-12-01
 KVYO,Klaviyo Inc. Series A,NYSE,Technology,Computer Software: Prepackaged Software,United States,6608269012.0,800.6667,5.0125213,0.7889999999999999,0.0,2026-11-30
@@ -4605,7 +4603,7 @@ LYNX,Lyntris Inc.,NYSE,Industrials,Industrial Machinery/Components,,1728805315.0
 LYV,Live Nation Entertainment Inc.,NYSE,Consumer Discretionary,Services-Misc. Amusement & Recreation,United States,44655067037.0,,88.54252,21.014,0.0,2026-11-30
 LZB,La-Z-Boy Incorporated,NYSE,Consumer Discretionary,Home Furnishings,United States,1065026251.0,16.947977,1.1498941,6.932,3.68,2026-12-01
 LZM,Lifezone Metals Limited,NYSE,Basic Materials,Metal Mining,Isle of Man,332683861.0,,3.7171717,-20.882,0.0,2026-12-02
-M,Macy's Inc,NYSE,Consumer Discretionary,Department/Specialty Retail Stores,United States,5341062411.0,8.952898,1.3096247,15.992999999999999,3.14,2026-11-30
+M,Macy's Inc,NYSE,Consumer Discretionary,Department/Specialty Retail Stores,United States,5299488624.0,8.952898,1.3096247,15.992999999999999,3.14,2026-11-30
 MA,Mastercard Incorporated,NYSE,Consumer Discretionary,Business Services,United States,580874097532.0,32.736263,80.794266,231.366,56.00000000000001,2026-11-30
 MAA,Mid-America Apartment Communities Inc.,NYSE,Real Estate,Real Estate Investment Trusts,United States,13615283107.0,35.151516,2.5462608,6.9070004,5.21,2026-11-30
 MAC,Macerich Company (The),NYSE,Real Estate,Real Estate Investment Trusts,United States,6808260594.0,,2.5190363,-3.6510002,2.79,2026-11-30
@@ -4632,7 +4630,7 @@ MCS,Marcus Corporation (The),NYSE,Consumer Discretionary,Movies/Entertainment,Un
 MCY,Mercury General Corporation,NYSE,Finance,Property-Casualty Insurers,United States,4339698925.0,6.9965553,1.604163,25.522,1.56,2026-12-01
 MD,Pediatrix Medical Group Inc.,NYSE,Health Care,Hospital/Nursing Management,United States,2339053997.0,16.23913,2.6783793,17.249,0.0,2026-12-01
 MDA,MDA Space Ltd.,NYSE,Consumer Discretionary,Electronic Components,,5158778702.0,53.142857,2.2222075,4.859,0.0,2026-12-01
-MDT,Medtronic plc.,NYSE,Health Care,Biotechnology: Electromedical & Electrotherapeutic Apparatus,United States,118895866876.0,24.555283,2.546761,10.6479995,2.88,2026-11-30
+MDT,Medtronic plc.,NYSE,Health Care,Biotechnology: Electromedical & Electrotherapeutic Apparatus,United States,113993447783.0,24.555283,2.546761,10.6479995,2.88,2026-11-30
 MDU,MDU Resources Group Inc.,NYSE,Industrials,Mining & Quarrying of Nonmetallic Minerals (No Fuels),United States,4047280008.0,20.923077,1.3676196,6.6989996,2.97,2026-12-01
 MEC,Mayville Engineering Company Inc.,NYSE,Industrials,Industrial Specialties,United States,332533692.0,,1.0283577,-4.966,0.0,2026-12-02
 MED,MEDIFAST INC,NYSE,Consumer Staples,Packaged Foods,United States,129382647.0,,0.6781324,-20.684999,0.0,2026-12-03
@@ -4750,7 +4748,7 @@ NET,Cloudflare Inc.,NYSE,Technology,Computer Software: Prepackaged Software,Unit
 NEU,NewMarket Corp,NYSE,Industrials,Major Chemicals,United States,6579377445.0,14.472008,3.3997102,25.257,1.77,2026-11-30
 NEXA,Nexa Resources S.A.,NYSE,Basic Materials,Metal Mining,Luxembourg,1476032655.0,9.872726,1.2608846,18.426001,0.0,2026-12-01
 NFG,National Fuel Gas Company,NYSE,Utilities,Oil/Gas Transmission,United States,7033287330.0,10.595441,1.7729785,18.791,2.94,2026-11-30
-NG,NovaGold Corp Voting,NYSE,Basic Materials,Precious Metals,,3721023225.0,,5.5832386,-32.812000000000005,0.0,2026-12-01
+NG,NovaGold Corp Voting,NYSE,Basic Materials,Precious Metals,United States,3721023225.0,,5.5832386,-32.812000000000005,0.0,2026-12-01
 NGG,National Grid Transco PLC National Grid PLC (NEW),NYSE,Utilities,Natural Gas Distribution,United Kingdom,83095745005.0,14.919626,8.9829445,10.305,4.16,2026-11-30
 NGL,NGL ENERGY PARTNERS LP Common Units representing Limited Partner Interests,NYSE,Utilities,Natural Gas Distribution,United States,1839762620.0,,,-66.559,0.0,2026-12-01
 NGS,Natural Gas Services Group Inc.,NYSE,Energy,Oilfield Services/Equipment,United States,393748269.0,18.833334,1.3157668,7.117,2.1,2026-12-02
@@ -4782,7 +4780,7 @@ NOK,Nokia Corporation Sponsored,NYSE,Technology,Radio And Television Broadcastin
 NOMD,Nomad Foods Limited,NYSE,Consumer Staples,Packaged Foods,United Kingdom,1659565555.0,10.508929,0.5654956,5.1820002,5.78,2026-12-01
 NOV,NOV Inc.,NYSE,Consumer Discretionary,Oil and Gas Field Machinery,United States,6378008464.0,42.390244,0.99183923,2.34,2.06,2026-11-30
 NOW,ServiceNow Inc.,NYSE,Technology,Computer Software: Prepackaged Software,United States,91074120000.0,63.028778,6.943256,11.846,0.0,2026-11-30
-NP,Neptune Insurance Holdings Inc.,NYSE,Finance,Specialty Insurers,United States,3605593069.0,91.09677,,,0.0,2026-12-01
+NP,Neptune Insurance Holdings Inc.,NYSE,Finance,Specialty Insurers,United States,3601523997.0,91.09677,,,0.0,2026-12-01
 NPB,Northpointe Bancshares Inc.,NYSE,Finance,Major Banks,United States,487085245.0,6.635514,0.7860939,13.126001,82.0,2026-12-02
 NPK,National Presto Industries Inc.,NYSE,Industrials,Ordnance And Accessories,United States,1189848889.0,19.914074,2.6440582,14.163999999999998,62.0,2026-12-02
 NPKI,NPK International Inc.,NYSE,Industrials,Misc Corporate Leasing Services,United States,755308089.0,19.934782,2.1022468,11.257,0.0,2026-12-02
@@ -4803,7 +4801,7 @@ NU,Nu Holdings Ltd.,NYSE,Finance,Finance: Consumer Services,Cayman Islands,59044
 NUE,Nucor Corporation,NYSE,Industrials,Steel/Iron Ore,United States,59133325250.0,15.262421,2.3629532,17.583,93.0,2026-11-30
 NUS,Nu Skin Enterprises Inc.,NYSE,Health Care,Other Pharmaceuticals,United States,191791545.0,,0.36203524,-34.768,5.9,2026-12-02
 NUVB,Nuvation Bio Inc.,NYSE,Health Care,Biotechnology: Pharmaceutical Preparations,United States,1856872776.0,,6.9040246,-49.086,0.0,2026-12-01
-NVGS,Navigator Gas plc,NYSE,Consumer Discretionary,Marine Transportation,Marshall Islands,1231963321.0,6.865979,0.9355684,14.799999999999999,1.6,2026-12-01
+NVGS,Navigator Gas plc,NYSE,Consumer Discretionary,Marine Transportation,Marshall Islands,1214659519.0,6.865979,0.9355684,14.799999999999999,1.6,2026-12-01
 NVO,Novo Nordisk A/S,NYSE,Health Care,Biotechnology: Pharmaceutical Preparations,Denmark,184157630327.0,9.550505,5.0948153,58.384,4.75,2026-11-30
 NVR,NVR Inc.,NYSE,Consumer Discretionary,Homebuilding,United States,14941664404.0,16.147652,4.5099263,28.297,0.0,2026-11-30
 NVRI,Enviri Corporation,NYSE,Miscellaneous,Diversified Commercial Services,,694381324.0,,1.0913507,-73.148,0.0,2026-12-02
@@ -4892,7 +4890,7 @@ PBR,Petroleo Brasileiro S.A. Petrobras,NYSE,Energy,Oil & Gas Production,Brazil,1
 PBT,PBT Land and Minerals Inc.,NYSE,Energy,Oil & Gas Production,,1412246519.0,93.793106,9066.667,8128.637000000001,92.0,2026-12-01
 PCG,Pacific Gas & Electric Co.,NYSE,Utilities,Power Generation,United States,39237737010.0,10.207407,0.91983175,8.894,1.45,2026-11-30
 PCOR,Procore Technologies Inc.,NYSE,Technology,Computer Software: Prepackaged Software,United States,12165372302.0,,10.401102,-2.9770000000000003,0.0,2026-11-30
-PD,PagerDuty Inc.,NYSE,Technology,Computer Software: Prepackaged Software,United States,1154580136.0,7.02451,4.808725,82.557,0.0,2026-12-01
+PD,PagerDuty Inc.,NYSE,Technology,Computer Software: Prepackaged Software,United States,1145837007.0,7.02451,4.808725,82.557,0.0,2026-12-01
 PDI,PIMCO Dynamic Income Fund,NYSE,Finance,Trusts Except Educational Religious and Charitable,United States,3453093450.0,10.25,,,18.44,2026-12-01
 PDM,Piedmont Realty Trust Inc.,NYSE,Real Estate,Building operators,United States,1185621263.0,,0.83518744,-5.914,0.0,2026-12-01
 PDO,PIMCO Dynamic Income Opportunities Fund,NYSE,Finance,Trusts Except Educational Religious and Charitable,United States,1700530651.0,8.503703,,,13.37,2026-12-01
@@ -4915,7 +4913,7 @@ PHG,Koninklijke Philips N.V. NY Registry Shares,NYSE,Health Care,Medical Electro
 PHI,PLDT Inc. Sponsored ADR,NYSE,Telecommunications,Telecommunications Equipment,Philippines,3063670890.0,7.721649,1.5873977,22.391,9.99,2026-12-01
 PHIN,PHINIA Inc.,NYSE,Consumer Discretionary,Auto Parts:O.E.M.,United States,2534258589.0,13.872211,1.6126294,12.149999000000001,1.75,2026-12-01
 PHM,PulteGroup Inc.,NYSE,Consumer Discretionary,Homebuilding,United States,23386381228.0,13.927351,1.8403332,13.859999,80.0,2026-11-30
-PHR,Phreesia Inc.,NYSE,Consumer Discretionary,Business Services,United States,637468595.0,72.82353,2.0653987,3.1189999999999998,0.0,2026-12-02
+PHR,Phreesia Inc.,NYSE,Consumer Discretionary,Business Services,United States,641585920.0,72.82353,2.0653987,3.1189999999999998,0.0,2026-12-02
 PII,Polaris Inc.,NYSE,Consumer Discretionary,Industrial Specialties,United States,3484438440.0,,4.5923734,-20.501,3.99,2026-12-01
 PIM,Franklin Master Intermediate Income Trust Shares of Beneficial Interest,NYSE,Finance,Finance Companies,United States,148247512.0,14.75,0.8704633,6.526,8.95,2026-12-02
 PINE,Alpine Income Property Trust Inc.,NYSE,Real Estate,Real Estate Investment Trusts,United States,297815072.0,34.020832,0.84318686,4.3839999999999995,7.38,2026-12-02
@@ -4990,7 +4988,7 @@ RAL,Ralliant Corporation,NYSE,Industrials,Industrial Machinery/Components,United
 RBA,RB Global Inc.,NYSE,Consumer Discretionary,Business Services,Canada,17338625500.0,37.000004,3.279042,8.993,1.36,2026-11-30
 RBC,RBC Bearings Incorporated,NYSE,Industrials,Metal Fabrications,United States,16564550991.0,44.802326,4.444336,10.508000000000001,0.0,2026-11-30
 RBLX,Roblox Corporation,NYSE,Technology,Computer Software: Prepackaged Software,United States,40895860705.0,,,-539.93297,0.0,2026-11-30
-RBRK,Rubrik Inc.,NYSE,Technology,Computer Software: Prepackaged Software,United States,24636058818.0,,,,0.0,2026-11-30
+RBRK,Rubrik Inc.,NYSE,Technology,Computer Software: Prepackaged Software,United States,24858209876.0,,,,0.0,2026-11-30
 RC,Ready Capital Corporation,NYSE,Real Estate,Real Estate Investment Trusts,United States,92948708.0,,0.0994252,-37.497002,7.44,2026-12-03
 RCI,Rogers Communication Inc.,NYSE,Telecommunications,Cable & Other Pay Television Services,Canada,18983516269.0,30.267242,1.6111051,4.4099998000000005,3.94,2026-11-30
 RCL,Royal Caribbean Cruises Ltd.,NYSE,Consumer Discretionary,Marine Transportation,United States,89113288082.0,17.543196,6.7701864,41.286,2.02,2026-11-30
@@ -5115,10 +5113,9 @@ SHO,Sunstone Hotel Investors Inc. Sunstone Hotel Investors Inc.,NYSE,Consumer Di
 SHW,Sherwin-Williams Company (The),NYSE,Consumer Discretionary,RETAIL: Building Materials,United States,87097331717.0,31.25483,20.518177,63.70099999999999,94.0,2026-11-30
 SI,Shoulder Innovations Inc.,NYSE,Health Care,Medical/Dental Instruments,United States,505908154.0,18.6875,3.69788,,,2026-12-02
 SID,Companhia Siderurgica Nacional S.A.,NYSE,Industrials,Steel/Iron Ore,Brazil,754414846.0,,0.3812986,-21.279,0.0,2026-12-02
-SIG,Signet Jewelers Limited,NYSE,Consumer Discretionary,Consumer Specialties,Bermuda,3890732854.0,13.143852,2.3886828,19.855,1.24,2026-12-01
+SIG,Signet Jewelers Limited,NYSE,Consumer Discretionary,Consumer Specialties,Bermuda,3769151600.0,13.143852,2.3886828,19.855,1.24,2026-12-01
 SII,Sprott Inc.,NYSE,Finance,Finance: Consumer Services,,2748101000.0,23.117384,6.570219,29.054999999999996,1.95,2026-12-01
 SIND,Sinda Ltd.,NYSE,Basic Materials,Precious Metals,United States,1676831746.0,,5.3312945,,0.0,2026-12-01
-SITC,SITE Centers Corp.,NYSE,Real Estate,Real Estate Investment Trusts,United States,35180662.0,0.26803276,0.12381673,43.957,0.0,2026-12-03
 SITE,SiteOne Landscape Supply Inc.,NYSE,Consumer Discretionary,Professional and commerical equipment,United States,5020126031.0,30.208443,2.9117496,10.0159995,0.0,2026-12-01
 SJM,The J.M. Smucker Company,NYSE,Consumer Staples,Packaged Foods,United States,14179610116.0,62.046726,2.466471,3.9309999999999996,3.35,2026-11-30
 SJT,San Juan Basin Royalty Trust,NYSE,Energy,Oil & Gas Production,United States,233510068.0,,143.82352,-40.019,0.0,2026-12-02
@@ -5234,8 +5231,8 @@ TBBB,BBB Foods Inc.,NYSE,Consumer Staples,Food Chains,Mexico,7955946843.0,,24.07
 TBI,TrueBlue Inc.,NYSE,Consumer Discretionary,Professional Services,United States,349046117.0,,1.2887009,-15.923001000000001,0.0,2026-12-02
 TBN,Tamboran Resources Corporation Common stock,NYSE,Energy,Oil & Gas Production,,966099093.0,,1.0951755,-4.776,0.0,2026-12-02
 TCBX,Third Coast Bancshares Inc.,NYSE,Finance,Banks,United States,598577521.0,9.423469,0.91214377,12.661,0.0,2026-12-02
-TCI,Transcontinental Realty Investors Inc.,NYSE,Real Estate,Real Estate Investment Trusts,United States,385659066.0,55.20482,0.46794733,0.898,0.0,2026-12-02
-TD,Toronto Dominion Bank (The),NYSE,Finance,Commercial Banks,Canada,183621053178.0,16.746292,2.0960498,12.828000000000001,2.84,2026-11-30
+TCI,Transcontinental Realty Investors Inc.,NYSE,Real Estate,Real Estate Investment Trusts,United States,391669798.0,55.20482,0.46794733,0.898,0.0,2026-12-02
+TD,Toronto Dominion Bank (The),NYSE,Finance,Commercial Banks,Canada,182555132612.0,16.746292,2.0960498,12.828000000000001,2.84,2026-11-30
 TDAY,USA TODAY Co. Inc.,NYSE,Consumer Discretionary,Newspapers/Magazines,United States,928422106.0,,6.433566,-3.319,0.0,2026-12-02
 TDC,Teradata Corporation,NYSE,Technology,Computer Software: Prepackaged Software,United States,3305024000.0,7.546025,5.4013176,109.61498999999999,0.0,2026-12-01
 TDG,Transdigm Group Incorporated,NYSE,Industrials,Military/Government/Technical,United States,66507343097.0,31.574768,,,0.0,2026-11-30
@@ -5272,7 +5269,7 @@ TKC,Turkcell Iletisim Hizmetleri AS,NYSE,Telecommunications,Telecommunications E
 TKO,TKO Group Holdings Inc.,NYSE,Consumer Discretionary,Services-Misc. Amusement & Recreation,United States,38445874757.0,47.7185,3.8536818,9.388,1.78,2026-11-30
 TKR,Timken Company (The),NYSE,Industrials,Metal Fabrications,United States,7570341885.0,25.684467,2.2832115,9.2659995,1.38,2026-11-30
 TLK,PT Telekomunikasi Indonesia Tbk,NYSE,Telecommunications,Telecommunications Equipment,Indonesia,11030577818.0,11.463159,0.008473003,16.298000000000002,11.12,2026-11-30
-TLYS,Tilly's Inc.,NYSE,Consumer Discretionary,Clothing/Shoe/Accessory Stores,United States,89314814.0,69.0,1.4567206,2.317,0.0,2026-12-03
+TLYS,Tilly's Inc.,NYSE,Consumer Discretionary,Clothing/Shoe/Accessory Stores,United States,89315544.0,69.0,1.4567206,2.317,0.0,2026-12-03
 TM,Toyota Motor Corporation,NYSE,Industrials,Auto Manufacturing,Japan,276175984512.0,9.461469,16.51419,11.583999500000001,3.02,2026-11-30
 TME,Tencent Music Entertainment Group,NYSE,Consumer Discretionary,Broadcasting,United States,15408525055.0,12.361446,1.3432065,11.0769995,2.38,2026-11-30
 TMO,Thermo Fisher Scientific Inc,NYSE,Industrials,Industrial Machinery/Components,United States,257326975485.0,35.313293,4.5301323,13.379,28.000000000000004,2026-11-30
@@ -5321,7 +5318,7 @@ TWLO,Twilio Inc.,NYSE,Technology,Computer Software: Prepackaged Software,United 
 TX,Ternium S.A. Ternium S.A.,NYSE,Industrials,Steel/Iron Ore,Luxembourg,10178553104.0,10.25,0.8022228,8.251,3.54,2026-11-30
 TXNM,TXNM Energy Inc.,NYSE,Utilities,Electric Utilities: Central,United States,6520546072.0,29.47,1.7842222,6.8500000000000005,2.86,2026-11-30
 TXO,TXO Partners L.P. Common Units Representing Limited Partner Interests,NYSE,Energy,Oil & Gas Production,United States,701119817.0,,1.1966925,-11.089,13.21,2026-12-02
-TXR,Torex Resources Inc.,NYSE,,,,4455790800.0,6.9606986,1.650787,28.571999999999996,93.0,2026-12-02
+TXR,Torex Resources Inc.,NYSE,,,,4323543293.0,6.9606986,1.650787,28.571999999999996,93.0,2026-12-02
 TXT,Textron Inc.,NYSE,Industrials,Aerospace,United States,14174543243.0,14.713274,1.7355993,12.479999999999999,10.0,2026-11-30
 TY,Tri Continental Corporation,NYSE,Finance,Finance Companies,United States,1831083000.0,5.289764,0.8804487,16.73,3.39,2026-12-01
 TYG,Tortoise Energy Infrastructure Corporation,NYSE,Finance,Investment Managers,United States,446819246.0,5.045897,0.77341235,15.672,16.07,2026-12-02
@@ -5410,7 +5407,7 @@ VRTS,Virtus Investment Partners Inc.,NYSE,Finance,Investment Managers,United Sta
 VSH,Vishay Intertechnology Inc.,NYSE,Technology,Electrical Products,United States,4000267108.0,39.968254,1.307305,3.7809997999999996,1.59,2026-12-01
 VST,Vistra Corp.,NYSE,Utilities,Electric Utilities: Central,United States,45397432798.0,15.574324,10.073421,46.328998,80.0,2026-11-30
 VSTS,Vestis Corporation,NYSE,Consumer Discretionary,Consumer Specialties,United States,2131873611.0,,2.19997,-0.602,0.0,2026-12-01
-VSXY,Victorias Secret & Co.,NYSE,Consumer Discretionary,Clothing/Shoe/Accessory Stores,United States,5527647903.0,22.360086,8.329697,46.905,0.0,2026-11-30
+VSXY,Victorias Secret & Co.,NYSE,Consumer Discretionary,Clothing/Shoe/Accessory Stores,United States,5534842837.0,22.360086,8.329697,46.905,0.0,2026-11-30
 VTEX,VTEX,NYSE,Technology,Computer Software: Prepackaged Software,United Kingdom,558768937.0,22.066666,2.4609663,11.656999599999999,0.0,2026-12-02
 VTMX,Corporacion Inmobiliaria Vesta S.A.B de C.V.,NYSE,Finance,Real Estate,,3144349294.0,6.181488,0.9695417,16.72,2.42,2026-12-01
 VTN,Invesco Trust for Investment Grade New York Municipals,NYSE,Finance,Finance Companies,United States,186578249.0,11.876543,0.9290198,7.9030000000000005,8.54,2026-12-02
