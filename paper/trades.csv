@@ -587,3 +587,5 @@ date,account,side,ticker,name,shares,price,amount,cost,pnl,pnl_pct,held_days,rea
 2026-12-02,US-stable,매수,MEOH,Methanex Corporation,27,65.1651,1759.46,4.4,,,,추천 · 종합 71.8점 · 화학·소재,v3
 2026-12-02,US-stable,매수,SLDE,Slide Insurance Holdings Inc.,72,24.3743,1754.95,4.39,,,,추천 · 종합 71.8점 · 금융,v3
 2026-12-02,US-stable,매수,RNG,RingCentral Inc.,22,69.2692,1523.92,3.81,,,,중립 · 종합 69.5점 · 소프트웨어·인터넷,v3
+2026-12-03,US-aggressive,매도,INSW,International Seaways Inc.,34,105.0349,3571.19,8.93,-63.58,-1.75,20.0,교체: 점수 상위 20위 밖,v3
+2026-12-03,US-aggressive,매수,HAFN,Hafnia Limited,389,8.999,3500.61,8.75,,,,추천 · 종합 75.3점 · 운송·물류·여행,v3
