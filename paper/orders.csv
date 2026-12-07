@@ -1,43 +1,351 @@
 account,signal_date,side,ticker,name,group,score,rank,target_n,reason
-KR-aggressive,2026-12-04,매도,461300,아이스크림미디어,소프트웨어·인터넷,,0,0,교체: 점수 상위 20위 밖
-KR-aggressive,2026-12-04,매수,100030,인지소프트,소프트웨어·인터넷,75.3,1,10,추천 · 종합 75.3점 · 소프트웨어·인터넷
-KR-aggressive,2026-12-04,매수,036800,나이스정보통신,통신서비스,73.3,2,10,추천 · 종합 73.3점 · 통신서비스
-KR-aggressive,2026-12-04,매수,007340,DN오토모티브,2차전지·전기장비,72.4,3,10,추천 · 종합 72.4점 · 2차전지·전기장비
-KR-aggressive,2026-12-04,매수,049430,코메론,IT하드웨어·통신장비,72.1,4,10,추천 · 종합 72.1점 · IT하드웨어·통신장비
-KR-aggressive,2026-12-04,매수,044450,KSS해운,운송·물류·여행,71.8,5,10,추천 · 종합 71.8점 · 운송·물류·여행
-KR-aggressive,2026-12-04,매수,036030,케이티알파,유통·도소매,70.9,6,10,추천 · 종합 70.9점 · 유통·도소매
-KR-aggressive,2026-12-04,매수,104480,티케이케미칼,화학·소재,70.8,7,10,추천 · 종합 70.8점 · 화학·소재
-KR-aggressive,2026-12-04,매수,120240,대정화금,화학·소재,70.6,8,10,추천 · 종합 70.6점 · 화학·소재
-KR-aggressive,2026-12-04,매수,016380,KG스틸,철강·금속·광업,70.3,9,10,추천 · 종합 70.3점 · 철강·금속·광업
-KR-aggressive,2026-12-04,매수,016580,환인제약,바이오·제약,70.0,10,10,추천 · 종합 70.0점 · 바이오·제약
-US-aggressive,2026-12-04,매수,ZIM,ZIM Integrated Shipping Services Ltd.,운송·물류·여행,73.9,1,10,추천 · 종합 73.9점 · 운송·물류·여행
-US-aggressive,2026-12-04,매수,RCBC,River City Bank Common stock,금융,73.8,2,10,추천 · 종합 73.8점 · 금융
-US-aggressive,2026-12-04,매수,KSPI,Joint Stock Company Kaspi.kz American Depository Shares,기타 서비스,73.6,3,10,추천 · 종합 73.6점 · 기타 서비스
-US-aggressive,2026-12-04,매수,CYPH,Cypherpunk Technologies Inc.,바이오·제약,73.2,4,10,추천 · 종합 73.2점 · 바이오·제약
-US-aggressive,2026-12-04,매수,CMBT,CMB.TECH NV,운송·물류·여행,73.2,5,10,추천 · 종합 73.2점 · 운송·물류·여행
-US-aggressive,2026-12-04,매수,DHT,DHT Holdings Inc.,운송·물류·여행,72.7,6,10,추천 · 종합 72.7점 · 운송·물류·여행
-US-aggressive,2026-12-04,매수,TRMD,TORM plc,운송·물류·여행,72.4,7,10,추천 · 종합 72.4점 · 운송·물류·여행
-US-aggressive,2026-12-04,매수,DAC,Danaos Corporation,운송·물류·여행,72.3,8,10,추천 · 종합 72.3점 · 운송·물류·여행
-US-aggressive,2026-12-04,매수,CIB,Grupo Cibest S.A.,금융,71.9,9,10,추천 · 종합 71.9점 · 금융
-US-aggressive,2026-12-04,매수,UVE,UNIVERSAL INSURANCE HOLDINGS INC,금융,71.8,10,10,추천 · 종합 71.8점 · 금융
-US-aggressive,2026-12-04,매수,VTMX,Corporacion Inmobiliaria Vesta S.A.B de C.V.,건설·부동산,71.5,11,10,추천 · 종합 71.5점 · 건설·부동산
-US-aggressive,2026-12-04,매수,HG,Hamilton Insurance Group Ltd.,금융,71.4,12,10,추천 · 종합 71.4점 · 금융
-US-aggressive,2026-12-04,매수,SHIP,Seanergy Maritime Holdings Corp.,운송·물류·여행,71.2,13,10,추천 · 종합 71.2점 · 운송·물류·여행
-US-aggressive,2026-12-04,매수,TWIN,Twin Disc Incorporated,기계·조선·방산·항공,71.1,14,10,추천 · 종합 71.1점 · 기계·조선·방산·항공
-US-aggressive,2026-12-04,매수,PLGO,Pelagos Insurance Capital Limited,금융,70.9,15,10,추천 · 종합 70.9점 · 금융
-US-aggressive,2026-12-04,매수,HRB,H&R Block Inc.,기타 서비스,70.8,16,10,추천 · 종합 70.8점 · 기타 서비스
-US-aggressive,2026-12-04,매수,TMP,Tompkins Financial Corporation,금융,70.8,17,10,추천 · 종합 70.8점 · 금융
-US-aggressive,2026-12-04,매수,CXW,CoreCivic Inc.,건설·부동산,70.7,18,10,추천 · 종합 70.7점 · 건설·부동산
-US-aggressive,2026-12-04,매수,SLDE,Slide Insurance Holdings Inc.,금융,70.7,19,10,추천 · 종합 70.7점 · 금융
-US-aggressive,2026-12-04,매수,FRO,Frontline Plc,운송·물류·여행,70.7,20,10,추천 · 종합 70.7점 · 운송·물류·여행
-US-aggressive,2026-12-04,매수,GRVY,GRAVITY Co. Ltd. American Depository Shares,소프트웨어·인터넷,70.7,21,10,추천 · 종합 70.7점 · 소프트웨어·인터넷
-US-aggressive,2026-12-04,매수,TRIN,Trinity Capital Inc.,금융,70.6,22,10,추천 · 종합 70.6점 · 금융
-US-aggressive,2026-12-04,매수,INSW,International Seaways Inc.,운송·물류·여행,70.5,23,10,추천 · 종합 70.5점 · 운송·물류·여행
-US-aggressive,2026-12-04,매수,HBB,Hamilton Beach Brands Holding Company,생활소비재,70.4,24,10,추천 · 종합 70.4점 · 생활소비재
-US-aggressive,2026-12-04,매수,EPD,Enterprise Products Partners L.P.,에너지·유틸리티,70.4,25,10,추천 · 종합 70.4점 · 에너지·유틸리티
-US-aggressive,2026-12-04,매수,LNC,Lincoln National Corporation,금융,70.3,26,10,추천 · 종합 70.3점 · 금융
-US-aggressive,2026-12-04,매수,ATNI,ATN International Inc.,IT하드웨어·통신장비,70.3,27,10,추천 · 종합 70.3점 · IT하드웨어·통신장비
-US-aggressive,2026-12-04,매수,KRT,Karat Packaging Inc.,화학·소재,70.3,28,10,추천 · 종합 70.3점 · 화학·소재
-US-aggressive,2026-12-04,매수,NECB,NorthEast Community Bancorp Inc.,금융,70.3,29,10,추천 · 종합 70.3점 · 금융
-US-aggressive,2026-12-04,매수,GHC,Graham Holdings Company,건설·부동산,70.2,30,10,추천 · 종합 70.2점 · 건설·부동산
+KR-aggressive,2026-12-07,매수,104480,티케이케미칼,화학·소재,75.6,1,10,추천 · 종합 75.6점 · 화학·소재
+KR-aggressive,2026-12-07,매수,001450,현대해상,금융,74.2,2,10,추천 · 종합 74.2점 · 금융
+KR-aggressive,2026-12-07,매수,007340,DN오토모티브,2차전지·전기장비,74.0,3,10,추천 · 종합 74.0점 · 2차전지·전기장비
+KR-aggressive,2026-12-07,매수,036800,나이스정보통신,통신서비스,72.7,4,10,추천 · 종합 72.7점 · 통신서비스
+KR-aggressive,2026-12-07,매수,215200,메가스터디교육,교육,72.6,5,10,추천 · 종합 72.6점 · 교육
+KR-aggressive,2026-12-07,매수,044450,KSS해운,운송·물류·여행,72.2,6,10,추천 · 종합 72.2점 · 운송·물류·여행
+KR-aggressive,2026-12-07,매수,049430,코메론,IT하드웨어·통신장비,71.7,7,10,추천 · 종합 71.7점 · IT하드웨어·통신장비
+KR-aggressive,2026-12-07,매수,461300,아이스크림미디어,소프트웨어·인터넷,71.5,8,10,추천 · 종합 71.5점 · 소프트웨어·인터넷
+KR-aggressive,2026-12-07,매수,267290,경동도시가스,에너지·유틸리티,71.5,9,10,추천 · 종합 71.5점 · 에너지·유틸리티
+KR-aggressive,2026-12-07,매수,120240,대정화금,화학·소재,71.4,10,10,추천 · 종합 71.4점 · 화학·소재
+KR-aggressive,2026-12-07,매수,036030,케이티알파,유통·도소매,71.0,11,10,추천 · 종합 71.0점 · 유통·도소매
+KR-aggressive,2026-12-07,매수,037710,광주신세계,유통·도소매,70.9,12,10,추천 · 종합 70.9점 · 유통·도소매
+KR-aggressive,2026-12-07,매수,071200,인피니트헬스케어,소프트웨어·인터넷,70.7,13,10,추천 · 종합 70.7점 · 소프트웨어·인터넷
+KR-aggressive,2026-12-07,매수,016580,환인제약,바이오·제약,70.4,14,10,추천 · 종합 70.4점 · 바이오·제약
+KR-aggressive,2026-12-07,매수,300720,한일시멘트,화학·소재,70.2,15,10,추천 · 종합 70.2점 · 화학·소재
+KR-aggressive,2026-12-07,매수,069080,웹젠,소프트웨어·인터넷,70.0,16,10,추천 · 종합 70.0점 · 소프트웨어·인터넷
+KR-balanced,2026-12-07,매도,071200,인피니트헬스케어,소프트웨어·인터넷,,0,0,교체: 점수 상위 40위 밖
+KR-balanced,2026-12-07,매도,069510,에스텍,IT하드웨어·통신장비,,0,0,교체: 점수 상위 40위 밖
+KR-balanced,2026-12-07,매도,136540,윈스테크넷,소프트웨어·인터넷,,0,0,교체: 점수 상위 40위 밖
+KR-balanced,2026-12-07,매도,050110,캠시스,기타 서비스,,0,0,교체: 점수 상위 40위 밖
+KR-balanced,2026-12-07,매수,307280,원바이오젠,바이오·제약,82.5,1,20,추천 · 종합 82.5점 · 바이오·제약
+KR-balanced,2026-12-07,매수,104480,티케이케미칼,화학·소재,80.7,2,20,추천 · 종합 80.7점 · 화학·소재
+KR-balanced,2026-12-07,매수,058860,KTis,소프트웨어·인터넷,80.1,3,20,추천 · 종합 80.1점 · 소프트웨어·인터넷
+KR-balanced,2026-12-07,매수,036030,케이티알파,유통·도소매,79.9,4,20,추천 · 종합 79.9점 · 유통·도소매
+KR-balanced,2026-12-07,매수,126880,제이엔케이글로벌,기계·조선·방산·항공,79.7,5,20,추천 · 종합 79.7점 · 기계·조선·방산·항공
+KR-balanced,2026-12-07,매수,010280,아이티센엔텍,소프트웨어·인터넷,79.5,6,20,추천 · 종합 79.5점 · 소프트웨어·인터넷
+KR-balanced,2026-12-07,매수,009450,경동나비엔,생활소비재,77.8,7,20,추천 · 종합 77.8점 · 생활소비재
+KR-balanced,2026-12-07,매수,267290,경동도시가스,에너지·유틸리티,77.4,8,20,추천 · 종합 77.4점 · 에너지·유틸리티
+KR-balanced,2026-12-07,매수,100030,인지소프트,소프트웨어·인터넷,77.0,9,20,추천 · 종합 77.0점 · 소프트웨어·인터넷
+KR-balanced,2026-12-07,매수,037710,광주신세계,유통·도소매,76.9,10,20,추천 · 종합 76.9점 · 유통·도소매
+KR-balanced,2026-12-07,매수,227950,엔투텍,기계·조선·방산·항공,76.8,11,20,추천 · 종합 76.8점 · 기계·조선·방산·항공
+KR-balanced,2026-12-07,매수,326030,SK바이오팜,바이오·제약,76.5,12,20,추천 · 종합 76.5점 · 바이오·제약
+KR-balanced,2026-12-07,매수,001540,안국약품,바이오·제약,76.1,13,20,추천 · 종합 76.1점 · 바이오·제약
+KR-balanced,2026-12-07,매수,273060,와이즈버즈,미디어·엔터·레저,75.9,14,20,추천 · 종합 75.9점 · 미디어·엔터·레저
+KR-balanced,2026-12-07,매수,192440,슈피겐코리아,생활소비재,75.9,15,20,추천 · 종합 75.9점 · 생활소비재
+KR-balanced,2026-12-07,매수,267980,매일유업,식음료·농수산,75.3,16,20,추천 · 종합 75.3점 · 식음료·농수산
+KR-balanced,2026-12-07,매수,476080,M83,미디어·엔터·레저,74.5,17,20,추천 · 종합 74.5점 · 미디어·엔터·레저
+KR-balanced,2026-12-07,매수,003490,대한항공,운송·물류·여행,74.4,18,20,추천 · 종합 74.4점 · 운송·물류·여행
+KR-balanced,2026-12-07,매수,041510,에스엠,미디어·엔터·레저,74.2,19,20,추천 · 종합 74.2점 · 미디어·엔터·레저
+KR-balanced,2026-12-07,매수,044820,코스맥스비티아이,금융,74.1,20,20,추천 · 종합 74.1점 · 금융
+KR-balanced,2026-12-07,매수,016580,환인제약,바이오·제약,74.1,21,20,추천 · 종합 74.1점 · 바이오·제약
+KR-balanced,2026-12-07,매수,023760,한국캐피탈,금융,74.0,22,20,추천 · 종합 74.0점 · 금융
+KR-balanced,2026-12-07,매수,069080,웹젠,소프트웨어·인터넷,74.0,23,20,추천 · 종합 74.0점 · 소프트웨어·인터넷
+KR-balanced,2026-12-07,매수,453340,현대그린푸드,유통·도소매,73.9,24,20,추천 · 종합 73.9점 · 유통·도소매
+KR-balanced,2026-12-07,매수,143240,사람인,소프트웨어·인터넷,73.8,25,20,추천 · 종합 73.8점 · 소프트웨어·인터넷
+KR-balanced,2026-12-07,매수,051160,지어소프트,소프트웨어·인터넷,73.8,26,20,추천 · 종합 73.8점 · 소프트웨어·인터넷
+KR-balanced,2026-12-07,매수,032560,황금에스티,철강·금속·광업,73.4,27,20,추천 · 종합 73.4점 · 철강·금속·광업
+KR-balanced,2026-12-07,매수,013990,아가방컴퍼니,유통·도소매,73.3,28,20,추천 · 종합 73.3점 · 유통·도소매
+KR-balanced,2026-12-07,매수,100120,뷰웍스,의료기기·헬스케어,73.2,29,20,추천 · 종합 73.2점 · 의료기기·헬스케어
+KR-balanced,2026-12-07,매수,004960,한신공영,건설·부동산,73.0,30,20,추천 · 종합 73.0점 · 건설·부동산
+KR-balanced,2026-12-07,매수,071280,로체시스템즈,기계·조선·방산·항공,72.9,31,20,추천 · 종합 72.9점 · 기계·조선·방산·항공
+KR-balanced,2026-12-07,매수,029460,케이씨,IT하드웨어·통신장비,72.8,32,20,추천 · 종합 72.8점 · IT하드웨어·통신장비
+KR-balanced,2026-12-07,매수,359090,씨엔알리서치,기타 서비스,72.7,33,20,추천 · 종합 72.7점 · 기타 서비스
+KR-balanced,2026-12-07,매수,340570,티앤엘,바이오·제약,72.4,34,20,추천 · 종합 72.4점 · 바이오·제약
+KR-balanced,2026-12-07,매수,005500,삼진제약,바이오·제약,72.2,35,20,추천 · 종합 72.2점 · 바이오·제약
+KR-balanced,2026-12-07,매수,049480,오픈베이스,소프트웨어·인터넷,72.2,36,20,추천 · 종합 72.2점 · 소프트웨어·인터넷
+KR-balanced,2026-12-07,매수,036800,나이스정보통신,통신서비스,72.1,37,20,추천 · 종합 72.1점 · 통신서비스
+KR-balanced,2026-12-07,매수,058850,KTcs,소프트웨어·인터넷,71.8,38,20,추천 · 종합 71.8점 · 소프트웨어·인터넷
+KR-balanced,2026-12-07,매수,012030,DB,소프트웨어·인터넷,71.7,39,20,추천 · 종합 71.7점 · 소프트웨어·인터넷
+KR-balanced,2026-12-07,매수,054950,제이브이엠,기계·조선·방산·항공,71.6,40,20,추천 · 종합 71.6점 · 기계·조선·방산·항공
+KR-balanced,2026-12-07,매수,009160,SIMPAC,철강·금속·광업,71.6,41,20,추천 · 종합 71.6점 · 철강·금속·광업
+KR-balanced,2026-12-07,매수,216050,인크로스,미디어·엔터·레저,71.5,42,20,추천 · 종합 71.5점 · 미디어·엔터·레저
+KR-balanced,2026-12-07,매수,035000,HS애드,미디어·엔터·레저,71.4,43,20,추천 · 종합 71.4점 · 미디어·엔터·레저
+KR-balanced,2026-12-07,매수,005720,넥센,화학·소재,71.2,44,20,추천 · 종합 71.2점 · 화학·소재
+KR-balanced,2026-12-07,매수,041520,이엘씨,IT하드웨어·통신장비,71.2,45,20,추천 · 종합 71.2점 · IT하드웨어·통신장비
+KR-balanced,2026-12-07,매수,258790,소프트캠프,소프트웨어·인터넷,71.2,46,20,추천 · 종합 71.2점 · 소프트웨어·인터넷
+KR-balanced,2026-12-07,매수,058400,KNN,미디어·엔터·레저,71.2,47,20,추천 · 종합 71.2점 · 미디어·엔터·레저
+KR-balanced,2026-12-07,매수,173130,오파스넷,소프트웨어·인터넷,70.9,48,20,추천 · 종합 70.9점 · 소프트웨어·인터넷
+KR-balanced,2026-12-07,매수,092870,엑시콘,기계·조선·방산·항공,70.8,49,20,추천 · 종합 70.8점 · 기계·조선·방산·항공
+KR-balanced,2026-12-07,매수,227840,현대코퍼레이션홀딩스,식음료·농수산,70.8,50,20,추천 · 종합 70.8점 · 식음료·농수산
+KR-balanced,2026-12-07,매수,032640,LG유플러스,통신서비스,70.7,51,20,추천 · 종합 70.7점 · 통신서비스
+KR-balanced,2026-12-07,매수,007340,DN오토모티브,2차전지·전기장비,70.7,52,20,추천 · 종합 70.7점 · 2차전지·전기장비
+KR-balanced,2026-12-07,매수,005430,한국공항,운송·물류·여행,70.6,53,20,추천 · 종합 70.6점 · 운송·물류·여행
+KR-balanced,2026-12-07,매수,318020,포인트모바일,IT하드웨어·통신장비,70.4,54,20,추천 · 종합 70.4점 · IT하드웨어·통신장비
+KR-balanced,2026-12-07,매수,214180,헥토이노베이션,소프트웨어·인터넷,70.2,55,20,추천 · 종합 70.2점 · 소프트웨어·인터넷
+KR-balanced,2026-12-07,매수,049430,코메론,IT하드웨어·통신장비,70.2,56,20,추천 · 종합 70.2점 · IT하드웨어·통신장비
+KR-balanced,2026-12-07,매수,030210,다올투자증권,금융,70.0,57,20,추천 · 종합 70.0점 · 금융
+KR-balanced,2026-12-07,매수,016090,대현,패션·의류,70.0,58,20,추천 · 종합 70.0점 · 패션·의류
+KR-balanced-v3,2026-12-07,매도,072870,메가스터디,기타 서비스,,0,0,교체: 점수 상위 40위 밖
+KR-balanced-v3,2026-12-07,매수,100120,뷰웍스,의료기기·헬스케어,77.3,1,20,추천 · 종합 77.3점 · 의료기기·헬스케어
+KR-balanced-v3,2026-12-07,매수,100030,인지소프트,소프트웨어·인터넷,75.8,2,20,추천 · 종합 75.8점 · 소프트웨어·인터넷
+KR-balanced-v3,2026-12-07,매수,104480,티케이케미칼,화학·소재,75.6,3,20,추천 · 종합 75.6점 · 화학·소재
+KR-balanced-v3,2026-12-07,매수,001450,현대해상,금융,74.2,4,20,추천 · 종합 74.2점 · 금융
+KR-balanced-v3,2026-12-07,매수,007340,DN오토모티브,2차전지·전기장비,74.0,5,20,추천 · 종합 74.0점 · 2차전지·전기장비
+KR-balanced-v3,2026-12-07,매수,036800,나이스정보통신,통신서비스,72.7,6,20,추천 · 종합 72.7점 · 통신서비스
+KR-balanced-v3,2026-12-07,매수,215200,메가스터디교육,교육,72.6,7,20,추천 · 종합 72.6점 · 교육
+KR-balanced-v3,2026-12-07,매수,049430,코메론,IT하드웨어·통신장비,71.7,8,20,추천 · 종합 71.7점 · IT하드웨어·통신장비
+KR-balanced-v3,2026-12-07,매수,461300,아이스크림미디어,소프트웨어·인터넷,71.5,9,20,추천 · 종합 71.5점 · 소프트웨어·인터넷
+KR-balanced-v3,2026-12-07,매수,267290,경동도시가스,에너지·유틸리티,71.5,10,20,추천 · 종합 71.5점 · 에너지·유틸리티
+KR-balanced-v3,2026-12-07,매수,120240,대정화금,화학·소재,71.4,11,20,추천 · 종합 71.4점 · 화학·소재
+KR-balanced-v3,2026-12-07,매수,036030,케이티알파,유통·도소매,71.0,12,20,추천 · 종합 71.0점 · 유통·도소매
+KR-balanced-v3,2026-12-07,매수,037710,광주신세계,유통·도소매,70.9,13,20,추천 · 종합 70.9점 · 유통·도소매
+KR-balanced-v3,2026-12-07,매수,071200,인피니트헬스케어,소프트웨어·인터넷,70.7,14,20,추천 · 종합 70.7점 · 소프트웨어·인터넷
+KR-balanced-v3,2026-12-07,매수,016580,환인제약,바이오·제약,70.4,15,20,추천 · 종합 70.4점 · 바이오·제약
+KR-balanced-v3,2026-12-07,매수,300720,한일시멘트,화학·소재,70.2,16,20,추천 · 종합 70.2점 · 화학·소재
+KR-balanced-v3,2026-12-07,매수,069080,웹젠,소프트웨어·인터넷,70.0,17,20,추천 · 종합 70.0점 · 소프트웨어·인터넷
+KR-defensive,2026-12-07,매도,072870,메가스터디,기타 서비스,,0,0,교체: 점수 상위 40위 밖
+KR-defensive,2026-12-07,매수,100120,뷰웍스,의료기기·헬스케어,77.3,1,10,추천 · 종합 77.3점 · 의료기기·헬스케어
+KR-defensive,2026-12-07,매수,001540,안국약품,바이오·제약,76.1,2,10,추천 · 종합 76.1점 · 바이오·제약
+KR-defensive,2026-12-07,매수,100030,인지소프트,소프트웨어·인터넷,75.8,3,10,추천 · 종합 75.8점 · 소프트웨어·인터넷
+KR-defensive,2026-12-07,매수,104480,티케이케미칼,화학·소재,75.6,4,10,추천 · 종합 75.6점 · 화학·소재
+KR-defensive,2026-12-07,매수,001450,현대해상,금융,74.2,5,10,추천 · 종합 74.2점 · 금융
+KR-defensive,2026-12-07,매수,007340,DN오토모티브,2차전지·전기장비,74.0,6,10,추천 · 종합 74.0점 · 2차전지·전기장비
+KR-defensive,2026-12-07,매수,036800,나이스정보통신,통신서비스,72.7,7,10,추천 · 종합 72.7점 · 통신서비스
+KR-defensive,2026-12-07,매수,215200,메가스터디교육,교육,72.6,8,10,추천 · 종합 72.6점 · 교육
+KR-defensive,2026-12-07,매수,049430,코메론,IT하드웨어·통신장비,71.7,9,10,추천 · 종합 71.7점 · IT하드웨어·통신장비
+KR-defensive,2026-12-07,매수,461300,아이스크림미디어,소프트웨어·인터넷,71.5,10,10,추천 · 종합 71.5점 · 소프트웨어·인터넷
+KR-defensive,2026-12-07,매수,267290,경동도시가스,에너지·유틸리티,71.5,11,10,추천 · 종합 71.5점 · 에너지·유틸리티
+KR-defensive,2026-12-07,매수,120240,대정화금,화학·소재,71.4,12,10,추천 · 종합 71.4점 · 화학·소재
+KR-defensive,2026-12-07,매수,036030,케이티알파,유통·도소매,71.0,13,10,추천 · 종합 71.0점 · 유통·도소매
+KR-defensive,2026-12-07,매수,037710,광주신세계,유통·도소매,70.9,14,10,추천 · 종합 70.9점 · 유통·도소매
+KR-defensive,2026-12-07,매수,071200,인피니트헬스케어,소프트웨어·인터넷,70.7,15,10,추천 · 종합 70.7점 · 소프트웨어·인터넷
+KR-defensive,2026-12-07,매수,016580,환인제약,바이오·제약,70.4,16,10,추천 · 종합 70.4점 · 바이오·제약
+KR-defensive,2026-12-07,매수,300720,한일시멘트,화학·소재,70.2,17,10,추천 · 종합 70.2점 · 화학·소재
+KR-defensive,2026-12-07,매수,069080,웹젠,소프트웨어·인터넷,70.0,18,10,추천 · 종합 70.0점 · 소프트웨어·인터넷
+KR-random,2026-12-07,매도,072870,메가스터디,기타 서비스,,0,0,교체: 점수 상위 40위 밖
+KR-random,2026-12-07,매수,036800,나이스정보통신,통신서비스,72.7,1,20,추천 · 종합 72.7점 · 통신서비스 · 무작위 선택
+KR-random,2026-12-07,매수,037710,광주신세계,유통·도소매,70.9,2,20,추천 · 종합 70.9점 · 유통·도소매 · 무작위 선택
+KR-random,2026-12-07,매수,227840,현대코퍼레이션홀딩스,식음료·농수산,73.2,3,20,추천 · 종합 73.2점 · 식음료·농수산 · 무작위 선택
+KR-random,2026-12-07,매수,069080,웹젠,소프트웨어·인터넷,70.0,4,20,추천 · 종합 70.0점 · 소프트웨어·인터넷 · 무작위 선택
+KR-random,2026-12-07,매수,001540,안국약품,바이오·제약,76.1,5,20,추천 · 종합 76.1점 · 바이오·제약 · 무작위 선택
+KR-random,2026-12-07,매수,036030,케이티알파,유통·도소매,71.0,6,20,추천 · 종합 71.0점 · 유통·도소매 · 무작위 선택
+KR-random,2026-12-07,매수,007340,DN오토모티브,2차전지·전기장비,74.0,7,20,추천 · 종합 74.0점 · 2차전지·전기장비 · 무작위 선택
+KR-random,2026-12-07,매수,100120,뷰웍스,의료기기·헬스케어,77.3,8,20,추천 · 종합 77.3점 · 의료기기·헬스케어 · 무작위 선택
+KR-random,2026-12-07,매수,300720,한일시멘트,화학·소재,70.2,9,20,추천 · 종합 70.2점 · 화학·소재 · 무작위 선택
+KR-random,2026-12-07,매수,016580,환인제약,바이오·제약,70.4,10,20,추천 · 종합 70.4점 · 바이오·제약 · 무작위 선택
+KR-random,2026-12-07,매수,001450,현대해상,금융,74.2,11,20,추천 · 종합 74.2점 · 금융 · 무작위 선택
+KR-random,2026-12-07,매수,100030,인지소프트,소프트웨어·인터넷,75.8,12,20,추천 · 종합 75.8점 · 소프트웨어·인터넷 · 무작위 선택
+KR-random,2026-12-07,매수,215200,메가스터디교육,교육,72.6,13,20,추천 · 종합 72.6점 · 교육 · 무작위 선택
+KR-random,2026-12-07,매수,104480,티케이케미칼,화학·소재,75.6,14,20,추천 · 종합 75.6점 · 화학·소재 · 무작위 선택
+KR-random,2026-12-07,매수,049430,코메론,IT하드웨어·통신장비,71.7,15,20,추천 · 종합 71.7점 · IT하드웨어·통신장비 · 무작위 선택
+KR-random,2026-12-07,매수,267290,경동도시가스,에너지·유틸리티,71.5,16,20,추천 · 종합 71.5점 · 에너지·유틸리티 · 무작위 선택
+KR-random,2026-12-07,매수,071200,인피니트헬스케어,소프트웨어·인터넷,70.7,17,20,추천 · 종합 70.7점 · 소프트웨어·인터넷 · 무작위 선택
+US-aggressive,2026-12-07,매도,TEN,Tsakos Energy Navigation Ltd,운송·물류·여행,,0,0,교체: 점수 상위 20위 밖
+US-aggressive,2026-12-07,매도,NUE,Nucor Corporation,철강·금속·광업,,0,0,교체: 점수 상위 20위 밖
+US-aggressive,2026-12-07,매도,HAFN,Hafnia Limited,운송·물류·여행,,0,0,교체: 점수 상위 20위 밖
+US-aggressive,2026-12-07,매도,ETO,Eaton Vance Tax-Advantage Global Dividend Opp,금융,,0,0,교체: 점수 상위 20위 밖
+US-aggressive,2026-12-07,매수,ATNI,ATN International Inc.,IT하드웨어·통신장비,74.9,1,10,추천 · 종합 74.9점 · IT하드웨어·통신장비
+US-aggressive,2026-12-07,매수,RCBC,River City Bank Common stock,금융,73.8,2,10,추천 · 종합 73.8점 · 금융
+US-aggressive,2026-12-07,매수,KSPI,Joint Stock Company Kaspi.kz American Depository Shares,기타 서비스,73.4,3,10,추천 · 종합 73.4점 · 기타 서비스
+US-aggressive,2026-12-07,매수,CYPH,Cypherpunk Technologies Inc.,바이오·제약,73.4,4,10,추천 · 종합 73.4점 · 바이오·제약
+US-aggressive,2026-12-07,매수,ZIM,ZIM Integrated Shipping Services Ltd.,운송·물류·여행,73.4,5,10,추천 · 종합 73.4점 · 운송·물류·여행
+US-aggressive,2026-12-07,매수,CMBT,CMB.TECH NV,운송·물류·여행,72.9,6,10,추천 · 종합 72.9점 · 운송·물류·여행
+US-aggressive,2026-12-07,매수,VTMX,Corporacion Inmobiliaria Vesta S.A.B de C.V.,건설·부동산,72.7,7,10,추천 · 종합 72.7점 · 건설·부동산
+US-aggressive,2026-12-07,매수,PLGO,Pelagos Insurance Capital Limited,금융,72.6,8,10,추천 · 종합 72.6점 · 금융
+US-aggressive,2026-12-07,매수,TRMD,TORM plc,운송·물류·여행,72.6,9,10,추천 · 종합 72.6점 · 운송·물류·여행
+US-aggressive,2026-12-07,매수,INSW,International Seaways Inc.,운송·물류·여행,72.5,10,10,추천 · 종합 72.5점 · 운송·물류·여행
+US-aggressive,2026-12-07,매수,STNG,Scorpio Tankers Inc.,운송·물류·여행,72.4,11,10,추천 · 종합 72.4점 · 운송·물류·여행
+US-aggressive,2026-12-07,매수,BWLP,BW LPG Limited,운송·물류·여행,72.3,12,10,추천 · 종합 72.3점 · 운송·물류·여행
+US-aggressive,2026-12-07,매수,CIB,Grupo Cibest S.A.,금융,72.3,13,10,추천 · 종합 72.3점 · 금융
+US-aggressive,2026-12-07,매수,MATX,Matson Inc.,운송·물류·여행,72.1,14,10,추천 · 종합 72.1점 · 운송·물류·여행
+US-aggressive,2026-12-07,매수,DAC,Danaos Corporation,운송·물류·여행,71.9,15,10,추천 · 종합 71.9점 · 운송·물류·여행
+US-aggressive,2026-12-07,매수,ASO,Academy Sports and Outdoors Inc.,유통·도소매,71.8,16,10,추천 · 종합 71.8점 · 유통·도소매
+US-aggressive,2026-12-07,매수,HG,Hamilton Insurance Group Ltd.,금융,71.6,17,10,추천 · 종합 71.6점 · 금융
+US-aggressive,2026-12-07,매수,DHT,DHT Holdings Inc.,운송·물류·여행,71.6,18,10,추천 · 종합 71.6점 · 운송·물류·여행
+US-aggressive,2026-12-07,매수,GHC,Graham Holdings Company,건설·부동산,71.4,19,10,추천 · 종합 71.4점 · 건설·부동산
+US-aggressive,2026-12-07,매수,TMP,Tompkins Financial Corporation,금융,71.3,20,10,추천 · 종합 71.3점 · 금융
+US-aggressive,2026-12-07,매수,SHIP,Seanergy Maritime Holdings Corp.,운송·물류·여행,71.2,21,10,추천 · 종합 71.2점 · 운송·물류·여행
+US-aggressive,2026-12-07,매수,ECPG,Encore Capital Group Inc,금융,71.2,22,10,추천 · 종합 71.2점 · 금융
+US-aggressive,2026-12-07,매수,FRO,Frontline Plc,운송·물류·여행,71.0,23,10,추천 · 종합 71.0점 · 운송·물류·여행
+US-aggressive,2026-12-07,매수,PYPL,PayPal Holdings Inc.,기계·조선·방산·항공,70.9,24,10,추천 · 종합 70.9점 · 기계·조선·방산·항공
+US-aggressive,2026-12-07,매수,HBB,Hamilton Beach Brands Holding Company,생활소비재,70.9,25,10,추천 · 종합 70.9점 · 생활소비재
+US-aggressive,2026-12-07,매수,HRB,H&R Block Inc.,기타 서비스,70.8,26,10,추천 · 종합 70.8점 · 기타 서비스
+US-aggressive,2026-12-07,매수,ECO,Okeanis Eco Tankers Corp.,운송·물류·여행,70.6,27,10,추천 · 종합 70.6점 · 운송·물류·여행
+US-aggressive,2026-12-07,매수,UVE,UNIVERSAL INSURANCE HOLDINGS INC,금융,70.6,28,10,추천 · 종합 70.6점 · 금융
+US-aggressive,2026-12-07,매수,EC,Ecopetrol S.A.,에너지·유틸리티,70.6,29,10,추천 · 종합 70.6점 · 에너지·유틸리티
+US-aggressive,2026-12-07,매수,BTG,B2Gold Corp Common shares (Canada),철강·금속·광업,70.5,30,10,추천 · 종합 70.5점 · 철강·금속·광업
 US-balanced,2026-12-04,매도,SITC,SITE Centers Corp.,건설·부동산,,0,0,분석 대상에서 빠짐 (상장폐지·데이터 없음)
+US-balanced,2026-12-07,매도,AII,American Integrity Insurance Group Inc.,금융,,0,0,교체: 점수 상위 40위 밖
+US-balanced,2026-12-07,매도,CET,Central Securities Corporation,금융,,0,0,교체: 점수 상위 40위 밖
+US-balanced,2026-12-07,매도,ASO,Academy Sports and Outdoors Inc.,유통·도소매,,0,0,교체: 점수 상위 40위 밖
+US-balanced,2026-12-07,매도,LNC,Lincoln National Corporation,금융,,0,0,교체: 점수 상위 40위 밖
+US-balanced,2026-12-07,매도,LYFT,Lyft Inc.,기타 서비스,,0,0,교체: 점수 상위 40위 밖
+US-balanced,2026-12-07,매도,TDC,Teradata Corporation,소프트웨어·인터넷,,0,0,교체: 점수 상위 40위 밖
+US-balanced,2026-12-07,매도,BBY,Best Buy Co. Inc.,유통·도소매,,0,0,교체: 점수 상위 40위 밖
+US-balanced,2026-12-07,매수,ATNI,ATN International Inc.,IT하드웨어·통신장비,80.0,1,20,추천 · 종합 80.0점 · IT하드웨어·통신장비
+US-balanced,2026-12-07,매수,CPA,Copa Holdings S.A.,운송·물류·여행,76.8,2,20,추천 · 종합 76.8점 · 운송·물류·여행
+US-balanced,2026-12-07,매수,HON,Honeywell International Inc.,기계·조선·방산·항공,76.7,3,20,추천 · 종합 76.7점 · 기계·조선·방산·항공
+US-balanced,2026-12-07,매수,SBC,SBC Medical Group Holdings Incorporated,의료기기·헬스케어,76.6,4,20,추천 · 종합 76.6점 · 의료기기·헬스케어
+US-balanced,2026-12-07,매수,EVER,EverQuote Inc.,소프트웨어·인터넷,76.5,5,20,추천 · 종합 76.5점 · 소프트웨어·인터넷
+US-balanced,2026-12-07,매수,FOX,Fox Corporation,미디어·엔터·레저,76.1,6,20,추천 · 종합 76.1점 · 미디어·엔터·레저
+US-balanced,2026-12-07,매수,MMS,Maximus Inc.,기타 서비스,76.1,7,20,추천 · 종합 76.1점 · 기타 서비스
+US-balanced,2026-12-07,매수,KSS,Kohl's Corporation,유통·도소매,75.9,8,20,추천 · 종합 75.9점 · 유통·도소매
+US-balanced,2026-12-07,매수,AMPH,Amphastar Pharmaceuticals Inc.,바이오·제약,75.7,9,20,추천 · 종합 75.7점 · 바이오·제약
+US-balanced,2026-12-07,매수,PYPL,PayPal Holdings Inc.,기계·조선·방산·항공,75.6,10,20,추천 · 종합 75.6점 · 기계·조선·방산·항공
+US-balanced,2026-12-07,매수,EWTX,Edgewise Therapeutics Inc.,바이오·제약,75.6,11,20,추천 · 종합 75.6점 · 바이오·제약
+US-balanced,2026-12-07,매수,ENR,Energizer Holdings Inc.,기계·조선·방산·항공,75.4,12,20,추천 · 종합 75.4점 · 기계·조선·방산·항공
+US-balanced,2026-12-07,매수,CHDN,Churchill Downs Incorporated,미디어·엔터·레저,74.9,13,20,추천 · 종합 74.9점 · 미디어·엔터·레저
+US-balanced,2026-12-07,매수,CCSI,Consensus Cloud Solutions Inc.,소프트웨어·인터넷,74.8,14,20,추천 · 종합 74.8점 · 소프트웨어·인터넷
+US-balanced,2026-12-07,매수,EPD,Enterprise Products Partners L.P.,에너지·유틸리티,74.8,15,20,추천 · 종합 74.8점 · 에너지·유틸리티
+US-balanced,2026-12-07,매수,TEN,Tsakos Energy Navigation Ltd,운송·물류·여행,74.7,16,20,추천 · 종합 74.7점 · 운송·물류·여행
+US-balanced,2026-12-07,매수,NCLH,Norwegian Cruise Line Holdings Ltd.,운송·물류·여행,74.7,17,20,추천 · 종합 74.7점 · 운송·물류·여행
+US-balanced,2026-12-07,매수,SLDE,Slide Insurance Holdings Inc.,금융,74.6,18,20,추천 · 종합 74.6점 · 금융
+US-balanced,2026-12-07,매수,OSPN,OneSpan Inc.,소프트웨어·인터넷,74.5,19,20,추천 · 종합 74.5점 · 소프트웨어·인터넷
+US-balanced,2026-12-07,매수,SMP,Standard Motor Products Inc.,자동차·부품,74.5,20,20,추천 · 종합 74.5점 · 자동차·부품
+US-balanced,2026-12-07,매수,ALL,Allstate Corporation (The),금융,74.3,21,20,추천 · 종합 74.3점 · 금융
+US-balanced,2026-12-07,매수,LDOS,Leidos Holdings Inc.,소프트웨어·인터넷,74.2,22,20,추천 · 종합 74.2점 · 소프트웨어·인터넷
+US-balanced,2026-12-07,매수,YMM,Full Truck Alliance Co. Ltd.,소프트웨어·인터넷,74.2,23,20,추천 · 종합 74.2점 · 소프트웨어·인터넷
+US-balanced,2026-12-07,매수,ZIM,ZIM Integrated Shipping Services Ltd.,운송·물류·여행,74.2,24,20,추천 · 종합 74.2점 · 운송·물류·여행
+US-balanced,2026-12-07,매수,EHC,Encompass Health Corporation,의료기기·헬스케어,74.1,25,20,추천 · 종합 74.1점 · 의료기기·헬스케어
+US-balanced,2026-12-07,매수,NPK,National Presto Industries Inc.,기계·조선·방산·항공,74.0,26,20,추천 · 종합 74.0점 · 기계·조선·방산·항공
+US-balanced,2026-12-07,매수,DCBO,Docebo Inc.,소프트웨어·인터넷,74.0,27,20,추천 · 종합 74.0점 · 소프트웨어·인터넷
+US-balanced,2026-12-07,매수,THC,Tenet Healthcare Corporation,의료기기·헬스케어,74.0,28,20,추천 · 종합 74.0점 · 의료기기·헬스케어
+US-balanced,2026-12-07,매수,TREE,LendingTree Inc.,금융,73.8,29,20,추천 · 종합 73.8점 · 금융
+US-balanced,2026-12-07,매수,FMX,Fomento Economico Mexicano S.A.B. de C.V.,식음료·농수산,73.7,30,20,추천 · 종합 73.7점 · 식음료·농수산
+US-balanced,2026-12-07,매수,GIC,Global Industrial Company,기계·조선·방산·항공,73.7,31,20,추천 · 종합 73.7점 · 기계·조선·방산·항공
+US-balanced,2026-12-07,매수,INSW,International Seaways Inc.,운송·물류·여행,73.6,32,20,추천 · 종합 73.6점 · 운송·물류·여행
+US-balanced,2026-12-07,매수,CMCSA,Comcast Corporation,통신서비스,73.6,33,20,추천 · 종합 73.6점 · 통신서비스
+US-balanced,2026-12-07,매수,NJR,NewJersey Resources Corporation,에너지·유틸리티,73.6,34,20,추천 · 종합 73.6점 · 에너지·유틸리티
+US-balanced,2026-12-07,매수,RJET,Republic Airways Holdings Inc.,운송·물류·여행,73.5,35,20,추천 · 종합 73.5점 · 운송·물류·여행
+US-balanced,2026-12-07,매수,TASK,TaskUs Inc.,소프트웨어·인터넷,73.5,36,20,추천 · 종합 73.5점 · 소프트웨어·인터넷
+US-balanced,2026-12-07,매수,FRO,Frontline Plc,운송·물류·여행,73.3,37,20,추천 · 종합 73.3점 · 운송·물류·여행
+US-balanced,2026-12-07,매수,GEHC,GE HealthCare Technologies Inc.,의료기기·헬스케어,73.3,38,20,추천 · 종합 73.3점 · 의료기기·헬스케어
+US-balanced,2026-12-07,매수,EMBC,Embecta Corp.,의료기기·헬스케어,73.3,39,20,추천 · 종합 73.3점 · 의료기기·헬스케어
+US-balanced,2026-12-07,매수,HRB,H&R Block Inc.,기타 서비스,72.9,40,20,추천 · 종합 72.9점 · 기타 서비스
+US-balanced,2026-12-07,매수,ARDT,Ardent Health Inc.,의료기기·헬스케어,72.9,41,20,추천 · 종합 72.9점 · 의료기기·헬스케어
+US-balanced,2026-12-07,매수,GM,General Motors Company,자동차·부품,72.9,42,20,추천 · 종합 72.9점 · 자동차·부품
+US-balanced,2026-12-07,매수,LCII,LCI Industries,자동차·부품,72.8,43,20,추천 · 종합 72.8점 · 자동차·부품
+US-balanced,2026-12-07,매수,HCSG,Healthcare Services Group Inc.,의료기기·헬스케어,72.8,44,20,추천 · 종합 72.8점 · 의료기기·헬스케어
+US-balanced,2026-12-07,매수,ROP,Roper Technologies Inc.,기계·조선·방산·항공,72.7,45,20,추천 · 종합 72.7점 · 기계·조선·방산·항공
+US-balanced,2026-12-07,매수,LTC,LTC Properties Inc.,건설·부동산,72.7,46,20,추천 · 종합 72.7점 · 건설·부동산
+US-balanced,2026-12-07,매수,CKX,CKX Lands Inc.,에너지·유틸리티,72.7,47,20,추천 · 종합 72.7점 · 에너지·유틸리티
+US-balanced,2026-12-07,매수,HAFN,Hafnia Limited,운송·물류·여행,72.7,48,20,추천 · 종합 72.7점 · 운송·물류·여행
+US-balanced,2026-12-07,매수,WIT,Wipro Limited,소프트웨어·인터넷,72.7,49,20,추천 · 종합 72.7점 · 소프트웨어·인터넷
+US-balanced,2026-12-07,매수,NOMD,Nomad Foods Limited,식음료·농수산,72.7,50,20,추천 · 종합 72.7점 · 식음료·농수산
+US-balanced,2026-12-07,매수,SAIC,Science Applications International Corporation,소프트웨어·인터넷,72.6,51,20,추천 · 종합 72.6점 · 소프트웨어·인터넷
+US-balanced,2026-12-07,매수,COKE,Coca-Cola Consolidated Inc.,식음료·농수산,72.5,52,20,추천 · 종합 72.5점 · 식음료·농수산
+US-balanced,2026-12-07,매수,VIRT,Virtu Financial Inc.,금융,72.5,53,20,추천 · 종합 72.5점 · 금융
+US-balanced,2026-12-07,매수,SLGN,Silgan Holdings Inc.,화학·소재,72.5,54,20,추천 · 종합 72.5점 · 화학·소재
+US-balanced,2026-12-07,매수,GIB,CGI Inc.,기타 서비스,72.4,55,20,추천 · 종합 72.4점 · 기타 서비스
+US-balanced,2026-12-07,매수,PAYC,Paycom Software Inc.,소프트웨어·인터넷,72.4,56,20,추천 · 종합 72.4점 · 소프트웨어·인터넷
+US-balanced,2026-12-07,매수,RDN,Radian Group Inc.,금융,72.4,57,20,추천 · 종합 72.4점 · 금융
+US-balanced,2026-12-07,매수,STNG,Scorpio Tankers Inc.,운송·물류·여행,72.3,58,20,추천 · 종합 72.3점 · 운송·물류·여행
+US-balanced,2026-12-07,매수,GSL,Global Ship Lease Inc New,운송·물류·여행,72.3,59,20,추천 · 종합 72.3점 · 운송·물류·여행
+US-balanced,2026-12-07,매수,EPR,EPR Properties,건설·부동산,72.3,60,20,추천 · 종합 72.3점 · 건설·부동산
+US-balanced-v3,2026-12-07,매도,CYPH,Cypherpunk Technologies Inc.,바이오·제약,,0,0,"손절 (-23.9%, 기준 -15%)"
+US-balanced-v3,2026-12-07,매도,GSL,Global Ship Lease Inc New,운송·물류·여행,,0,0,교체: 점수 상위 40위 밖
+US-balanced-v3,2026-12-07,매도,CARE,Carter Bankshares Inc.,금융,,0,0,교체: 점수 상위 40위 밖
+US-balanced-v3,2026-12-07,매도,KNTK,Kinetik Holdings Inc.,에너지·유틸리티,,0,0,교체: 점수 상위 40위 밖
+US-balanced-v3,2026-12-07,매도,TWIN,Twin Disc Incorporated,기계·조선·방산·항공,,0,0,교체: 점수 상위 40위 밖
+US-balanced-v3,2026-12-07,매도,UGP,Ultrapar Participacoes S.A. (New),에너지·유틸리티,,0,0,교체: 점수 상위 40위 밖
+US-balanced-v3,2026-12-07,매도,NUE,Nucor Corporation,철강·금속·광업,,0,0,교체: 점수 상위 40위 밖
+US-balanced-v3,2026-12-07,매도,ETO,Eaton Vance Tax-Advantage Global Dividend Opp,금융,,0,0,교체: 점수 상위 40위 밖
+US-balanced-v3,2026-12-07,매도,SAIC,Science Applications International Corporation,소프트웨어·인터넷,,0,0,교체: 점수 상위 40위 밖
+US-balanced-v3,2026-12-07,매수,ATNI,ATN International Inc.,IT하드웨어·통신장비,74.9,1,20,추천 · 종합 74.9점 · IT하드웨어·통신장비
+US-balanced-v3,2026-12-07,매수,RCBC,River City Bank Common stock,금융,73.8,2,20,추천 · 종합 73.8점 · 금융
+US-balanced-v3,2026-12-07,매수,ZIM,ZIM Integrated Shipping Services Ltd.,운송·물류·여행,73.4,3,20,추천 · 종합 73.4점 · 운송·물류·여행
+US-balanced-v3,2026-12-07,매수,VTMX,Corporacion Inmobiliaria Vesta S.A.B de C.V.,건설·부동산,72.7,4,20,추천 · 종합 72.7점 · 건설·부동산
+US-balanced-v3,2026-12-07,매수,PLGO,Pelagos Insurance Capital Limited,금융,72.6,5,20,추천 · 종합 72.6점 · 금융
+US-balanced-v3,2026-12-07,매수,TRMD,TORM plc,운송·물류·여행,72.6,6,20,추천 · 종합 72.6점 · 운송·물류·여행
+US-balanced-v3,2026-12-07,매수,STNG,Scorpio Tankers Inc.,운송·물류·여행,72.4,7,20,추천 · 종합 72.4점 · 운송·물류·여행
+US-balanced-v3,2026-12-07,매수,BWLP,BW LPG Limited,운송·물류·여행,72.3,8,20,추천 · 종합 72.3점 · 운송·물류·여행
+US-balanced-v3,2026-12-07,매수,MATX,Matson Inc.,운송·물류·여행,72.1,9,20,추천 · 종합 72.1점 · 운송·물류·여행
+US-balanced-v3,2026-12-07,매수,DAC,Danaos Corporation,운송·물류·여행,71.9,10,20,추천 · 종합 71.9점 · 운송·물류·여행
+US-balanced-v3,2026-12-07,매수,ASO,Academy Sports and Outdoors Inc.,유통·도소매,71.8,11,20,추천 · 종합 71.8점 · 유통·도소매
+US-balanced-v3,2026-12-07,매수,HAFN,Hafnia Limited,운송·물류·여행,71.8,12,20,추천 · 종합 71.8점 · 운송·물류·여행
+US-balanced-v3,2026-12-07,매수,HG,Hamilton Insurance Group Ltd.,금융,71.6,13,20,추천 · 종합 71.6점 · 금융
+US-balanced-v3,2026-12-07,매수,DHT,DHT Holdings Inc.,운송·물류·여행,71.6,14,20,추천 · 종합 71.6점 · 운송·물류·여행
+US-balanced-v3,2026-12-07,매수,GHC,Graham Holdings Company,건설·부동산,71.4,15,20,추천 · 종합 71.4점 · 건설·부동산
+US-balanced-v3,2026-12-07,매수,TMP,Tompkins Financial Corporation,금융,71.3,16,20,추천 · 종합 71.3점 · 금융
+US-balanced-v3,2026-12-07,매수,SHIP,Seanergy Maritime Holdings Corp.,운송·물류·여행,71.2,17,20,추천 · 종합 71.2점 · 운송·물류·여행
+US-balanced-v3,2026-12-07,매수,ECPG,Encore Capital Group Inc,금융,71.2,18,20,추천 · 종합 71.2점 · 금융
+US-balanced-v3,2026-12-07,매수,FRO,Frontline Plc,운송·물류·여행,71.0,19,20,추천 · 종합 71.0점 · 운송·물류·여행
+US-balanced-v3,2026-12-07,매수,PYPL,PayPal Holdings Inc.,기계·조선·방산·항공,70.9,20,20,추천 · 종합 70.9점 · 기계·조선·방산·항공
+US-balanced-v3,2026-12-07,매수,HBB,Hamilton Beach Brands Holding Company,생활소비재,70.9,21,20,추천 · 종합 70.9점 · 생활소비재
+US-balanced-v3,2026-12-07,매수,HRB,H&R Block Inc.,기타 서비스,70.8,22,20,추천 · 종합 70.8점 · 기타 서비스
+US-balanced-v3,2026-12-07,매수,TEN,Tsakos Energy Navigation Ltd,운송·물류·여행,70.8,23,20,추천 · 종합 70.8점 · 운송·물류·여행
+US-balanced-v3,2026-12-07,매수,ECO,Okeanis Eco Tankers Corp.,운송·물류·여행,70.6,24,20,추천 · 종합 70.6점 · 운송·물류·여행
+US-balanced-v3,2026-12-07,매수,UVE,UNIVERSAL INSURANCE HOLDINGS INC,금융,70.6,25,20,추천 · 종합 70.6점 · 금융
+US-balanced-v3,2026-12-07,매수,EC,Ecopetrol S.A.,에너지·유틸리티,70.6,26,20,추천 · 종합 70.6점 · 에너지·유틸리티
+US-balanced-v3,2026-12-07,매수,BTG,B2Gold Corp Common shares (Canada),철강·금속·광업,70.5,27,20,추천 · 종합 70.5점 · 철강·금속·광업
+US-balanced-v3,2026-12-07,매수,SBLK,Star Bulk Carriers Corp.,운송·물류·여행,70.2,28,20,추천 · 종합 70.2점 · 운송·물류·여행
+US-balanced-v3,2026-12-07,매수,ASC,Ardmore Shipping Corporation,운송·물류·여행,70.2,29,20,추천 · 종합 70.2점 · 운송·물류·여행
+US-balanced-v3,2026-12-07,매수,AER,AerCap Holdings N.V.,기타 서비스,70.2,30,20,추천 · 종합 70.2점 · 기타 서비스
+US-defensive,2026-12-07,매도,CARE,Carter Bankshares Inc.,금융,,0,0,교체: 점수 상위 40위 밖
+US-defensive,2026-12-07,매수,LTC,LTC Properties Inc.,건설·부동산,77.2,1,10,추천 · 종합 77.2점 · 건설·부동산
+US-defensive,2026-12-07,매수,ATNI,ATN International Inc.,IT하드웨어·통신장비,74.9,2,10,추천 · 종합 74.9점 · IT하드웨어·통신장비
+US-defensive,2026-12-07,매수,DINO,HF Sinclair Corporation,에너지·유틸리티,74.1,3,10,추천 · 종합 74.1점 · 에너지·유틸리티
+US-defensive,2026-12-07,매수,RCBC,River City Bank Common stock,금융,73.8,4,10,추천 · 종합 73.8점 · 금융
+US-defensive,2026-12-07,매수,CYPH,Cypherpunk Technologies Inc.,바이오·제약,73.4,5,10,추천 · 종합 73.4점 · 바이오·제약
+US-defensive,2026-12-07,매수,ZIM,ZIM Integrated Shipping Services Ltd.,운송·물류·여행,73.4,6,10,추천 · 종합 73.4점 · 운송·물류·여행
+US-defensive,2026-12-07,매수,CMBT,CMB.TECH NV,운송·물류·여행,72.9,7,10,추천 · 종합 72.9점 · 운송·물류·여행
+US-defensive,2026-12-07,매수,VTMX,Corporacion Inmobiliaria Vesta S.A.B de C.V.,건설·부동산,72.7,8,10,추천 · 종합 72.7점 · 건설·부동산
+US-defensive,2026-12-07,매수,PLGO,Pelagos Insurance Capital Limited,금융,72.6,9,10,추천 · 종합 72.6점 · 금융
+US-defensive,2026-12-07,매수,TRMD,TORM plc,운송·물류·여행,72.6,10,10,추천 · 종합 72.6점 · 운송·물류·여행
+US-defensive,2026-12-07,매수,STNG,Scorpio Tankers Inc.,운송·물류·여행,72.4,11,10,추천 · 종합 72.4점 · 운송·물류·여행
+US-defensive,2026-12-07,매수,BWLP,BW LPG Limited,운송·물류·여행,72.3,12,10,추천 · 종합 72.3점 · 운송·물류·여행
+US-defensive,2026-12-07,매수,MATX,Matson Inc.,운송·물류·여행,72.1,13,10,추천 · 종합 72.1점 · 운송·물류·여행
+US-defensive,2026-12-07,매수,DAC,Danaos Corporation,운송·물류·여행,71.9,14,10,추천 · 종합 71.9점 · 운송·물류·여행
+US-defensive,2026-12-07,매수,ASO,Academy Sports and Outdoors Inc.,유통·도소매,71.8,15,10,추천 · 종합 71.8점 · 유통·도소매
+US-defensive,2026-12-07,매수,HG,Hamilton Insurance Group Ltd.,금융,71.6,16,10,추천 · 종합 71.6점 · 금융
+US-defensive,2026-12-07,매수,DHT,DHT Holdings Inc.,운송·물류·여행,71.6,17,10,추천 · 종합 71.6점 · 운송·물류·여행
+US-defensive,2026-12-07,매수,GHC,Graham Holdings Company,건설·부동산,71.4,18,10,추천 · 종합 71.4점 · 건설·부동산
+US-defensive,2026-12-07,매수,TMP,Tompkins Financial Corporation,금융,71.3,19,10,추천 · 종합 71.3점 · 금융
+US-defensive,2026-12-07,매수,SHIP,Seanergy Maritime Holdings Corp.,운송·물류·여행,71.2,20,10,추천 · 종합 71.2점 · 운송·물류·여행
+US-defensive,2026-12-07,매수,ECPG,Encore Capital Group Inc,금융,71.2,21,10,추천 · 종합 71.2점 · 금융
+US-defensive,2026-12-07,매수,FRO,Frontline Plc,운송·물류·여행,71.0,22,10,추천 · 종합 71.0점 · 운송·물류·여행
+US-defensive,2026-12-07,매수,PYPL,PayPal Holdings Inc.,기계·조선·방산·항공,70.9,23,10,추천 · 종합 70.9점 · 기계·조선·방산·항공
+US-defensive,2026-12-07,매수,HBB,Hamilton Beach Brands Holding Company,생활소비재,70.9,24,10,추천 · 종합 70.9점 · 생활소비재
+US-defensive,2026-12-07,매수,HRB,H&R Block Inc.,기타 서비스,70.8,25,10,추천 · 종합 70.8점 · 기타 서비스
+US-defensive,2026-12-07,매수,ECO,Okeanis Eco Tankers Corp.,운송·물류·여행,70.6,26,10,추천 · 종합 70.6점 · 운송·물류·여행
+US-defensive,2026-12-07,매수,UVE,UNIVERSAL INSURANCE HOLDINGS INC,금융,70.6,27,10,추천 · 종합 70.6점 · 금융
+US-defensive,2026-12-07,매수,EC,Ecopetrol S.A.,에너지·유틸리티,70.6,28,10,추천 · 종합 70.6점 · 에너지·유틸리티
+US-defensive,2026-12-07,매수,BTG,B2Gold Corp Common shares (Canada),철강·금속·광업,70.5,29,10,추천 · 종합 70.5점 · 철강·금속·광업
+US-defensive,2026-12-07,매수,SLDE,Slide Insurance Holdings Inc.,금융,70.2,30,10,추천 · 종합 70.2점 · 금융
+US-defensive,2026-12-07,매수,SBLK,Star Bulk Carriers Corp.,운송·물류·여행,70.2,31,10,추천 · 종합 70.2점 · 운송·물류·여행
+US-defensive,2026-12-07,매수,ASC,Ardmore Shipping Corporation,운송·물류·여행,70.2,32,10,추천 · 종합 70.2점 · 운송·물류·여행
+US-defensive,2026-12-07,매수,AER,AerCap Holdings N.V.,기타 서비스,70.2,33,10,추천 · 종합 70.2점 · 기타 서비스
+US-defensive,2026-12-07,매수,TWIN,Twin Disc Incorporated,기계·조선·방산·항공,70.0,34,10,추천 · 종합 70.0점 · 기계·조선·방산·항공
+US-random,2026-12-07,매도,CYPH,Cypherpunk Technologies Inc.,바이오·제약,,0,0,"손절 (-23.9%, 기준 -15%)"
+US-random,2026-12-07,매도,GSL,Global Ship Lease Inc New,운송·물류·여행,,0,0,교체: 점수 상위 40위 밖
+US-random,2026-12-07,매도,KNTK,Kinetik Holdings Inc.,에너지·유틸리티,,0,0,교체: 점수 상위 40위 밖
+US-random,2026-12-07,매도,TWIN,Twin Disc Incorporated,기계·조선·방산·항공,,0,0,교체: 점수 상위 40위 밖
+US-random,2026-12-07,매도,APA,APA Corporation,에너지·유틸리티,,0,0,교체: 점수 상위 40위 밖
+US-random,2026-12-07,매도,CARE,Carter Bankshares Inc.,금융,,0,0,교체: 점수 상위 40위 밖
+US-random,2026-12-07,매도,UGP,Ultrapar Participacoes S.A. (New),에너지·유틸리티,,0,0,교체: 점수 상위 40위 밖
+US-random,2026-12-07,매도,NUE,Nucor Corporation,철강·금속·광업,,0,0,교체: 점수 상위 40위 밖
+US-random,2026-12-07,매도,LCUT,Lifetime Brands Inc.,기계·조선·방산·항공,,0,0,교체: 점수 상위 40위 밖
+US-random,2026-12-07,매도,SAIC,Science Applications International Corporation,소프트웨어·인터넷,,0,0,교체: 점수 상위 40위 밖
+US-random,2026-12-07,매수,PYPL,PayPal Holdings Inc.,기계·조선·방산·항공,70.9,1,20,추천 · 종합 70.9점 · 기계·조선·방산·항공 · 무작위 선택
+US-random,2026-12-07,매수,ASC,Ardmore Shipping Corporation,운송·물류·여행,70.2,2,20,추천 · 종합 70.2점 · 운송·물류·여행 · 무작위 선택
+US-random,2026-12-07,매수,ECPG,Encore Capital Group Inc,금융,71.2,3,20,추천 · 종합 71.2점 · 금융 · 무작위 선택
+US-random,2026-12-07,매수,ATNI,ATN International Inc.,IT하드웨어·통신장비,74.9,4,20,추천 · 종합 74.9점 · IT하드웨어·통신장비 · 무작위 선택
+US-random,2026-12-07,매수,VTMX,Corporacion Inmobiliaria Vesta S.A.B de C.V.,건설·부동산,72.7,5,20,추천 · 종합 72.7점 · 건설·부동산 · 무작위 선택
+US-random,2026-12-07,매수,EC,Ecopetrol S.A.,에너지·유틸리티,70.6,6,20,추천 · 종합 70.6점 · 에너지·유틸리티 · 무작위 선택
+US-random,2026-12-07,매수,HBB,Hamilton Beach Brands Holding Company,생활소비재,70.9,7,20,추천 · 종합 70.9점 · 생활소비재 · 무작위 선택
+US-random,2026-12-07,매수,BTG,B2Gold Corp Common shares (Canada),철강·금속·광업,70.5,8,20,추천 · 종합 70.5점 · 철강·금속·광업 · 무작위 선택
+US-random,2026-12-07,매수,TEN,Tsakos Energy Navigation Ltd,운송·물류·여행,70.8,9,20,추천 · 종합 70.8점 · 운송·물류·여행 · 무작위 선택
+US-random,2026-12-07,매수,AER,AerCap Holdings N.V.,기타 서비스,70.2,10,20,추천 · 종합 70.2점 · 기타 서비스 · 무작위 선택
+US-random,2026-12-07,매수,STNG,Scorpio Tankers Inc.,운송·물류·여행,72.4,11,20,추천 · 종합 72.4점 · 운송·물류·여행 · 무작위 선택
+US-random,2026-12-07,매수,LPG,Dorian LPG Ltd.,운송·물류·여행,72.1,12,20,추천 · 종합 72.1점 · 운송·물류·여행 · 무작위 선택
+US-random,2026-12-07,매수,TMP,Tompkins Financial Corporation,금융,71.3,13,20,추천 · 종합 71.3점 · 금융 · 무작위 선택
+US-random,2026-12-07,매수,MATX,Matson Inc.,운송·물류·여행,72.1,14,20,추천 · 종합 72.1점 · 운송·물류·여행 · 무작위 선택
+US-random,2026-12-07,매수,ZIM,ZIM Integrated Shipping Services Ltd.,운송·물류·여행,73.4,15,20,추천 · 종합 73.4점 · 운송·물류·여행 · 무작위 선택
+US-random,2026-12-07,매수,ASO,Academy Sports and Outdoors Inc.,유통·도소매,71.8,16,20,추천 · 종합 71.8점 · 유통·도소매 · 무작위 선택
+US-random,2026-12-07,매수,DINO,HF Sinclair Corporation,에너지·유틸리티,74.1,17,20,추천 · 종합 74.1점 · 에너지·유틸리티 · 무작위 선택
+US-random,2026-12-07,매수,FRO,Frontline Plc,운송·물류·여행,71.0,18,20,추천 · 종합 71.0점 · 운송·물류·여행 · 무작위 선택
+US-random,2026-12-07,매수,DHT,DHT Holdings Inc.,운송·물류·여행,71.6,19,20,추천 · 종합 71.6점 · 운송·물류·여행 · 무작위 선택
+US-random,2026-12-07,매수,HRB,H&R Block Inc.,기타 서비스,70.8,20,20,추천 · 종합 70.8점 · 기타 서비스 · 무작위 선택
+US-random,2026-12-07,매수,RCBC,River City Bank Common stock,금융,73.8,21,20,추천 · 종합 73.8점 · 금융 · 무작위 선택
+US-random,2026-12-07,매수,UVE,UNIVERSAL INSURANCE HOLDINGS INC,금융,70.6,22,20,추천 · 종합 70.6점 · 금융 · 무작위 선택
+US-random,2026-12-07,매수,SHIP,Seanergy Maritime Holdings Corp.,운송·물류·여행,71.2,23,20,추천 · 종합 71.2점 · 운송·물류·여행 · 무작위 선택
+US-random,2026-12-07,매수,PLGO,Pelagos Insurance Capital Limited,금융,72.6,24,20,추천 · 종합 72.6점 · 금융 · 무작위 선택
+US-random,2026-12-07,매수,HAFN,Hafnia Limited,운송·물류·여행,71.8,25,20,추천 · 종합 71.8점 · 운송·물류·여행 · 무작위 선택
+US-random,2026-12-07,매수,GHC,Graham Holdings Company,건설·부동산,71.4,26,20,추천 · 종합 71.4점 · 건설·부동산 · 무작위 선택
+US-random,2026-12-07,매수,INSW,International Seaways Inc.,운송·물류·여행,72.5,27,20,추천 · 종합 72.5점 · 운송·물류·여행 · 무작위 선택
+US-random,2026-12-07,매수,BWLP,BW LPG Limited,운송·물류·여행,72.3,28,20,추천 · 종합 72.3점 · 운송·물류·여행 · 무작위 선택
+US-random,2026-12-07,매수,HG,Hamilton Insurance Group Ltd.,금융,71.6,29,20,추천 · 종합 71.6점 · 금융 · 무작위 선택
+US-random,2026-12-07,매수,SBLK,Star Bulk Carriers Corp.,운송·물류·여행,70.2,30,20,추천 · 종합 70.2점 · 운송·물류·여행 · 무작위 선택
+US-random,2026-12-07,매수,TRMD,TORM plc,운송·물류·여행,72.6,31,20,추천 · 종합 72.6점 · 운송·물류·여행 · 무작위 선택

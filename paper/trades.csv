@@ -592,3 +592,5 @@ date,account,side,ticker,name,shares,price,amount,cost,pnl,pnl_pct,held_days,rea
 2026-12-04,US-aggressive,매도,CIB,Grupo Cibest S.A.,41,78.2217,3207.09,8.02,-445.84,-12.23,21.0,교체: 점수 상위 20위 밖,v3
 2026-12-04,US-aggressive,매수,ETO,Eaton Vance Tax-Advantage Global Dividend Opp,120,29.1992,3503.9,8.76,,,,추천 · 종합 73.3점 · 금융,v3
 2026-12-04,US-stable,매도,CIB,Grupo Cibest S.A.,20,78.2217,1564.43,3.91,-217.48,-12.23,21.0,"손절 (-11.4%, 기준 -10%)",v3
+2026-12-07,KR-aggressive,매도,461300,아이스크림미디어,159,16483.5,2620876.5,5634.88,-22418.6,-0.85,5.0,교체: 점수 상위 20위 밖,v3
+2026-12-07,KR-aggressive,매수,100030,인지소프트,114,19739.72,2250328.08,337.55,,,,추천 · 종합 75.3점 · 소프트웨어·인터넷 · 거래대금 한도로 일부만,v3
