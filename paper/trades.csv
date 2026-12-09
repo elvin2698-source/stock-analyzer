@@ -697,3 +697,7 @@ date,account,side,ticker,name,shares,price,amount,cost,pnl,pnl_pct,held_days,rea
 2026-12-09,KR-aggressive,매수,000370,한화손해보험,728,6866.86,4999074.08,749.86,,,,추천 · 종합 75.5점 · 금융,v3
 2026-12-09,KR-aggressive,매수,104480,티케이케미칼,2472,2022.02,4998433.44,749.77,,,,추천 · 종합 75.1점 · 화학·소재,v3
 2026-12-09,KR-balanced,매도,006120,SK디스커버리,39,55544.4,2166231.6,4657.4,-501284.97,-18.83,8.0,"손절 (-17.3%, 기준 -15%)",v3
+2026-12-09,US-aggressive,매도,RCBC,River City Bank Common stock,63,55.2996,3483.88,8.71,-16.19,-0.46,1.0,교체: 점수 상위 20위 밖,v3
+2026-12-09,US-aggressive,매도,CYPH,Cypherpunk Technologies Inc.,2350,1.3496,3171.68,7.93,-373.6,-10.56,1.0,교체: 점수 상위 20위 밖,v3
+2026-12-09,US-aggressive,매수,VTMX,Corporacion Inmobiliaria Vesta S.A.B de C.V.,99,35.1051,3475.4,8.69,,,,추천 · 종합 73.1점 · 건설·부동산,v3
+2026-12-09,US-aggressive,매수,ZIM,ZIM Integrated Shipping Services Ltd.,102,32.5625,3321.38,8.3,,,,추천 · 종합 73.1점 · 운송·물류·여행,v3
