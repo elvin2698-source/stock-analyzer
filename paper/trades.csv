@@ -701,3 +701,7 @@ date,account,side,ticker,name,shares,price,amount,cost,pnl,pnl_pct,held_days,rea
 2026-12-09,US-aggressive,매도,CYPH,Cypherpunk Technologies Inc.,2350,1.3496,3171.68,7.93,-373.6,-10.56,1.0,교체: 점수 상위 20위 밖,v3
 2026-12-09,US-aggressive,매수,VTMX,Corporacion Inmobiliaria Vesta S.A.B de C.V.,99,35.1051,3475.4,8.69,,,,추천 · 종합 73.1점 · 건설·부동산,v3
 2026-12-09,US-aggressive,매수,ZIM,ZIM Integrated Shipping Services Ltd.,102,32.5625,3321.38,8.3,,,,추천 · 종합 73.1점 · 운송·물류·여행,v3
+2026-12-10,KR-aggressive,매도,069730,DSR제강,358,4765.23,1705952.34,3667.8,-1963.35,-0.12,24.0,교체: 점수 상위 20위 밖,v3
+2026-12-10,KR-aggressive,매도,000370,한화손해보험,728,6993.0,5090904.0,10945.44,80134.62,1.6,1.0,교체: 점수 상위 20위 밖,v3
+2026-12-10,KR-aggressive,매수,044450,KSS해운,321,10760.75,3454200.75,518.13,,,,추천 · 종합 78.9점 · 운송·물류·여행 · 거래대금 한도로 일부만,v3
+2026-12-10,KR-aggressive,매수,100250,진양홀딩스,1638,2992.99,4902517.62,735.38,,,,추천 · 종합 78.0점 · 화학·소재 · 거래대금 한도로 일부만,v3
