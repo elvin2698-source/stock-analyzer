@@ -10,13 +10,13 @@
       "currency": "KRW",
       "cash": 11660617.47,
       "start_usdkrw": 1350.0699462890625,
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "last_rebalance": "2026-W50",
       "rules_since": {
         "v1": "2026-11-09",
         "v3": "예전 점수로 계속 운용"
       },
-      "usdkrw_now": 1321.1500244140625
+      "usdkrw_now": 1333.5799560546875
     },
     "US-balanced": {
       "market": "US",
@@ -27,13 +27,13 @@
       "currency": "USD",
       "cash": 457.68,
       "start_usdkrw": 1350.0699462890625,
-      "last_date": "2026-12-09",
+      "last_date": "2026-12-10",
       "last_rebalance": "2026-W50",
       "rules_since": {
         "v1": "2026-11-06",
         "v3": "예전 점수로 계속 운용"
       },
-      "usdkrw_now": 1317.77001953125
+      "usdkrw_now": 1333.5799560546875
     },
     "KR-stable": {
       "market": "KR",
@@ -44,12 +44,12 @@
       "currency": "KRW",
       "cash": 10111835.73,
       "start_usdkrw": 1338.7099609375,
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "last_rebalance": "2026-12",
       "rules_since": {
         "v2": "2026-11-10"
       },
-      "usdkrw_now": 1321.1500244140625
+      "usdkrw_now": 1333.5799560546875
     },
     "KR-aggressive": {
       "market": "KR",
@@ -58,14 +58,14 @@
       "start_date": "2026-11-10",
       "start_cash": 50000000,
       "currency": "KRW",
-      "cash": 11839726.69,
+      "cash": 15596817.8,
       "start_usdkrw": 1338.7099609375,
-      "last_date": "2026-12-10",
-      "last_rebalance": "2026-12-10",
+      "last_date": "2026-12-11",
+      "last_rebalance": "2026-12-11",
       "rules_since": {
         "v2": "2026-11-10"
       },
-      "usdkrw_now": 1321.1500244140625
+      "usdkrw_now": 1333.5799560546875
     },
     "KR-defensive": {
       "market": "KR",
@@ -76,12 +76,12 @@
       "currency": "KRW",
       "cash": 27979554.35,
       "start_usdkrw": 1338.7099609375,
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "last_rebalance": "2026-W50",
       "rules_since": {
         "v2": "2026-11-10"
       },
-      "usdkrw_now": 1321.1500244140625
+      "usdkrw_now": 1333.5799560546875
     },
     "KR-random": {
       "market": "KR",
@@ -92,12 +92,12 @@
       "currency": "KRW",
       "cash": 3969663.52,
       "start_usdkrw": 1338.7099609375,
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "last_rebalance": "2026-W50",
       "rules_since": {
         "v2": "2026-11-10"
       },
-      "usdkrw_now": 1321.1500244140625
+      "usdkrw_now": 1333.5799560546875
     },
     "US-stable": {
       "market": "US",
@@ -108,12 +108,12 @@
       "currency": "USD",
       "cash": 1624.59,
       "start_usdkrw": 1338.7099609375,
-      "last_date": "2026-12-09",
+      "last_date": "2026-12-10",
       "last_rebalance": "2026-12",
       "rules_since": {
         "v2": "2026-11-09"
       },
-      "usdkrw_now": 1317.77001953125
+      "usdkrw_now": 1333.5799560546875
     },
     "US-aggressive": {
       "market": "US",
@@ -124,12 +124,12 @@
       "currency": "USD",
       "cash": 30.67,
       "start_usdkrw": 1338.7099609375,
-      "last_date": "2026-12-09",
-      "last_rebalance": "2026-12-09",
+      "last_date": "2026-12-10",
+      "last_rebalance": "2026-12-10",
       "rules_since": {
         "v2": "2026-11-09"
       },
-      "usdkrw_now": 1317.77001953125
+      "usdkrw_now": 1333.5799560546875
     },
     "US-defensive": {
       "market": "US",
@@ -140,12 +140,12 @@
       "currency": "USD",
       "cash": 17174.16,
       "start_usdkrw": 1338.7099609375,
-      "last_date": "2026-12-09",
+      "last_date": "2026-12-10",
       "last_rebalance": "2026-W50",
       "rules_since": {
         "v2": "2026-11-09"
       },
-      "usdkrw_now": 1317.77001953125
+      "usdkrw_now": 1333.5799560546875
     },
     "US-random": {
       "market": "US",
@@ -156,12 +156,12 @@
       "currency": "USD",
       "cash": 246.21,
       "start_usdkrw": 1338.7099609375,
-      "last_date": "2026-12-09",
+      "last_date": "2026-12-10",
       "last_rebalance": "2026-W50",
       "rules_since": {
         "v2": "2026-11-09"
       },
-      "usdkrw_now": 1317.77001953125
+      "usdkrw_now": 1333.5799560546875
     },
     "KR-balanced-v3": {
       "market": "KR",
@@ -172,12 +172,12 @@
       "currency": "KRW",
       "cash": 4838845.45,
       "start_usdkrw": 1338.56005859375,
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "last_rebalance": "2026-W50",
       "rules_since": {
         "v3": "2026-11-10"
       },
-      "usdkrw_now": 1321.1500244140625
+      "usdkrw_now": 1333.5799560546875
     },
     "US-balanced-v3": {
       "market": "US",
@@ -188,12 +188,12 @@
       "currency": "USD",
       "cash": 109.54,
       "start_usdkrw": 1338.56005859375,
-      "last_date": "2026-12-09",
+      "last_date": "2026-12-10",
       "last_rebalance": "2026-W50",
       "rules_since": {
         "v3": "2026-11-09"
       },
-      "usdkrw_now": 1317.77001953125
+      "usdkrw_now": 1333.5799560546875
     }
   },
   "score_v3": true
