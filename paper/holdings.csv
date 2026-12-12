@@ -94,102 +94,101 @@ KR-stable,081660,미스토홀딩스,유통·도소매,73,33138.069964999995,2026
 KR-stable,028050,삼성E&A,건설·부동산,39,61170.27416499999,2026-12-02,65600.0,2026-12-11
 KR-stable,011200,HMM,운송·물류·여행,106,22826.22342,2026-12-02,24050.0,2026-12-11
 KR-stable,018670,SK가스,유통·도소매,10,222255.33329999997,2026-12-02,212500.0,2026-12-11
-US-aggressive,LPG,Dorian LPG Ltd.,운송·물류·여행,76,48.589591049999996,2026-11-13,51.45,2026-12-09
-US-aggressive,FRD,Friedman Industries Inc.,철강·금속·광업,96,38.564601075,2026-11-13,36.94,2026-12-09
-US-aggressive,DINO,HF Sinclair Corporation,에너지·유틸리티,35,100.29003984999999,2026-11-17,87.92,2026-12-09
-US-aggressive,PBF,PBF Energy Inc.,에너지·유틸리티,59,58.69486122499999,2026-11-30,60.01,2026-12-09
-US-aggressive,LTC,LTC Properties Inc.,건설·부동산,84,41.856089274999995,2026-12-02,42.96,2026-12-09
-US-aggressive,OGN,Organon & Co.,바이오·제약,253,13.978789824999998,2026-12-02,13.9,2026-12-09
-US-aggressive,ATNI,ATN International Inc.,IT하드웨어·통신장비,127,27.766914174999997,2026-12-08,28.74,2026-12-09
-US-aggressive,KSPI,Joint Stock Company Kaspi.kz American Depository Shares,기타 서비스,39,90.1145245,2026-12-08,89.64,2026-12-09
-US-aggressive,VTMX,Corporacion Inmobiliaria Vesta S.A.B de C.V.,건설·부동산,99,35.192832675,2026-12-09,35.38,2026-12-09
-US-aggressive,ZIM,ZIM Integrated Shipping Services Ltd.,운송·물류·여행,102,32.64393632499999,2026-12-09,32.69,2026-12-09
-US-balanced,UHS,Universal Health Services Inc.,의료기기·헬스케어,9,197.85055289999997,2026-11-09,175.67,2026-12-09
-US-balanced,ECO,Okeanis Eco Tankers Corp.,운송·물류·여행,22,82.49794052499999,2026-11-09,86.13,2026-12-09
-US-balanced,SBGI,Sinclair Inc.,미디어·엔터·레저,120,14.701311624999997,2026-11-17,16.07,2026-12-09
+US-aggressive,LPG,Dorian LPG Ltd.,운송·물류·여행,76,48.589591049999996,2026-11-13,50.95,2026-12-10
+US-aggressive,FRD,Friedman Industries Inc.,철강·금속·광업,96,38.564601075,2026-11-13,35.73,2026-12-10
+US-aggressive,DINO,HF Sinclair Corporation,에너지·유틸리티,35,100.29003984999999,2026-11-17,86.16,2026-12-10
+US-aggressive,PBF,PBF Energy Inc.,에너지·유틸리티,59,58.69486122499999,2026-11-30,59.56,2026-12-10
+US-aggressive,LTC,LTC Properties Inc.,건설·부동산,84,41.856089274999995,2026-12-02,43.04,2026-12-10
+US-aggressive,OGN,Organon & Co.,바이오·제약,253,13.978789824999998,2026-12-02,13.94,2026-12-10
+US-aggressive,ATNI,ATN International Inc.,IT하드웨어·통신장비,127,27.766914174999997,2026-12-08,28.48,2026-12-10
+US-aggressive,VTMX,Corporacion Inmobiliaria Vesta S.A.B de C.V.,건설·부동산,99,35.192832675,2026-12-09,34.17,2026-12-10
+US-aggressive,ZIM,ZIM Integrated Shipping Services Ltd.,운송·물류·여행,102,32.64393632499999,2026-12-09,32.57,2026-12-10
+US-balanced,UHS,Universal Health Services Inc.,의료기기·헬스케어,9,197.85055289999997,2026-11-09,178.3,2026-12-10
+US-balanced,ECO,Okeanis Eco Tankers Corp.,운송·물류·여행,22,82.49794052499999,2026-11-09,85.57,2026-12-10
+US-balanced,SBGI,Sinclair Inc.,미디어·엔터·레저,120,14.701311624999997,2026-11-17,16.53,2026-12-10
 US-balanced,SITC,SITE Centers Corp.,건설·부동산,2529,0.7024517499999998,2026-11-17,0.6368,2026-12-03
-US-balanced,TRMD,TORM plc,운송·물류·여행,50,35.1627276,2026-11-17,37.57,2026-12-09
-US-balanced,ACCO,Acco Brands Corporation,미디어·엔터·레저,333,5.328598274999999,2026-11-17,5.37,2026-12-09
-US-balanced,SPNT,SiriusPoint Ltd.,금융,67,26.231555349999997,2026-11-17,27.24,2026-12-09
-US-balanced,AER,AerCap Holdings N.V.,기타 서비스,10,168.32750934999999,2026-11-24,177.55,2026-12-09
-US-balanced,GHC,Graham Holdings Company,건설·부동산,1,1267.9755838749998,2026-11-24,1187.44,2026-12-10
-US-balanced,KNTK,Kinetik Holdings Inc.,에너지·유틸리티,31,56.81831155,2026-12-01,58.84,2026-12-09
-US-balanced,PANL,Pangaea Logistics Solutions Ltd.,운송·물류·여행,204,8.680296624999999,2026-12-01,9.4,2026-12-09
-US-balanced,NUE,Nucor Corporation,철강·금속·광업,6,262.46607887499994,2026-12-01,266.22,2026-12-09
-US-balanced,FOXA,Fox Corporation,미디어·엔터·레저,26,66.99382689999999,2026-12-01,71.03,2026-12-09
-US-balanced,ATNI,ATN International Inc.,IT하드웨어·통신장비,63,27.766914175,2026-12-08,28.74,2026-12-09
-US-balanced,CPA,Copa Holdings S.A.,운송·물류·여행,11,148.729105525,2026-12-08,152.45,2026-12-09
-US-balanced,HON,Honeywell International Inc.,기계·조선·방산·항공,7,232.0348655625,2026-12-08,235.83,2026-12-09
-US-balanced,SBC,SBC Medical Group Holdings Incorporated,의료기기·헬스케어,269,6.522766249999999,2026-12-08,6.49,2026-12-09
-US-balanced,EVER,EverQuote Inc.,소프트웨어·인터넷,60,29.051397375,2026-12-08,29.59,2026-12-09
-US-balanced,FOX,Fox Corporation,미디어·엔터·레저,27,62.959746849999995,2026-12-08,63.72,2026-12-09
-US-balanced,MMS,Maximus Inc.,기타 서비스,27,63.752513824999994,2026-12-08,64.24,2026-12-09
-US-balanced-v3,LPG,Dorian LPG Ltd.,운송·물류·여행,42,44.32470542499999,2026-11-10,51.45,2026-12-09
-US-balanced-v3,CMBT,CMB.TECH NV,운송·물류·여행,114,16.296880599999998,2026-11-10,19.29,2026-12-09
-US-balanced-v3,INSW,International Seaways Inc.,운송·물류·여행,19,93.6067132,2026-11-10,104.77,2026-12-09
-US-balanced-v3,FRD,Friedman Industries Inc.,철강·금속·광업,49,37.932394499999994,2026-11-10,36.94,2026-12-09
-US-balanced-v3,KSPI,Joint Stock Company Kaspi.kz American Depository Shares,기타 서비스,20,90.31522499999998,2026-11-10,89.64,2026-12-09
-US-balanced-v3,OGN,Organon & Co.,바이오·제약,134,13.878439574999998,2026-11-10,13.9,2026-12-09
-US-balanced-v3,DINO,HF Sinclair Corporation,에너지·유틸리티,18,98.11243942499998,2026-11-10,87.92,2026-12-09
-US-balanced-v3,LTC,LTC Properties Inc.,건설·부동산,41,45.16764752499999,2026-11-10,42.96,2026-12-09
-US-balanced-v3,CIB,Grupo Cibest S.A.,금융,20,88.38850019999998,2026-11-17,79.99,2026-12-09
-US-balanced-v3,SLDE,Slide Insurance Holdings Inc.,금융,69,25.408683299999996,2026-11-24,25.34,2026-12-09
-US-balanced-v3,PBF,PBF Energy Inc.,에너지·유틸리티,29,60.99288195,2026-12-01,60.01,2026-12-09
-US-balanced-v3,ATNI,ATN International Inc.,IT하드웨어·통신장비,64,27.766914175,2026-12-08,28.74,2026-12-09
-US-balanced-v3,RCBC,River City Bank Common stock,금융,32,55.4184255625,2026-12-08,55.17,2026-12-09
-US-balanced-v3,ZIM,ZIM Integrated Shipping Services Ltd.,운송·물류·여행,56,31.961554624999998,2026-12-08,32.69,2026-12-09
-US-balanced-v3,VTMX,Corporacion Inmobiliaria Vesta S.A.B de C.V.,건설·부동산,50,35.243007799999994,2026-12-08,35.38,2026-12-09
-US-balanced-v3,PLGO,Pelagos Insurance Capital Limited,금융,65,27.315338049999994,2026-12-08,27.48,2026-12-09
-US-balanced-v3,ASO,Academy Sports and Outdoors Inc.,유통·도소매,30,58.82531654999999,2026-12-08,62.76,2026-12-09
-US-balanced-v3,GHC,Graham Holdings Company,건설·부동산,1,1252.421295125,2026-12-08,1187.44,2026-12-10
-US-balanced-v3,PYPL,PayPal Holdings Inc.,기계·조선·방산·항공,31,57.67128867499999,2026-12-08,56.81,2026-12-09
-US-balanced-v3,HBB,Hamilton Beach Brands Holding Company,생활소비재,60,29.743814099999998,2026-12-08,29.57,2026-12-09
-US-defensive,LPG,Dorian LPG Ltd.,운송·물류·여행,38,48.589591049999996,2026-11-13,51.45,2026-12-09
-US-defensive,HAFN,Hafnia Limited,운송·물류·여행,192,9.683799124999998,2026-11-13,9.75,2026-12-09
-US-defensive,FRD,Friedman Industries Inc.,철강·금속·광업,48,38.564601075,2026-11-13,36.94,2026-12-09
-US-defensive,INSW,International Seaways Inc.,운송·물류·여행,17,106.642210675,2026-11-13,104.77,2026-12-09
-US-defensive,KSPI,Joint Stock Company Kaspi.kz American Depository Shares,기타 서비스,20,89.31172249999999,2026-11-13,89.64,2026-12-09
-US-defensive,TEN,Tsakos Energy Navigation Ltd,운송·물류·여행,38,47.877104275,2026-11-13,47.57,2026-12-09
-US-defensive,CIB,Grupo Cibest S.A.,금융,20,88.900286475,2026-11-13,79.99,2026-12-09
-US-defensive,OGN,Organon & Co.,바이오·제약,133,13.94868475,2026-11-13,13.9,2026-12-09
-US-defensive,PBF,PBF Energy Inc.,에너지·유틸리티,28,60.99288194999999,2026-12-01,60.01,2026-12-09
-US-defensive,LTC,LTC Properties Inc.,건설·부동산,40,43.63228869999999,2026-12-08,42.96,2026-12-09
-US-random,LTC,LTC Properties Inc.,건설·부동산,42,44.21432015,2026-11-13,42.96,2026-12-09
-US-random,DAC,Danaos Corporation,운송·물류·여행,12,153.50577742499996,2026-11-13,152.29,2026-12-09
-US-random,CMBT,CMB.TECH NV,운송·물류·여행,105,17.681714049999997,2026-11-13,19.29,2026-12-09
-US-random,ECO,Okeanis Eco Tankers Corp.,운송·물류·여행,20,89.37193264999999,2026-11-13,86.13,2026-12-09
-US-random,KSPI,Joint Stock Company Kaspi.kz American Depository Shares,기타 서비스,20,89.31172249999999,2026-11-13,89.64,2026-12-09
-US-random,FRD,Friedman Industries Inc.,철강·금속·광업,48,38.564601075,2026-11-13,36.94,2026-12-09
-US-random,SLDE,Slide Insurance Holdings Inc.,금융,68,25.408683299999996,2026-11-24,25.34,2026-12-09
-US-random,OGN,Organon & Co.,바이오·제약,124,13.948684749999996,2026-11-24,13.9,2026-12-09
-US-random,CIB,Grupo Cibest S.A.,금융,20,84.25406989999998,2026-11-24,79.99,2026-12-09
-US-random,PBF,PBF Energy Inc.,에너지·유틸리티,29,60.99288195,2026-12-01,60.01,2026-12-09
-US-random,PYPL,PayPal Holdings Inc.,기계·조선·방산·항공,30,57.67128867499999,2026-12-08,56.81,2026-12-09
-US-random,ASC,Ardmore Shipping Corporation,운송·물류·여행,93,18.875882025,2026-12-08,19.52,2026-12-09
-US-random,ECPG,Encore Capital Group Inc,금융,16,104.514785375,2026-12-08,102.09,2026-12-09
-US-random,ATNI,ATN International Inc.,IT하드웨어·통신장비,63,27.766914175,2026-12-08,28.74,2026-12-09
-US-random,VTMX,Corporacion Inmobiliaria Vesta S.A.B de C.V.,건설·부동산,50,35.243007799999994,2026-12-08,35.38,2026-12-09
-US-random,EC,Ecopetrol S.A.,에너지·유틸리티,140,12.603991399999998,2026-12-08,12.78,2026-12-09
-US-random,HBB,Hamilton Beach Brands Holding Company,생활소비재,59,29.743814099999998,2026-12-08,29.57,2026-12-09
-US-random,BTG,B2Gold Corp Common shares (Canada),철강·금속·광업,346,5.087757675,2026-12-08,5.14,2026-12-09
-US-random,AER,AerCap Holdings N.V.,기타 서비스,9,178.5833049,2026-12-08,177.55,2026-12-09
-US-random,TMP,Tompkins Financial Corporation,금융,19,92.20180969999998,2026-12-08,91.16,2026-12-09
-US-stable,HAFN,Hafnia Limited,운송·물류·여행,192,9.683799124999998,2026-11-13,9.75,2026-12-09
-US-stable,INSW,International Seaways Inc.,운송·물류·여행,17,106.642210675,2026-11-13,104.77,2026-12-09
-US-stable,KSPI,Joint Stock Company Kaspi.kz American Depository Shares,기타 서비스,20,89.31172249999999,2026-11-13,89.64,2026-12-09
-US-stable,CMBT,CMB.TECH NV,운송·물류·여행,105,17.681714049999997,2026-11-13,19.29,2026-12-09
-US-stable,LTC,LTC Properties Inc.,건설·부동산,42,44.21432015,2026-11-13,42.96,2026-12-09
-US-stable,OGN,Organon & Co.,바이오·제약,133,13.94868475,2026-11-13,13.9,2026-12-09
-US-stable,KNTK,Kinetik Holdings Inc.,에너지·유틸리티,33,55.24281262499999,2026-11-13,58.84,2026-12-09
-US-stable,LNC,Lincoln National Corporation,금융,43,42.408015649999996,2026-11-13,38.92,2026-12-09
-US-stable,NUE,Nucor Corporation,철강·금속·광업,7,263.09828544999993,2026-11-13,266.22,2026-12-09
-US-stable,CXW,CoreCivic Inc.,건설·부동산,59,31.168787649999995,2026-11-13,31.89,2026-12-09
-US-stable,PBF,PBF Energy Inc.,에너지·유틸리티,29,60.61155099999999,2026-12-02,60.01,2026-12-09
-US-stable,DHT,DHT Holdings Inc.,운송·물류·여행,80,22.1573352,2026-12-02,22.7,2026-12-09
-US-stable,DINO,HF Sinclair Corporation,에너지·유틸리티,19,92.64335079999998,2026-12-02,87.92,2026-12-09
-US-stable,CF,CF Industries Holdings Inc.,화학·소재,14,121.90046618749999,2026-12-02,117.16,2026-12-09
-US-stable,SAIC,Science Applications International Corporation,소프트웨어·인터넷,11,148.51836999999998,2026-12-02,162.58,2026-12-09
-US-stable,APA,APA Corporation,에너지·유틸리티,36,48.383873037499995,2026-12-02,44.89,2026-12-09
-US-stable,MEOH,Methanex Corporation,화학·소재,27,65.32801274999998,2026-12-02,61.88,2026-12-09
-US-stable,SLDE,Slide Insurance Holdings Inc.,금융,72,24.435285874999998,2026-12-02,25.34,2026-12-09
-US-stable,RNG,RingCentral Inc.,소프트웨어·인터넷,22,69.44237299999999,2026-12-02,75.01,2026-12-09
+US-balanced,TRMD,TORM plc,운송·물류·여행,50,35.1627276,2026-11-17,37.77,2026-12-10
+US-balanced,ACCO,Acco Brands Corporation,미디어·엔터·레저,333,5.328598274999999,2026-11-17,5.15,2026-12-10
+US-balanced,SPNT,SiriusPoint Ltd.,금융,67,26.231555349999997,2026-11-17,26.37,2026-12-10
+US-balanced,AER,AerCap Holdings N.V.,기타 서비스,10,168.32750934999999,2026-11-24,169.54,2026-12-10
+US-balanced,GHC,Graham Holdings Company,건설·부동산,1,1267.9755838749998,2026-11-24,1194.86,2026-12-11
+US-balanced,KNTK,Kinetik Holdings Inc.,에너지·유틸리티,31,56.81831155,2026-12-01,58.36,2026-12-10
+US-balanced,PANL,Pangaea Logistics Solutions Ltd.,운송·물류·여행,204,8.680296624999999,2026-12-01,9.15,2026-12-10
+US-balanced,NUE,Nucor Corporation,철강·금속·광업,6,262.46607887499994,2026-12-01,252.93,2026-12-10
+US-balanced,FOXA,Fox Corporation,미디어·엔터·레저,26,66.99382689999999,2026-12-01,70.79,2026-12-10
+US-balanced,ATNI,ATN International Inc.,IT하드웨어·통신장비,63,27.766914175,2026-12-08,28.48,2026-12-10
+US-balanced,CPA,Copa Holdings S.A.,운송·물류·여행,11,148.729105525,2026-12-08,147.29,2026-12-10
+US-balanced,HON,Honeywell International Inc.,기계·조선·방산·항공,7,232.0348655625,2026-12-08,227.16,2026-12-10
+US-balanced,SBC,SBC Medical Group Holdings Incorporated,의료기기·헬스케어,269,6.522766249999999,2026-12-08,6.11,2026-12-10
+US-balanced,EVER,EverQuote Inc.,소프트웨어·인터넷,60,29.051397375,2026-12-08,29.03,2026-12-10
+US-balanced,FOX,Fox Corporation,미디어·엔터·레저,27,62.959746849999995,2026-12-08,63.46,2026-12-10
+US-balanced,MMS,Maximus Inc.,기타 서비스,27,63.752513824999994,2026-12-08,64.31,2026-12-10
+US-balanced-v3,LPG,Dorian LPG Ltd.,운송·물류·여행,42,44.32470542499999,2026-11-10,50.95,2026-12-10
+US-balanced-v3,CMBT,CMB.TECH NV,운송·물류·여행,114,16.296880599999998,2026-11-10,19.17,2026-12-10
+US-balanced-v3,INSW,International Seaways Inc.,운송·물류·여행,19,93.6067132,2026-11-10,104.74,2026-12-10
+US-balanced-v3,FRD,Friedman Industries Inc.,철강·금속·광업,49,37.932394499999994,2026-11-10,35.73,2026-12-10
+US-balanced-v3,KSPI,Joint Stock Company Kaspi.kz American Depository Shares,기타 서비스,20,90.31522499999998,2026-11-10,84.57,2026-12-10
+US-balanced-v3,OGN,Organon & Co.,바이오·제약,134,13.878439574999998,2026-11-10,13.94,2026-12-10
+US-balanced-v3,DINO,HF Sinclair Corporation,에너지·유틸리티,18,98.11243942499998,2026-11-10,86.16,2026-12-10
+US-balanced-v3,LTC,LTC Properties Inc.,건설·부동산,41,45.16764752499999,2026-11-10,43.04,2026-12-10
+US-balanced-v3,CIB,Grupo Cibest S.A.,금융,20,88.38850019999998,2026-11-17,78.46,2026-12-10
+US-balanced-v3,SLDE,Slide Insurance Holdings Inc.,금융,69,25.408683299999996,2026-11-24,24.45,2026-12-10
+US-balanced-v3,PBF,PBF Energy Inc.,에너지·유틸리티,29,60.99288195,2026-12-01,59.56,2026-12-10
+US-balanced-v3,ATNI,ATN International Inc.,IT하드웨어·통신장비,64,27.766914175,2026-12-08,28.48,2026-12-10
+US-balanced-v3,RCBC,River City Bank Common stock,금융,32,55.4184255625,2026-12-08,54.5,2026-12-10
+US-balanced-v3,ZIM,ZIM Integrated Shipping Services Ltd.,운송·물류·여행,56,31.961554624999998,2026-12-08,32.57,2026-12-10
+US-balanced-v3,VTMX,Corporacion Inmobiliaria Vesta S.A.B de C.V.,건설·부동산,50,35.243007799999994,2026-12-08,34.17,2026-12-10
+US-balanced-v3,PLGO,Pelagos Insurance Capital Limited,금융,65,27.315338049999994,2026-12-08,27.06,2026-12-10
+US-balanced-v3,ASO,Academy Sports and Outdoors Inc.,유통·도소매,30,58.82531654999999,2026-12-08,59.4,2026-12-10
+US-balanced-v3,GHC,Graham Holdings Company,건설·부동산,1,1252.421295125,2026-12-08,1194.86,2026-12-11
+US-balanced-v3,PYPL,PayPal Holdings Inc.,기계·조선·방산·항공,31,57.67128867499999,2026-12-08,54.56,2026-12-10
+US-balanced-v3,HBB,Hamilton Beach Brands Holding Company,생활소비재,60,29.743814099999998,2026-12-08,28.85,2026-12-10
+US-defensive,LPG,Dorian LPG Ltd.,운송·물류·여행,38,48.589591049999996,2026-11-13,50.95,2026-12-10
+US-defensive,HAFN,Hafnia Limited,운송·물류·여행,192,9.683799124999998,2026-11-13,9.8,2026-12-10
+US-defensive,FRD,Friedman Industries Inc.,철강·금속·광업,48,38.564601075,2026-11-13,35.73,2026-12-10
+US-defensive,INSW,International Seaways Inc.,운송·물류·여행,17,106.642210675,2026-11-13,104.74,2026-12-10
+US-defensive,KSPI,Joint Stock Company Kaspi.kz American Depository Shares,기타 서비스,20,89.31172249999999,2026-11-13,84.57,2026-12-10
+US-defensive,TEN,Tsakos Energy Navigation Ltd,운송·물류·여행,38,47.877104275,2026-11-13,47.38,2026-12-10
+US-defensive,CIB,Grupo Cibest S.A.,금융,20,88.900286475,2026-11-13,78.46,2026-12-10
+US-defensive,OGN,Organon & Co.,바이오·제약,133,13.94868475,2026-11-13,13.94,2026-12-10
+US-defensive,PBF,PBF Energy Inc.,에너지·유틸리티,28,60.99288194999999,2026-12-01,59.56,2026-12-10
+US-defensive,LTC,LTC Properties Inc.,건설·부동산,40,43.63228869999999,2026-12-08,43.04,2026-12-10
+US-random,LTC,LTC Properties Inc.,건설·부동산,42,44.21432015,2026-11-13,43.04,2026-12-10
+US-random,DAC,Danaos Corporation,운송·물류·여행,12,153.50577742499996,2026-11-13,150.91,2026-12-10
+US-random,CMBT,CMB.TECH NV,운송·물류·여행,105,17.681714049999997,2026-11-13,19.17,2026-12-10
+US-random,ECO,Okeanis Eco Tankers Corp.,운송·물류·여행,20,89.37193264999999,2026-11-13,85.57,2026-12-10
+US-random,KSPI,Joint Stock Company Kaspi.kz American Depository Shares,기타 서비스,20,89.31172249999999,2026-11-13,84.57,2026-12-10
+US-random,FRD,Friedman Industries Inc.,철강·금속·광업,48,38.564601075,2026-11-13,35.73,2026-12-10
+US-random,SLDE,Slide Insurance Holdings Inc.,금융,68,25.408683299999996,2026-11-24,24.45,2026-12-10
+US-random,OGN,Organon & Co.,바이오·제약,124,13.948684749999996,2026-11-24,13.94,2026-12-10
+US-random,CIB,Grupo Cibest S.A.,금융,20,84.25406989999998,2026-11-24,78.46,2026-12-10
+US-random,PBF,PBF Energy Inc.,에너지·유틸리티,29,60.99288195,2026-12-01,59.56,2026-12-10
+US-random,PYPL,PayPal Holdings Inc.,기계·조선·방산·항공,30,57.67128867499999,2026-12-08,54.56,2026-12-10
+US-random,ASC,Ardmore Shipping Corporation,운송·물류·여행,93,18.875882025,2026-12-08,19.29,2026-12-10
+US-random,ECPG,Encore Capital Group Inc,금융,16,104.514785375,2026-12-08,100.63,2026-12-10
+US-random,ATNI,ATN International Inc.,IT하드웨어·통신장비,63,27.766914175,2026-12-08,28.48,2026-12-10
+US-random,VTMX,Corporacion Inmobiliaria Vesta S.A.B de C.V.,건설·부동산,50,35.243007799999994,2026-12-08,34.17,2026-12-10
+US-random,EC,Ecopetrol S.A.,에너지·유틸리티,140,12.603991399999998,2026-12-08,12.7,2026-12-10
+US-random,HBB,Hamilton Beach Brands Holding Company,생활소비재,59,29.743814099999998,2026-12-08,28.85,2026-12-10
+US-random,BTG,B2Gold Corp Common shares (Canada),철강·금속·광업,346,5.087757675,2026-12-08,4.86,2026-12-10
+US-random,AER,AerCap Holdings N.V.,기타 서비스,9,178.5833049,2026-12-08,169.54,2026-12-10
+US-random,TMP,Tompkins Financial Corporation,금융,19,92.20180969999998,2026-12-08,89.34,2026-12-10
+US-stable,HAFN,Hafnia Limited,운송·물류·여행,192,9.683799124999998,2026-11-13,9.8,2026-12-10
+US-stable,INSW,International Seaways Inc.,운송·물류·여행,17,106.642210675,2026-11-13,104.74,2026-12-10
+US-stable,KSPI,Joint Stock Company Kaspi.kz American Depository Shares,기타 서비스,20,89.31172249999999,2026-11-13,84.57,2026-12-10
+US-stable,CMBT,CMB.TECH NV,운송·물류·여행,105,17.681714049999997,2026-11-13,19.17,2026-12-10
+US-stable,LTC,LTC Properties Inc.,건설·부동산,42,44.21432015,2026-11-13,43.04,2026-12-10
+US-stable,OGN,Organon & Co.,바이오·제약,133,13.94868475,2026-11-13,13.94,2026-12-10
+US-stable,KNTK,Kinetik Holdings Inc.,에너지·유틸리티,33,55.24281262499999,2026-11-13,58.36,2026-12-10
+US-stable,LNC,Lincoln National Corporation,금융,43,42.408015649999996,2026-11-13,35.96,2026-12-10
+US-stable,NUE,Nucor Corporation,철강·금속·광업,7,263.09828544999993,2026-11-13,252.93,2026-12-10
+US-stable,CXW,CoreCivic Inc.,건설·부동산,59,31.168787649999995,2026-11-13,31.96,2026-12-10
+US-stable,PBF,PBF Energy Inc.,에너지·유틸리티,29,60.61155099999999,2026-12-02,59.56,2026-12-10
+US-stable,DHT,DHT Holdings Inc.,운송·물류·여행,80,22.1573352,2026-12-02,22.57,2026-12-10
+US-stable,DINO,HF Sinclair Corporation,에너지·유틸리티,19,92.64335079999998,2026-12-02,86.16,2026-12-10
+US-stable,CF,CF Industries Holdings Inc.,화학·소재,14,121.90046618749999,2026-12-02,115.57,2026-12-10
+US-stable,SAIC,Science Applications International Corporation,소프트웨어·인터넷,11,148.51836999999998,2026-12-02,164.67,2026-12-10
+US-stable,APA,APA Corporation,에너지·유틸리티,36,48.383873037499995,2026-12-02,43.58,2026-12-10
+US-stable,MEOH,Methanex Corporation,화학·소재,27,65.32801274999998,2026-12-02,60.48,2026-12-10
+US-stable,SLDE,Slide Insurance Holdings Inc.,금융,72,24.435285874999998,2026-12-02,24.45,2026-12-10
+US-stable,RNG,RingCentral Inc.,소프트웨어·인터넷,22,69.44237299999999,2026-12-02,71.57,2026-12-10

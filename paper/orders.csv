@@ -22,10 +22,10 @@ KR-aggressive,2026-12-11,매수,037710,광주신세계,유통·도소매,70.2,18
 KR-aggressive,2026-12-11,매수,120240,대정화금,화학·소재,70.1,19,10,추천 · 종합 70.1점 · 화학·소재
 KR-aggressive,2026-12-11,매수,300720,한일시멘트,화학·소재,70.0,20,10,추천 · 종합 70.0점 · 화학·소재
 KR-aggressive,2026-12-11,매수,032560,황금에스티,철강·금속·광업,70.0,21,10,추천 · 종합 70.0점 · 철강·금속·광업
-US-aggressive,2026-12-09,매도,KSPI,Joint Stock Company Kaspi.kz American Depository Shares,기타 서비스,,0,0,교체: 점수 상위 20위 밖
 US-aggressive,2026-12-10,매도,LPG,Dorian LPG Ltd.,운송·물류·여행,,0,0,교체: 점수 상위 20위 밖
 US-aggressive,2026-12-10,매도,LTC,LTC Properties Inc.,건설·부동산,,0,0,교체: 점수 상위 20위 밖
 US-aggressive,2026-12-10,매도,OGN,Organon & Co.,바이오·제약,,0,0,교체: 점수 상위 20위 밖
 US-aggressive,2026-12-10,매도,VTMX,Corporacion Inmobiliaria Vesta S.A.B de C.V.,건설·부동산,,0,0,교체: 점수 상위 20위 밖
 US-aggressive,2026-12-10,매도,ZIM,ZIM Integrated Shipping Services Ltd.,운송·물류·여행,,0,0,교체: 점수 상위 20위 밖
 US-balanced,2026-12-04,매도,SITC,SITE Centers Corp.,건설·부동산,,0,0,분석 대상에서 빠짐 (상장폐지·데이터 없음)
+US-stable,2026-12-11,매도,LNC,Lincoln National Corporation,금융,,0,0,"손절 (-15.2%, 기준 -10%)"

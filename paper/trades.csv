@@ -707,3 +707,4 @@ date,account,side,ticker,name,shares,price,amount,cost,pnl,pnl_pct,held_days,rea
 2026-12-10,KR-aggressive,매수,100250,진양홀딩스,1638,2992.99,4902517.62,735.38,,,,추천 · 종합 78.0점 · 화학·소재 · 거래대금 한도로 일부만,v3
 2026-12-11,KR-aggressive,매도,100250,진양홀딩스,1638,2967.03,4859995.14,10448.99,-53706.85,-1.1,1.0,교체: 점수 상위 20위 밖,v3
 2026-12-11,KR-aggressive,매수,134380,미원화학,88,12412.4,1092291.2,163.84,,,,추천 · 종합 76.6점 · 화학·소재 · 거래대금 한도로 일부만,v3
+2026-12-10,US-aggressive,매도,KSPI,Joint Stock Company Kaspi.kz American Depository Shares,39,86.6233,3378.31,8.45,-144.6,-4.11,2.0,교체: 점수 상위 20위 밖,v3
