@@ -720,3 +720,61 @@ date,account,side,ticker,name,shares,price,amount,cost,pnl,pnl_pct,held_days,rea
 2026-12-11,US-aggressive,매도,VTMX,Corporacion Inmobiliaria Vesta S.A.B de C.V.,99,34.3156,3397.25,8.49,-95.33,-2.74,2.0,교체: 점수 상위 20위 밖,v3
 2026-12-11,US-aggressive,매도,ZIM,ZIM Integrated Shipping Services Ltd.,102,31.9081,3254.62,8.14,-83.2,-2.5,2.0,교체: 점수 상위 20위 밖,v3
 2026-12-14,US-stable,매도,LNC,Lincoln National Corporation,43,36.0439,1549.89,3.87,-277.53,-15.22,31.0,"손절 (-15.2%, 기준 -10%)",v3
+2026-12-15,US-aggressive,매도,DINO,HF Sinclair Corporation,35,81.1588,2840.56,7.1,-676.7,-19.28,28.0,교체: 점수 상위 20위 밖,v3
+2026-12-15,US-aggressive,매도,PBF,PBF Energy Inc.,59,53.8261,3175.74,7.94,-295.2,-8.52,15.0,교체: 점수 상위 20위 밖,v3
+2026-12-15,US-aggressive,매수,TEN,Tsakos Energy Navigation Ltd,81,42.002,3402.16,8.51,,,,추천 · 종합 74.6점 · 운송·물류·여행,v3
+2026-12-15,US-aggressive,매수,LPG,Dorian LPG Ltd.,76,44.8348,3407.44,8.52,,,,추천 · 종합 74.0점 · 운송·물류·여행,v3
+2026-12-15,US-aggressive,매수,LTC,LTC Properties Inc.,78,43.7837,3415.13,8.54,,,,추천 · 종합 74.0점 · 건설·부동산,v3
+2026-12-15,US-aggressive,매수,ZIM,ZIM Integrated Shipping Services Ltd.,106,31.9819,3390.09,8.48,,,,추천 · 종합 73.7점 · 운송·물류·여행,v3
+2026-12-15,US-aggressive,매수,PLGO,Pelagos Insurance Capital Limited,129,26.3763,3402.55,8.51,,,,추천 · 종합 72.7점 · 금융,v3
+2026-12-15,US-aggressive,매수,AER,AerCap Holdings N.V.,19,171.7716,3263.66,8.16,,,,추천 · 종합 72.4점 · 기타 서비스,v3
+2026-12-15,US-aggressive,매수,TWIN,Twin Disc Incorporated,141,21.8118,3075.46,7.69,,,,추천 · 종합 72.4점 · 기계·조선·방산·항공,v3
+2026-12-15,US-balanced,매도,UHS,Universal Health Services Inc.,9,177.6122,1598.51,4.0,-186.14,-10.45,36.0,교체: 점수 상위 40위 밖,v3
+2026-12-15,US-balanced,매도,ECO,Okeanis Eco Tankers Corp.,22,73.7062,1621.54,4.05,-197.47,-10.88,36.0,교체: 점수 상위 40위 밖,v3
+2026-12-15,US-balanced,매도,TRMD,TORM plc,50,33.3866,1669.33,4.17,-92.98,-5.29,28.0,교체: 점수 상위 40위 밖,v3
+2026-12-15,US-balanced,매도,ACCO,Acco Brands Corporation,333,4.7253,1573.51,3.93,-204.84,-11.54,28.0,교체: 점수 상위 40위 밖,v3
+2026-12-15,US-balanced,매도,SPNT,SiriusPoint Ltd.,67,25.1448,1684.7,4.21,-77.02,-4.38,28.0,교체: 점수 상위 40위 밖,v3
+2026-12-15,US-balanced,매도,PANL,Pangaea Logistics Solutions Ltd.,204,8.2517,1683.35,4.21,-91.63,-5.17,14.0,교체: 점수 상위 40위 밖,v3
+2026-12-15,US-balanced,매도,NUE,Nucor Corporation,6,243.9758,1463.85,3.66,-114.6,-7.28,14.0,교체: 점수 상위 40위 밖,v3
+2026-12-15,US-balanced,매도,HON,Honeywell International Inc.,7,224.3554,1570.49,3.93,-57.68,-3.55,7.0,교체: 점수 상위 40위 밖,v3
+2026-12-15,US-balanced,매도,EVER,EverQuote Inc.,60,28.5814,1714.88,4.29,-32.49,-1.86,7.0,교체: 점수 상위 40위 밖,v3
+2026-12-15,US-balanced,매수,ZIM,ZIM Integrated Shipping Services Ltd.,52,31.9819,1663.06,4.16,,,,추천 · 종합 79.1점 · 운송·물류·여행,v3
+2026-12-15,US-balanced,매수,OSPN,OneSpan Inc.,69,24.2142,1670.78,4.18,,,,추천 · 종합 76.6점 · 소프트웨어·인터넷,v3
+2026-12-15,US-balanced,매수,VSNT,Versant Media Group Inc.,46,36.5365,1680.68,4.2,,,,추천 · 종합 76.5점 · 미디어·엔터·레저,v3
+2026-12-15,US-balanced,매수,SAIC,Science Applications International Corporation,10,156.8467,1568.47,3.92,,,,추천 · 종합 76.5점 · 소프트웨어·인터넷,v3
+2026-12-15,US-balanced,매수,VTMX,Corporacion Inmobiliaria Vesta S.A.B de C.V.,47,35.2152,1655.11,4.14,,,,추천 · 종합 76.4점 · 건설·부동산,v3
+2026-12-15,US-balanced,매수,EMBC,Embecta Corp.,219,7.6777,1681.41,4.2,,,,추천 · 종합 76.4점 · 의료기기·헬스케어,v3
+2026-12-15,US-balanced,매수,CLX,Clorox Company (The),15,111.5114,1672.67,4.18,,,,추천 · 종합 76.0점 · 화학·소재,v3
+2026-12-15,US-balanced,매수,WIT,Wipro Limited,775,2.1722,1683.43,4.21,,,,추천 · 종합 75.7점 · 소프트웨어·인터넷,v3
+2026-12-15,US-balanced,매수,CMCSA,Comcast Corporation,62,26.9059,1668.16,4.17,,,,추천 · 종합 75.5점 · 통신서비스,v3
+2026-12-15,US-balanced-v3,매도,DINO,HF Sinclair Corporation,18,81.1588,1460.86,3.65,-308.82,-17.49,35.0,"손절 (-16.8%, 기준 -15%)",v3
+2026-12-15,US-balanced-v3,매도,SLDE,Slide Insurance Holdings Inc.,69,25.3746,1750.85,4.38,-6.73,-0.38,21.0,교체: 점수 상위 40위 밖,v3
+2026-12-15,US-balanced-v3,매도,ASO,Academy Sports and Outdoors Inc.,30,58.3416,1750.25,4.38,-18.89,-1.07,7.0,교체: 점수 상위 40위 밖,v3
+2026-12-15,US-balanced-v3,매도,GHC,Graham Holdings Company,1,1195.1337,1195.13,2.99,-60.28,-4.81,7.0,교체: 점수 상위 40위 밖,v3
+2026-12-15,US-balanced-v3,매도,PYPL,PayPal Holdings Inc.,31,54.8301,1699.73,4.25,-92.33,-5.16,7.0,교체: 점수 상위 40위 밖,v3
+2026-12-15,US-balanced-v3,매도,HBB,Hamilton Beach Brands Holding Company,60,28.8811,1732.87,4.33,-56.1,-3.14,7.0,교체: 점수 상위 40위 밖,v3
+2026-12-15,US-balanced-v3,매수,AER,AerCap Holdings N.V.,10,171.7716,1717.72,4.29,,,,추천 · 종합 72.4점 · 기타 서비스,v3
+2026-12-15,US-balanced-v3,매수,TWIN,Twin Disc Incorporated,78,21.8118,1701.32,4.25,,,,추천 · 종합 72.4점 · 기계·조선·방산·항공,v3
+2026-12-15,US-balanced-v3,매수,CXW,CoreCivic Inc.,54,31.6716,1710.27,4.28,,,,추천 · 종합 71.7점 · 건설·부동산,v3
+2026-12-15,US-balanced-v3,매수,EC,Ecopetrol S.A.,141,12.2122,1721.92,4.3,,,,추천 · 종합 70.3점 · 에너지·유틸리티,v3
+2026-12-15,US-balanced-v3,매수,NUE,Nucor Corporation,7,244.4642,1711.25,4.28,,,,추천 · 종합 70.2점 · 철강·금속·광업,v3
+2026-12-15,US-balanced-v3,매수,HG,Hamilton Insurance Group Ltd.,30,35.2352,1057.06,2.64,,,,추천 · 종합 70.2점 · 금융,v3
+2026-12-15,US-random,매도,ECO,Okeanis Eco Tankers Corp.,20,73.7062,1474.12,3.69,-317.0,-17.73,32.0,"손절 (-17.8%, 기준 -15%)",v3
+2026-12-15,US-random,매도,SLDE,Slide Insurance Holdings Inc.,68,25.3746,1725.47,4.31,-6.63,-0.38,21.0,교체: 점수 상위 40위 밖,v3
+2026-12-15,US-random,매도,PYPL,PayPal Holdings Inc.,30,54.8301,1644.9,4.11,-89.35,-5.16,7.0,교체: 점수 상위 40위 밖,v3
+2026-12-15,US-random,매도,ECPG,Encore Capital Group Inc,16,100.3895,1606.23,4.02,-70.02,-4.19,7.0,교체: 점수 상위 40위 밖,v3
+2026-12-15,US-random,매도,HBB,Hamilton Beach Brands Holding Company,59,28.8811,1703.98,4.26,-55.16,-3.14,7.0,교체: 점수 상위 40위 밖,v3
+2026-12-15,US-random,매도,BTG,B2Gold Corp Common shares (Canada),346,4.7752,1652.23,4.13,-112.27,-6.38,7.0,교체: 점수 상위 40위 밖,v3
+2026-12-15,US-random,매도,TMP,Tompkins Financial Corporation,19,86.3336,1640.34,4.1,-115.6,-6.6,7.0,교체: 점수 상위 40위 밖,v3
+2026-12-15,US-random,매수,HG,Hamilton Insurance Group Ltd.,47,35.2352,1656.05,4.14,,,,추천 · 종합 70.2점 · 금융 · 무작위 선택,v3
+2026-12-15,US-random,매수,INSW,International Seaways Inc.,18,92.0319,1656.57,4.14,,,,추천 · 종합 72.9점 · 운송·물류·여행 · 무작위 선택,v3
+2026-12-15,US-random,매수,TWIN,Twin Disc Incorporated,77,21.8118,1679.51,4.2,,,,추천 · 종합 72.4점 · 기계·조선·방산·항공 · 무작위 선택,v3
+2026-12-15,US-random,매수,CXW,CoreCivic Inc.,53,31.6716,1678.6,4.2,,,,추천 · 종합 71.7점 · 건설·부동산 · 무작위 선택,v3
+2026-12-15,US-random,매수,NUE,Nucor Corporation,6,244.4642,1466.79,3.67,,,,추천 · 종합 70.2점 · 철강·금속·광업 · 무작위 선택,v3
+2026-12-15,US-random,매수,PLGO,Pelagos Insurance Capital Limited,63,26.3763,1661.71,4.15,,,,추천 · 종합 72.7점 · 금융 · 무작위 선택,v3
+2026-12-15,US-stable,매도,HAFN,Hafnia Limited,192,8.5714,1645.71,4.11,-217.69,-11.71,32.0,"손절 (-12.6%, 기준 -10%)",v3
+2026-12-15,US-stable,매도,INSW,International Seaways Inc.,17,91.8481,1561.42,3.9,-255.4,-14.09,32.0,"손절 (-13.4%, 기준 -10%)",v3
+2026-12-15,US-stable,매도,DINO,HF Sinclair Corporation,19,81.1588,1542.02,3.86,-222.06,-12.62,13.0,"손절 (-11.9%, 기준 -10%)",v3
+2026-12-15,US-stable,매도,CF,CF Industries Holdings Inc.,14,107.1428,1500.0,3.75,-210.36,-12.33,13.0,"손절 (-11.2%, 기준 -10%)",v3
+2026-12-15,US-stable,매도,APA,APA Corporation,36,38.8311,1397.92,3.49,-347.39,-19.94,13.0,"손절 (-18.1%, 기준 -10%)",v3
+2026-12-15,US-stable,매도,MEOH,Methanex Corporation,27,57.1328,1542.59,3.86,-225.13,-12.76,13.0,"손절 (-11.9%, 기준 -10%)",v3
