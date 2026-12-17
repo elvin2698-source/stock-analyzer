@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-17T02:35:26+00:00",
-  "level": "ok",
+  "run_at": "2026-12-17T15:35:21+00:00",
+  "level": "degraded",
   "markets": {
     "KR": {
       "collect": "ok",
@@ -10,7 +10,7 @@
       "paper": "ok"
     },
     "US": {
-      "collect": "ok",
+      "collect": "fallback",
       "fundamentals": "ok",
       "analyze": "ok",
       "signals": "ok",
@@ -38,7 +38,9 @@
     "excel": "엑셀·CSV",
     "dashboard": "대시보드"
   },
-  "errors": [],
+  "errors": [
+    "US 데이터 수집: ReadTimeout: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)"
+  ],
   "last_ok": "2026-12-17T02:35:26+00:00",
-  "last_update": "2026-12-17T02:35:26+00:00"
+  "last_update": "2026-12-17T15:35:21+00:00"
 }
