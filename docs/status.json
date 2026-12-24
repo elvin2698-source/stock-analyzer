@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-23T16:11:25+00:00",
+  "run_at": "2026-12-24T02:46:57+00:00",
   "level": "degraded",
   "markets": {
     "KR": {
@@ -24,7 +24,7 @@
     "dashboard": "ok"
   },
   "as_of": {
-    "KR": "2026-12-23",
+    "KR": "2026-12-24",
     "US": "2026-12-16"
   },
   "stage_names": {
@@ -42,5 +42,5 @@
     "US 데이터 수집: ReadTimeout: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)"
   ],
   "last_ok": "2026-12-17T02:35:26+00:00",
-  "last_update": "2026-12-23T16:11:25+00:00"
+  "last_update": "2026-12-24T02:46:57+00:00"
 }

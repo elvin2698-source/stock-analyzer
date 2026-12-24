@@ -10,13 +10,13 @@
       "currency": "KRW",
       "cash": 36262889.54,
       "start_usdkrw": 1350.0699462890625,
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "last_rebalance": "2026-W52",
       "rules_since": {
         "v1": "2026-11-09",
         "v3": "예전 점수로 계속 운용"
       },
-      "usdkrw_now": 1338.06005859375
+      "usdkrw_now": 1334.510009765625
     },
     "US-balanced": {
       "market": "US",
@@ -44,12 +44,12 @@
       "currency": "KRW",
       "cash": 17022164.37,
       "start_usdkrw": 1338.7099609375,
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "last_rebalance": "2026-12",
       "rules_since": {
         "v2": "2026-11-10"
       },
-      "usdkrw_now": 1338.06005859375
+      "usdkrw_now": 1334.510009765625
     },
     "KR-aggressive": {
       "market": "KR",
@@ -58,14 +58,14 @@
       "start_date": "2026-11-10",
       "start_cash": 50000000,
       "currency": "KRW",
-      "cash": 20376901.07,
+      "cash": 19027385.15,
       "start_usdkrw": 1338.7099609375,
-      "last_date": "2026-12-23",
-      "last_rebalance": "2026-12-23",
+      "last_date": "2026-12-24",
+      "last_rebalance": "2026-12-24",
       "rules_since": {
         "v2": "2026-11-10"
       },
-      "usdkrw_now": 1338.06005859375
+      "usdkrw_now": 1334.510009765625
     },
     "KR-defensive": {
       "market": "KR",
@@ -76,12 +76,12 @@
       "currency": "KRW",
       "cash": 42430148.3,
       "start_usdkrw": 1338.7099609375,
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "last_rebalance": "2026-W52",
       "rules_since": {
         "v2": "2026-11-10"
       },
-      "usdkrw_now": 1338.06005859375
+      "usdkrw_now": 1334.510009765625
     },
     "KR-random": {
       "market": "KR",
@@ -92,12 +92,12 @@
       "currency": "KRW",
       "cash": 39565727.68,
       "start_usdkrw": 1338.7099609375,
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "last_rebalance": "2026-W52",
       "rules_since": {
         "v2": "2026-11-10"
       },
-      "usdkrw_now": 1338.06005859375
+      "usdkrw_now": 1334.510009765625
     },
     "US-stable": {
       "market": "US",
@@ -172,12 +172,12 @@
       "currency": "KRW",
       "cash": 35672594.7,
       "start_usdkrw": 1338.56005859375,
-      "last_date": "2026-12-23",
+      "last_date": "2026-12-24",
       "last_rebalance": "2026-W52",
       "rules_since": {
         "v3": "2026-11-10"
       },
-      "usdkrw_now": 1338.06005859375
+      "usdkrw_now": 1334.510009765625
     },
     "US-balanced-v3": {
       "market": "US",
